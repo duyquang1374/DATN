@@ -10,103 +10,123 @@
     
 
 static inline float forecast_log_light_tree_0(const float *features, int32_t features_length) {
-          if (features[16] < 5.437184f) {
-              if (features[26] < 0.140304f) {
-                  if (features[25] < -0.098311f) {
-                      if (features[16] < 2.131474f) {
-                          if (features[19] < -0.750020f) {
-                              return 0.228837f;
+          if (features[17] < 0.247102f) {
+              if (features[16] < 2.082032f) {
+                  if (features[26] < 0.890467f) {
+                      if (features[16] < 0.816677f) {
+                          if (features[26] < 0.309077f) {
+                              return 2.106021f;
                           } else {
-                              return 0.808511f;
+                              return 0.257550f;
                           }
                       } else {
-                          if (features[22] < 2.937098f) {
-                              return 0.154537f;
+                          if (features[25] < 0.978874f) {
+                              return -0.028581f;
                           } else {
-                              return -0.359729f;
+                              return 2.212960f;
                           }
                       }
                   } else {
-                      if (features[22] < 2.834576f) {
-                          if (features[22] < 1.227543f) {
-                              return 1.554918f;
+                      if (features[16] < 1.385018f) {
+                          if (features[16] < 0.459327f) {
+                              return 0.311573f;
                           } else {
-                              return 0.765543f;
+                              return -0.129735f;
                           }
                       } else {
-                          if (features[0] < 28.150495f) {
-                              return 0.249709f;
+                          if (features[16] < 1.520851f) {
+                              return -0.266082f;
                           } else {
-                              return 0.472588f;
+                              return -0.362845f;
                           }
                       }
                   }
               } else {
-                  if (features[16] < 0.217883f) {
-                      if (features[26] < 0.568368f) {
-                          if (features[25] < 0.962514f) {
-                              return 0.076576f;
+                  if (features[21] < 0.841357f) {
+                      if (features[26] < -0.940378f) {
+                          if (features[25] < -0.155944f) {
+                              return -0.126491f;
                           } else {
-                              return 1.193486f;
+                              return -0.006772f;
                           }
                       } else {
-                          if (features[18] < -0.640224f) {
-                              return 0.029978f;
+                          if (features[21] < -0.338384f) {
+                              return -0.487437f;
                           } else {
-                              return 0.002058f;
+                              return -0.192494f;
                           }
                       }
                   } else {
-                      if (features[26] < 0.714123f) {
-                          if (features[25] < 0.659071f) {
-                              return -0.118858f;
+                      if (features[25] < 0.248183f) {
+                          if (features[26] < -0.593607f) {
+                              return -0.283545f;
                           } else {
-                              return 0.326994f;
+                              return -0.123377f;
                           }
                       } else {
-                          if (features[25] < 0.520353f) {
-                              return -0.376042f;
+                          if (features[16] < 7.293864f) {
+                              return 0.876020f;
                           } else {
-                              return 0.011592f;
+                              return 0.198742f;
                           }
                       }
                   }
               }
           } else {
-              if (features[0] < 29.403578f) {
-                  if (features[25] < 0.696973f) {
-                      return -0.363451f;
-                  } else {
-                      if (features[14] < 89.159042f) {
-                          return 0.437505f;
+              if (features[25] < 0.110563f) {
+                  if (features[26] < 0.409576f) {
+                      if (features[18] < 0.903344f) {
+                          if (features[25] < -0.412029f) {
+                              return -0.244616f;
+                          } else {
+                              return -0.104315f;
+                          }
                       } else {
-                          return 1.234470f;
+                          if (features[26] < -0.192497f) {
+                              return -0.297755f;
+                          } else {
+                              return -0.018920f;
+                          }
+                      }
+                  } else {
+                      if (features[16] < 2.881435f) {
+                          return -0.221815f;
+                      } else {
+                          if (features[11] < 0.103981f) {
+                              return -2.665455f;
+                          } else {
+                              return -2.407859f;
+                          }
                       }
                   }
               } else {
-                  if (features[21] < -0.360693f) {
-                      if (features[26] < -0.810223f) {
-                          if (features[7] < 0.375463f) {
-                              return -0.342290f;
+                  if (features[19] < 1.540143f) {
+                      if (features[8] < 88.873192f) {
+                          if (features[23] < 0.439599f) {
+                              return 0.271879f;
                           } else {
-                              return 0.439309f;
+                              return 0.953955f;
                           }
                       } else {
-                          if (features[21] < -0.915488f) {
-                              return -2.129390f;
+                          if (features[26] < 0.480094f) {
+                              return 1.308519f;
                           } else {
-                              return -0.656393f;
+                              return -0.069236f;
                           }
                       }
                   } else {
-                      if (features[22] < 10.337210f) {
-                          if (features[23] < 0.372857f) {
-                              return -0.134488f;
+                      if (features[22] < 2.734219f) {
+                          if (features[22] < 1.133901f) {
+                              return 2.374757f;
                           } else {
-                              return -0.480014f;
+                              return 1.807362f;
                           }
                       } else {
-                          return -0.876111f;
+                          if (features[8] < 90.492951f) {
+                              return 1.061033f;
+                          } else {
+                              return 1.333530f;
+                          }
                       }
                   }
               }
@@ -115,110 +135,122 @@ static inline float forecast_log_light_tree_0(const float *features, int32_t fea
         
 
 static inline float forecast_log_light_tree_1(const float *features, int32_t features_length) {
-          if (features[25] < -0.104729f) {
-              if (features[22] < 2.699087f) {
-                  if (features[26] < 0.066186f) {
-                      if (features[1] < -0.024372f) {
-                          if (features[25] < -0.963200f) {
-                              return 0.719334f;
+          if (features[21] < 2.055010f) {
+              if (features[16] < 0.238731f) {
+                  if (features[26] < 0.449471f) {
+                      if (features[25] < -0.216849f) {
+                          if (features[26] < 0.151369f) {
+                              return 2.956129f;
                           } else {
-                              return -0.265944f;
+                              return 0.191810f;
                           }
                       } else {
-                          if (features[6] < 28.616023f) {
-                              return 0.828249f;
+                          if (features[26] < 0.202951f) {
+                              return 3.092968f;
                           } else {
-                              return 0.443792f;
+                              return 0.651291f;
                           }
                       }
                   } else {
-                      if (features[0] < 27.232243f) {
-                          return -0.502847f;
-                      } else {
-                          if (features[26] < 0.256517f) {
-                              return 0.227918f;
+                      if (features[14] < 92.353150f) {
+                          if (features[14] < 74.646847f) {
+                              return 0.172831f;
                           } else {
-                              return -0.075917f;
+                              return 0.341009f;
+                          }
+                      } else {
+                          if (features[14] < 93.809793f) {
+                              return 0.242677f;
+                          } else {
+                              return 0.013008f;
                           }
                       }
                   }
               } else {
-                  if (features[16] < 4.724108f) {
-                      if (features[22] < 2.945260f) {
-                          if (features[15] < 0.418106f) {
-                              return -0.246976f;
+                  if (features[17] < 0.256425f) {
+                      if (features[26] < 0.786869f) {
+                          if (features[22] < 1.069636f) {
+                              return 0.524024f;
                           } else {
-                              return 0.058436f;
+                              return -0.146458f;
                           }
                       } else {
-                          if (features[25] < -0.839777f) {
-                              return -0.334911f;
+                          if (features[25] < -0.059691f) {
+                              return -0.009995f;
                           } else {
-                              return -0.184170f;
+                              return -0.670452f;
                           }
                       }
                   } else {
-                      if (features[21] < -1.506385f) {
-                          return -1.953448f;
-                      } else {
-                          if (features[0] < 33.088662f) {
-                              return -0.689163f;
+                      if (features[19] < 1.372739f) {
+                          if (features[25] < 0.479971f) {
+                              return -0.223891f;
                           } else {
-                              return -0.252772f;
+                              return 0.621480f;
+                          }
+                      } else {
+                          if (features[25] < -0.413294f) {
+                              return 0.014529f;
+                          } else {
+                              return 2.026078f;
                           }
                       }
                   }
               }
           } else {
-              if (features[25] < 0.383106f) {
-                  if (features[21] < -0.915710f) {
-                      if (features[26] < -0.291743f) {
-                          return 0.821870f;
-                      } else {
-                          if (features[10] < 0.385652f) {
-                              return 0.000317f;
+              if (features[25] < 0.942797f) {
+                  if (features[20] < 0.293320f) {
+                      if (features[16] < 6.218031f) {
+                          if (features[22] < 3.040193f) {
+                              return 0.025175f;
                           } else {
-                              return -0.084957f;
+                              return -0.017018f;
                           }
+                      } else {
+                          return 0.302363f;
                       }
                   } else {
-                      if (features[26] < 0.131840f) {
-                          if (features[22] < 4.257512f) {
-                              return 0.382042f;
+                      if (features[25] < 0.114983f) {
+                          if (features[3] < 0.001787f) {
+                              return -0.054424f;
                           } else {
-                              return -0.192183f;
+                              return 0.012475f;
                           }
                       } else {
-                          if (features[22] < 0.977492f) {
-                              return 0.000000f;
+                          if (features[26] < -0.450394f) {
+                              return -0.046552f;
                           } else {
-                              return -0.760031f;
+                              return 0.277258f;
                           }
                       }
                   }
               } else {
-                  if (features[25] < 0.617711f) {
-                      if (features[0] < 33.587072f) {
-                          if (features[5] < 0.720805f) {
-                              return 0.096198f;
+                  if (features[22] < 4.034475f) {
+                      if (features[25] < 0.987636f) {
+                          if (features[25] < 0.973566f) {
+                              return 0.230505f;
                           } else {
-                              return -0.218747f;
+                              return 0.695297f;
                           }
                       } else {
-                          return -0.489444f;
+                          if (features[17] < 0.929398f) {
+                              return 1.519684f;
+                          } else {
+                              return 2.356054f;
+                          }
                       }
                   } else {
-                      if (features[25] < 0.749284f) {
-                          if (features[14] < 65.262723f) {
-                              return -0.975750f;
+                      if (features[21] < 3.920498f) {
+                          if (features[22] < 5.687176f) {
+                              return 1.086995f;
                           } else {
-                              return 0.038337f;
+                              return 0.667212f;
                           }
                       } else {
-                          if (features[26] < 0.194502f) {
-                              return 0.662357f;
+                          if (features[16] < 5.694974f) {
+                              return 1.359014f;
                           } else {
-                              return 0.181335f;
+                              return 1.056704f;
                           }
                       }
                   }
@@ -229,109 +261,125 @@ static inline float forecast_log_light_tree_1(const float *features, int32_t fea
 
 static inline float forecast_log_light_tree_2(const float *features, int32_t features_length) {
           if (features[25] < -0.139243f) {
-              if (features[22] < 3.770285f) {
-                  if (features[22] < 3.659486f) {
-                      if (features[16] < 2.824501f) {
-                          if (features[26] < 0.823127f) {
-                              return 0.148329f;
+              if (features[16] < 1.789878f) {
+                  if (features[26] < 0.277270f) {
+                      if (features[16] < 1.089109f) {
+                          if (features[17] < -0.084307f) {
+                              return 2.327593f;
                           } else {
-                              return -0.202241f;
+                              return 1.528853f;
                           }
                       } else {
-                          if (features[8] < 95.036013f) {
-                              return -0.168387f;
+                          if (features[26] < -0.065660f) {
+                              return -0.441123f;
                           } else {
-                              return -0.078973f;
+                              return 1.166132f;
                           }
                       }
                   } else {
-                      if (features[14] < 86.824765f) {
-                          return -0.344304f;
+                      if (features[16] < 1.032976f) {
+                          if (features[16] < 0.967502f) {
+                              return 0.003683f;
+                          } else {
+                              return -0.302699f;
+                          }
                       } else {
-                          return -0.619132f;
+                          if (features[25] < -0.569986f) {
+                              return 0.463248f;
+                          } else {
+                              return 0.004681f;
+                          }
                       }
                   }
               } else {
-                  if (features[25] < -0.864852f) {
-                      if (features[17] < -0.141001f) {
-                          if (features[26] < -0.089915f) {
-                              return -0.867501f;
+                  if (features[26] < 0.372285f) {
+                      if (features[26] < -0.595948f) {
+                          if (features[25] < -0.658840f) {
+                              return -0.316915f;
                           } else {
-                              return -3.783911f;
+                              return -0.119340f;
                           }
                       } else {
-                          if (features[6] < 27.959249f) {
-                              return -0.255276f;
+                          if (features[22] < 3.515747f) {
+                              return -0.089063f;
                           } else {
-                              return -0.765538f;
+                              return -0.718570f;
                           }
                       }
                   } else {
-                      if (features[14] < 58.096422f) {
-                          if (features[13] < -0.259201f) {
-                              return -0.035796f;
+                      if (features[8] < 95.144886f) {
+                          if (features[21] < 0.102881f) {
+                              return 0.005118f;
                           } else {
-                              return 0.472818f;
+                              return -0.040527f;
                           }
                       } else {
-                          if (features[12] < 5.345571f) {
-                              return -0.382228f;
+                          if (features[4] < 0.024558f) {
+                              return -0.087777f;
                           } else {
-                              return 0.258710f;
+                              return -0.508270f;
                           }
                       }
                   }
               }
           } else {
-              if (features[25] < 0.561697f) {
-                  if (features[25] < 0.150495f) {
-                      if (features[26] < -0.261942f) {
-                          if (features[20] < 0.621210f) {
-                              return -0.009901f;
+              if (features[21] < 1.217853f) {
+                  if (features[22] < 1.795269f) {
+                      if (features[26] < 0.743149f) {
+                          if (features[25] < 0.754046f) {
+                              return 0.021180f;
                           } else {
-                              return -0.656888f;
+                              return 0.640374f;
                           }
                       } else {
-                          if (features[16] < 1.577383f) {
-                              return -0.105385f;
+                          if (features[22] < 0.454177f) {
+                              return 0.238638f;
                           } else {
-                              return -0.695704f;
+                              return -0.107833f;
                           }
                       }
                   } else {
-                      if (features[13] < 3.905156f) {
-                          if (features[25] < 0.176638f) {
-                              return -0.407736f;
+                      if (features[26] < 0.603902f) {
+                          if (features[22] < 5.573819f) {
+                              return 0.237462f;
                           } else {
-                              return -0.024394f;
+                              return -0.118273f;
                           }
                       } else {
-                          return 0.684111f;
+                          if (features[16] < 2.412846f) {
+                              return -0.147313f;
+                          } else {
+                              return -1.161130f;
+                          }
                       }
                   }
               } else {
-                  if (features[25] < 0.678126f) {
-                      if (features[6] < 31.698456f) {
-                          if (features[23] < 0.322343f) {
-                              return 0.060695f;
+                  if (features[16] < 6.833010f) {
+                      if (features[20] < 0.721411f) {
+                          if (features[21] < 2.102415f) {
+                              return 0.231847f;
                           } else {
-                              return -0.745703f;
+                              return 0.968588f;
                           }
                       } else {
-                          return -0.758843f;
+                          if (features[26] < 0.356992f) {
+                              return 1.285857f;
+                          } else {
+                              return -0.391995f;
+                          }
                       }
                   } else {
-                      if (features[25] < 0.874216f) {
-                          if (features[26] < 0.454081f) {
-                              return 0.471929f;
+                      if (features[26] < -0.476749f) {
+                          if (features[16] < 8.204990f) {
+                              return 0.094213f;
                           } else {
-                              return -0.000413f;
+                              return -0.100225f;
                           }
                       } else {
-                          if (features[25] < 0.926923f) {
-                              return 0.171398f;
+                          if (features[22] < 7.662912f) {
+                              return 0.522461f;
                           } else {
-                              return 0.709122f;
+                              return 0.218038f;
                           }
                       }
                   }
@@ -341,110 +389,126 @@ static inline float forecast_log_light_tree_2(const float *features, int32_t fea
         
 
 static inline float forecast_log_light_tree_3(const float *features, int32_t features_length) {
-          if (features[25] < -0.417438f) {
-              if (features[6] < 32.447047f) {
-                  if (features[22] < 4.216886f) {
-                      if (features[25] < -0.962341f) {
-                          if (features[16] < 0.996092f) {
-                              return 0.891028f;
+          if (features[23] < 0.500817f) {
+              if (features[22] < 1.780280f) {
+                  if (features[22] < 1.092986f) {
+                      if (features[25] < 0.973250f) {
+                          if (features[16] < 0.906939f) {
+                              return 0.308529f;
                           } else {
-                              return -0.023252f;
+                              return -0.178923f;
                           }
                       } else {
-                          if (features[4] < -0.222562f) {
-                              return -0.052570f;
+                          if (features[25] < 0.984299f) {
+                              return 2.264071f;
                           } else {
-                              return -0.202272f;
+                              return 3.104320f;
                           }
                       }
                   } else {
-                      if (features[25] < -0.735654f) {
-                          if (features[26] < -0.232697f) {
-                              return -0.530054f;
+                      if (features[25] < 0.962551f) {
+                          if (features[19] < -0.526260f) {
+                              return 0.479581f;
                           } else {
-                              return -2.407171f;
+                              return -0.220095f;
                           }
                       } else {
-                          if (features[20] < 0.005753f) {
-                              return 0.081795f;
+                          if (features[25] < 0.967182f) {
+                              return -0.883886f;
                           } else {
-                              return -0.557568f;
+                              return 1.875484f;
                           }
                       }
                   }
               } else {
-                  if (features[8] < 71.087571f) {
-                      if (features[0] < 34.690314f) {
-                          if (features[4] < -0.346829f) {
-                              return -1.242819f;
+                  if (features[25] < -0.879300f) {
+                      if (features[26] < -0.097094f) {
+                          if (features[26] < -0.369043f) {
+                              return -0.622101f;
                           } else {
-                              return -0.296832f;
+                              return -0.987952f;
                           }
                       } else {
-                          if (features[22] < 6.753820f) {
-                              return 0.449725f;
+                          if (features[26] < -0.007616f) {
+                              return -1.319314f;
                           } else {
-                              return -0.240185f;
+                              return 0.153740f;
                           }
                       }
                   } else {
-                      return -1.129753f;
+                      if (features[26] < 0.724063f) {
+                          if (features[21] < 2.576881f) {
+                              return -0.084956f;
+                          } else {
+                              return 0.960051f;
+                          }
+                      } else {
+                          if (features[23] < 0.108232f) {
+                              return -0.189167f;
+                          } else {
+                              return -1.328548f;
+                          }
+                      }
                   }
               }
           } else {
-              if (features[25] < 0.067041f) {
-                  if (features[20] < 0.160517f) {
-                      if (features[11] < 1.819196f) {
-                          if (features[8] < 69.428200f) {
-                              return -0.107153f;
+              if (features[25] < 0.829005f) {
+                  if (features[16] < 5.660107f) {
+                      if (features[16] < 0.502512f) {
+                          if (features[26] < 0.347042f) {
+                              return 2.356617f;
                           } else {
-                              return -0.295493f;
+                              return 0.356243f;
                           }
                       } else {
-                          if (features[19] < -0.079083f) {
-                              return 0.552761f;
+                          if (features[16] < 1.537778f) {
+                              return 0.187151f;
                           } else {
-                              return 0.049532f;
+                              return -0.198736f;
                           }
                       }
                   } else {
-                      if (features[0] < 28.764766f) {
-                          return -0.451107f;
-                      } else {
-                          if (features[23] < 0.499606f) {
-                              return -0.652513f;
+                      if (features[19] < -0.455940f) {
+                          if (features[16] < 6.553722f) {
+                              return -0.106515f;
                           } else {
-                              return -0.850348f;
+                              return 0.110271f;
+                          }
+                      } else {
+                          if (features[26] < -0.683275f) {
+                              return -0.826651f;
+                          } else {
+                              return -0.153327f;
                           }
                       }
                   }
               } else {
-                  if (features[26] < 0.382409f) {
-                      if (features[26] < -0.110623f) {
-                          if (features[16] < 5.915564f) {
-                              return 0.354777f;
+                  if (features[25] < 0.931368f) {
+                      if (features[19] < 0.303389f) {
+                          if (features[20] < -0.649751f) {
+                              return 0.507775f;
                           } else {
-                              return -0.207608f;
+                              return 0.154310f;
                           }
                       } else {
-                          if (features[25] < 0.951164f) {
-                              return -0.001772f;
+                          if (features[16] < 5.648075f) {
+                              return -0.298053f;
                           } else {
-                              return 1.014022f;
+                              return 0.273378f;
                           }
                       }
                   } else {
-                      if (features[16] < 1.764431f) {
-                          if (features[22] < 0.696295f) {
-                              return -0.000947f;
+                      if (features[18] < 1.433980f) {
+                          if (features[25] < 0.975641f) {
+                              return 0.416725f;
                           } else {
-                              return -0.395042f;
+                              return 1.435047f;
                           }
                       } else {
-                          if (features[25] < 0.229215f) {
-                              return -1.073032f;
+                          if (features[16] < 3.187724f) {
+                              return 2.347489f;
                           } else {
-                              return -0.021447f;
+                              return 1.852072f;
                           }
                       }
                   }
@@ -457,61 +521,61 @@ static inline float forecast_log_light_tree_4(const float *features, int32_t fea
           if (features[25] < 0.541385f) {
               if (features[22] < 4.037165f) {
                   if (features[16] < 1.367463f) {
-                      if (features[25] < -0.783890f) {
-                          if (features[0] < 29.060665f) {
-                              return 1.231930f;
+                      if (features[25] < -0.785733f) {
+                          if (features[25] < -0.944504f) {
+                              return 1.811814f;
                           } else {
-                              return 0.059606f;
+                              return 0.022727f;
                           }
                       } else {
-                          if (features[22] < 0.369989f) {
-                              return -0.002460f;
+                          if (features[16] < 0.992688f) {
+                              return 0.183635f;
                           } else {
-                              return -0.137600f;
+                              return -0.201078f;
                           }
                       }
                   } else {
-                      if (features[26] < -0.691259f) {
-                          if (features[14] < 76.600571f) {
-                              return 0.778903f;
+                      if (features[22] < 2.907357f) {
+                          if (features[25] < -0.195747f) {
+                              return 0.067799f;
                           } else {
-                              return -0.089770f;
+                              return -0.397504f;
                           }
                       } else {
-                          if (features[22] < 3.581729f) {
-                              return -0.161794f;
+                          if (features[25] < -0.752440f) {
+                              return -0.188894f;
                           } else {
-                              return -0.559012f;
+                              return -0.347362f;
                           }
                       }
                   }
               } else {
                   if (features[25] < -0.362267f) {
-                      if (features[21] < -1.491277f) {
-                          if (features[0] < 30.889234f) {
-                              return -0.603020f;
+                      if (features[26] < -0.538693f) {
+                          if (features[26] < -0.908634f) {
+                              return -0.020359f;
                           } else {
-                              return -2.375318f;
+                              return -0.226515f;
                           }
                       } else {
-                          if (features[0] < 35.283062f) {
-                              return -0.482823f;
+                          if (features[25] < -0.973231f) {
+                              return -1.055080f;
                           } else {
-                              return 0.193544f;
+                              return -0.755384f;
                           }
                       }
                   } else {
-                      if (features[20] < -0.282521f) {
-                          if (features[20] < -1.349310f) {
-                              return 0.747802f;
+                      if (features[16] < 7.651016f) {
+                          if (features[26] < -0.973928f) {
+                              return 0.005957f;
                           } else {
-                              return 0.111671f;
+                              return -0.136179f;
                           }
                       } else {
                           if (features[26] < -0.924552f) {
-                              return -0.337506f;
+                              return -0.366982f;
                           } else {
-                              return -0.061626f;
+                              return -0.637503f;
                           }
                       }
                   }
@@ -519,57 +583,61 @@ static inline float forecast_log_light_tree_4(const float *features, int32_t fea
           } else {
               if (features[25] < 0.908418f) {
                   if (features[25] < 0.707295f) {
-                      if (features[14] < 64.929070f) {
-                          return -0.894810f;
-                      } else {
-                          if (features[22] < 5.838154f) {
-                              return 0.071749f;
+                      if (features[16] < 5.027555f) {
+                          if (features[21] < -0.055604f) {
+                              return 0.095808f;
                           } else {
-                              return -0.370419f;
+                              return -0.077373f;
+                          }
+                      } else {
+                          if (features[25] < 0.629295f) {
+                              return -0.411766f;
+                          } else {
+                              return -0.200989f;
                           }
                       }
                   } else {
-                      if (features[22] < 1.901959f) {
-                          if (features[25] < 0.791522f) {
-                              return -0.015821f;
+                      if (features[25] < 0.791522f) {
+                          if (features[22] < 6.942959f) {
+                              return 0.020791f;
                           } else {
-                              return 0.000000f;
+                              return -0.130913f;
                           }
                       } else {
-                          if (features[25] < 0.768411f) {
-                              return 0.133972f;
+                          if (features[26] < 0.398075f) {
+                              return 0.220155f;
                           } else {
-                              return 0.570157f;
+                              return 0.025666f;
                           }
                       }
                   }
               } else {
-                  if (features[25] < 0.956038f) {
-                      if (features[26] < 0.052446f) {
-                          if (features[7] < 0.154874f) {
-                              return 0.316714f;
+                  if (features[25] < 0.969757f) {
+                      if (features[26] < -0.233525f) {
+                          if (features[26] < -0.260577f) {
+                              return 0.459828f;
                           } else {
-                              return 0.540445f;
+                              return 0.662265f;
                           }
                       } else {
-                          if (features[10] < -0.051282f) {
-                              return 0.065491f;
+                          if (features[16] < 0.431198f) {
+                              return 0.356737f;
                           } else {
-                              return -0.005641f;
+                              return -0.209387f;
                           }
                       }
                   } else {
-                      if (features[16] < 2.518033f) {
-                          if (features[14] < 84.476183f) {
-                              return 1.016038f;
+                      if (features[22] < 2.010216f) {
+                          if (features[25] < 0.978131f) {
+                              return 1.219409f;
                           } else {
-                              return 1.604753f;
+                              return 2.499802f;
                           }
                       } else {
-                          if (features[20] < 2.396363f) {
-                              return 0.422069f;
+                          if (features[25] < 0.981312f) {
+                              return 0.803748f;
                           } else {
-                              return 1.295713f;
+                              return 1.302409f;
                           }
                       }
                   }
@@ -580,105 +648,125 @@ static inline float forecast_log_light_tree_4(const float *features, int32_t fea
 
 static inline float forecast_log_light_tree_5(const float *features, int32_t features_length) {
           if (features[25] < 0.579987f) {
-              if (features[22] < 1.437681f) {
-                  if (features[25] < -0.252850f) {
-                      if (features[6] < 28.327657f) {
-                          return 0.862530f;
-                      } else {
-                          if (features[1] < 0.021244f) {
-                              return -0.010170f;
+              if (features[16] < 0.957124f) {
+                  if (features[25] < -0.253350f) {
+                      if (features[26] < 0.477293f) {
+                          if (features[18] < -0.214548f) {
+                              return 2.420856f;
                           } else {
-                              return 0.548381f;
+                              return 1.364119f;
+                          }
+                      } else {
+                          if (features[4] < -0.225746f) {
+                              return -0.115926f;
+                          } else {
+                              return 0.133419f;
                           }
                       }
                   } else {
-                      if (features[2] < -0.156162f) {
-                          return -0.094279f;
-                      } else {
-                          if (features[22] < 0.581359f) {
-                              return -0.003668f;
+                      if (features[16] < 0.657826f) {
+                          if (features[21] < -0.902713f) {
+                              return 0.314949f;
                           } else {
-                              return -0.065322f;
+                              return 0.182109f;
+                          }
+                      } else {
+                          if (features[25] < 0.535547f) {
+                              return -0.065299f;
+                          } else {
+                              return 0.050281f;
                           }
                       }
                   }
               } else {
-                  if (features[26] < -0.428510f) {
-                      if (features[25] < -0.125746f) {
-                          if (features[6] < 27.258655f) {
-                              return 0.014328f;
+                  if (features[16] < 3.797032f) {
+                      if (features[26] < 0.904308f) {
+                          if (features[22] < 4.128359f) {
+                              return -0.046827f;
                           } else {
-                              return -0.312669f;
+                              return -0.886633f;
                           }
                       } else {
-                          if (features[16] < 5.633969f) {
-                              return 0.288102f;
+                          if (features[26] < 0.968670f) {
+                              return -0.092417f;
                           } else {
-                              return -0.279486f;
+                              return -0.737830f;
                           }
                       }
                   } else {
-                      if (features[22] < 3.817425f) {
-                          if (features[14] < 72.633187f) {
-                              return -0.089727f;
+                      if (features[25] < -0.307314f) {
+                          if (features[25] < -0.582463f) {
+                              return -0.570920f;
                           } else {
-                              return -0.274682f;
+                              return -0.072702f;
                           }
                       } else {
-                          if (features[19] < -0.218284f) {
-                              return -1.810106f;
+                          if (features[26] < -0.925096f) {
+                              return -0.047480f;
                           } else {
-                              return -0.627986f;
+                              return -0.436625f;
                           }
                       }
                   }
               }
           } else {
-              if (features[25] < 0.704633f) {
-                  if (features[8] < 61.572770f) {
-                      return -1.402805f;
-                  } else {
-                      if (features[20] < -0.025797f) {
-                          if (features[25] < 0.637455f) {
-                              return 0.349220f;
+              if (features[25] < 0.915804f) {
+                  if (features[16] < 0.268859f) {
+                      if (features[8] < 91.829042f) {
+                          if (features[14] < 78.824438f) {
+                              return 0.185968f;
                           } else {
-                              return 0.150921f;
+                              return 0.395663f;
                           }
                       } else {
-                          if (features[16] < 5.584741f) {
-                              return 0.042499f;
+                          if (features[23] < 0.252409f) {
+                              return 0.068991f;
                           } else {
-                              return -0.269238f;
+                              return 0.370803f;
+                          }
+                      }
+                  } else {
+                      if (features[25] < 0.869169f) {
+                          if (features[25] < 0.630058f) {
+                              return -0.285754f;
+                          } else {
+                              return -0.066119f;
+                          }
+                      } else {
+                          if (features[26] < 0.316770f) {
+                              return 0.315213f;
+                          } else {
+                              return -0.114458f;
                           }
                       }
                   }
               } else {
-                  if (features[25] < 0.962926f) {
-                      if (features[26] < 0.257517f) {
-                          if (features[25] < 0.803437f) {
-                              return 0.232908f;
+                  if (features[25] < 0.971884f) {
+                      if (features[26] < 0.032772f) {
+                          if (features[22] < 7.147389f) {
+                              return 0.614695f;
                           } else {
-                              return 0.511500f;
+                              return 0.380913f;
                           }
                       } else {
-                          if (features[26] < 0.369386f) {
-                              return 0.074591f;
+                          if (features[22] < 0.840024f) {
+                              return 0.337775f;
                           } else {
-                              return 0.001811f;
+                              return -0.182577f;
                           }
                       }
                   } else {
-                      if (features[25] < 0.978875f) {
-                          if (features[20] < 0.611126f) {
-                              return 0.756330f;
+                      if (features[22] < 3.026998f) {
+                          if (features[21] < 1.658359f) {
+                              return 2.469303f;
                           } else {
-                              return 0.118801f;
+                              return 1.670955f;
                           }
                       } else {
-                          if (features[26] < -0.146436f) {
-                              return 0.422431f;
+                          if (features[26] < -0.159034f) {
+                              return 0.891219f;
                           } else {
-                              return 1.123864f;
+                              return 1.304019f;
                           }
                       }
                   }
@@ -690,116 +778,124 @@ static inline float forecast_log_light_tree_5(const float *features, int32_t fea
 static inline float forecast_log_light_tree_6(const float *features, int32_t features_length) {
           if (features[25] < -0.299532f) {
               if (features[16] < 3.480419f) {
-                  if (features[21] < -1.045330f) {
-                      if (features[6] < 27.427915f) {
-                          if (features[3] < -0.049468f) {
-                              return 1.092603f;
+                  if (features[16] < 1.413387f) {
+                      if (features[25] < -0.992869f) {
+                          if (features[26] < 0.082208f) {
+                              return 1.354719f;
                           } else {
-                              return 0.580720f;
+                              return 2.462344f;
                           }
                       } else {
-                          if (features[1] < -0.058443f) {
-                              return -0.261109f;
+                          if (features[4] < -0.029345f) {
+                              return -0.009129f;
                           } else {
-                              return 0.175572f;
+                              return 0.406024f;
                           }
                       }
                   } else {
-                      if (features[22] < 3.022111f) {
-                          if (features[25] < -0.974578f) {
-                              return 0.181403f;
+                      if (features[26] < -0.023587f) {
+                          if (features[26] < -0.476271f) {
+                              return 0.010812f;
                           } else {
-                              return -0.088792f;
+                              return -0.899364f;
                           }
                       } else {
-                          if (features[17] < -0.226458f) {
-                              return -0.428789f;
+                          if (features[16] < 2.343579f) {
+                              return 0.714260f;
                           } else {
-                              return -0.194268f;
+                              return -0.010812f;
                           }
                       }
                   }
               } else {
-                  if (features[21] < -1.095490f) {
-                      if (features[25] < -0.762982f) {
-                          if (features[25] < -0.992248f) {
-                              return -3.838305f;
+                  if (features[25] < -0.583809f) {
+                      if (features[25] < -0.861479f) {
+                          if (features[26] < -0.155564f) {
+                              return -0.844214f;
                           } else {
-                              return -0.883591f;
+                              return -0.367282f;
                           }
                       } else {
-                          if (features[21] < -1.404888f) {
-                              return 0.117447f;
+                          if (features[16] < 5.328019f) {
+                              return -0.061322f;
                           } else {
-                              return -0.468675f;
+                              return -0.341161f;
                           }
                       }
                   } else {
-                      if (features[0] < 28.773261f) {
-                          if (features[18] < -0.259540f) {
-                              return -0.011080f;
+                      if (features[20] < -0.251283f) {
+                          if (features[21] < -0.919697f) {
+                              return 0.095267f;
                           } else {
-                              return -0.264321f;
+                              return -0.019098f;
                           }
                       } else {
-                          if (features[8] < 72.985476f) {
-                              return -0.307115f;
+                          if (features[23] < 0.254172f) {
+                              return -0.073149f;
                           } else {
-                              return -1.113557f;
+                              return -0.341810f;
                           }
                       }
                   }
               }
           } else {
               if (features[25] < 0.828169f) {
-                  if (features[16] < 9.334044f) {
-                      if (features[25] < 0.402510f) {
-                          if (features[13] < 4.086720f) {
-                              return -0.198182f;
+                  if (features[22] < 1.181500f) {
+                      if (features[16] < 0.272284f) {
+                          if (features[18] < -0.283814f) {
+                              return 0.391794f;
                           } else {
-                              return 0.374895f;
+                              return 0.277919f;
                           }
                       } else {
-                          if (features[16] < 1.560875f) {
-                              return -0.000483f;
+                          if (features[16] < 0.641427f) {
+                              return 0.183453f;
                           } else {
-                              return 0.185348f;
+                              return -0.150233f;
                           }
                       }
                   } else {
-                      if (features[24] < 0.148412f) {
-                          return -0.701601f;
+                      if (features[26] < 0.472323f) {
+                          if (features[26] < -0.975550f) {
+                              return -0.019336f;
+                          } else {
+                              return -0.214033f;
+                          }
                       } else {
-                          return -1.490040f;
+                          if (features[16] < 3.228654f) {
+                              return -0.329766f;
+                          } else {
+                              return -0.916536f;
+                          }
                       }
                   }
               } else {
-                  if (features[25] < 0.928562f) {
-                      if (features[26] < -0.314808f) {
-                          if (features[25] < 0.864771f) {
-                              return 0.881550f;
+                  if (features[25] < 0.936797f) {
+                      if (features[26] < 0.061686f) {
+                          if (features[8] < 96.155689f) {
+                              return 0.292716f;
                           } else {
-                              return 0.321923f;
+                              return 0.991869f;
                           }
                       } else {
-                          if (features[9] < -0.158811f) {
-                              return 0.024049f;
+                          if (features[21] < -0.638644f) {
+                              return 0.326778f;
                           } else {
-                              return -0.000209f;
+                              return -0.034789f;
                           }
                       }
                   } else {
-                      if (features[25] < 0.956597f) {
-                          if (features[26] < -0.152028f) {
-                              return 0.402718f;
+                      if (features[25] < 0.974949f) {
+                          if (features[26] < 0.138422f) {
+                              return 0.588914f;
                           } else {
-                              return 0.029409f;
+                              return 0.104045f;
                           }
                       } else {
-                          if (features[6] < 26.414487f) {
-                              return 0.391609f;
+                          if (features[22] < 1.381502f) {
+                              return 2.592644f;
                           } else {
-                              return 0.930193f;
+                              return 1.355752f;
                           }
                       }
                   }
@@ -809,93 +905,129 @@ static inline float forecast_log_light_tree_6(const float *features, int32_t fea
         
 
 static inline float forecast_log_light_tree_7(const float *features, int32_t features_length) {
-          if (features[0] < 31.904748f) {
-              if (features[25] < 0.820433f) {
-                  if (features[25] < 0.584387f) {
-                      if (features[26] < 0.953376f) {
-                          if (features[22] < 2.838061f) {
-                              return 0.038492f;
+          if (features[23] < 0.418557f) {
+              if (features[25] < 0.973310f) {
+                  if (features[16] < 2.532684f) {
+                      if (features[16] < 0.762610f) {
+                          if (features[26] < 0.236185f) {
+                              return 2.507580f;
                           } else {
-                              return -0.202542f;
+                              return 0.275152f;
                           }
                       } else {
-                          if (features[16] < 2.187193f) {
-                              return -0.151063f;
+                          if (features[25] < -0.483424f) {
+                              return 0.384387f;
                           } else {
-                              return -0.626195f;
+                              return -0.228128f;
                           }
                       }
                   } else {
-                      if (features[5] < 0.793169f) {
-                          if (features[26] < -0.005585f) {
-                              return 0.358380f;
+                      if (features[25] < 0.133884f) {
+                          if (features[18] < -0.110453f) {
+                              return -0.429141f;
                           } else {
-                              return 0.000596f;
+                              return -0.218840f;
                           }
                       } else {
-                          if (features[6] < 29.937667f) {
-                              return 0.091434f;
+                          if (features[21] < 0.904497f) {
+                              return -0.153002f;
                           } else {
-                              return -0.722199f;
+                              return 0.303585f;
                           }
                       }
                   }
               } else {
-                  if (features[23] < 0.120616f) {
-                      if (features[25] < 0.969921f) {
-                          if (features[21] < 0.231221f) {
-                              return 0.071878f;
+                  if (features[22] < 1.591295f) {
+                      if (features[25] < 0.978916f) {
+                          if (features[22] < 0.867707f) {
+                              return 2.065276f;
                           } else {
-                              return 0.461212f;
+                              return 1.294894f;
                           }
                       } else {
-                          if (features[16] < 0.600802f) {
-                              return 1.371656f;
+                          if (features[25] < 0.984125f) {
+                              return 2.234148f;
                           } else {
-                              return 0.424912f;
+                              return 3.018214f;
                           }
                       }
                   } else {
-                      if (features[26] < -0.209018f) {
-                          if (features[26] < -0.500066f) {
-                              return 1.239705f;
+                      if (features[8] < 71.250236f) {
+                          if (features[13] < 1.198495f) {
+                              return 0.472157f;
                           } else {
-                              return 0.274540f;
+                              return 0.880260f;
                           }
                       } else {
-                          if (features[19] < 0.442732f) {
-                              return 0.585269f;
+                          if (features[25] < 0.982232f) {
+                              return 0.868941f;
                           } else {
-                              return 1.103072f;
+                              return 1.285656f;
                           }
                       }
                   }
               }
           } else {
-              if (features[6] < 35.884933f) {
-                  if (features[16] < 9.315662f) {
-                      if (features[14] < 61.633845f) {
-                          if (features[16] < 3.472898f) {
-                              return 0.274576f;
+              if (features[25] < 0.913264f) {
+                  if (features[20] < 0.519265f) {
+                      if (features[22] < 1.451830f) {
+                          if (features[26] < 0.543102f) {
+                              return 0.900094f;
                           } else {
-                              return -0.045623f;
+                              return 0.250924f;
                           }
                       } else {
-                          if (features[5] < -0.161702f) {
-                              return -0.642058f;
+                          if (features[19] < -0.864102f) {
+                              return 0.082529f;
                           } else {
-                              return -0.229950f;
+                              return -0.331528f;
                           }
                       }
                   } else {
-                      if (features[5] < 2.206264f) {
-                          return -1.304763f;
+                      if (features[25] < -0.936723f) {
+                          if (features[14] < 74.130248f) {
+                              return 0.015996f;
+                          } else {
+                              return -0.022346f;
+                          }
                       } else {
-                          return -0.159429f;
+                          if (features[26] < 0.914045f) {
+                              return -0.220209f;
+                          } else {
+                              return -1.202374f;
+                          }
                       }
                   }
               } else {
-                  return 0.400926f;
+                  if (features[26] < -0.300399f) {
+                      if (features[25] < 0.944012f) {
+                          if (features[20] < 1.146736f) {
+                              return 0.420082f;
+                          } else {
+                              return 0.283869f;
+                          }
+                      } else {
+                          if (features[23] < 0.532169f) {
+                              return 0.451738f;
+                          } else {
+                              return 0.298516f;
+                          }
+                      }
+                  } else {
+                      if (features[26] < 0.033409f) {
+                          if (features[25] < 0.974209f) {
+                              return 0.600999f;
+                          } else {
+                              return 1.246589f;
+                          }
+                      } else {
+                          if (features[25] < 0.961720f) {
+                              return 0.083672f;
+                          } else {
+                              return 2.132192f;
+                          }
+                      }
+                  }
               }
           }
         }
@@ -905,81 +1037,125 @@ static inline float forecast_log_light_tree_8(const float *features, int32_t fea
           if (features[25] < 0.140360f) {
               if (features[16] < 2.228990f) {
                   if (features[25] < -0.906976f) {
-                      if (features[4] < -0.621252f) {
-                          return -0.333600f;
-                      } else {
-                          if (features[26] < 0.236403f) {
-                              return 0.792115f;
+                      if (features[16] < 1.068988f) {
+                          if (features[26] < 0.253194f) {
+                              return 2.119827f;
                           } else {
-                              return -0.351905f;
+                              return -0.279172f;
+                          }
+                      } else {
+                          if (features[26] < -0.011423f) {
+                              return -0.836901f;
+                          } else {
+                              return 1.373765f;
                           }
                       }
                   } else {
-                      if (features[22] < 0.863749f) {
-                          if (features[4] < -0.158996f) {
-                              return -0.053541f;
+                      if (features[25] < -0.277505f) {
+                          if (features[1] < -0.006110f) {
+                              return 0.067623f;
                           } else {
-                              return 0.066525f;
+                              return 0.267058f;
                           }
                       } else {
-                          if (features[26] < 0.858956f) {
-                              return 0.106488f;
+                          if (features[16] < 1.683275f) {
+                              return -0.024393f;
                           } else {
-                              return -0.427560f;
+                              return -0.707645f;
                           }
                       }
                   }
               } else {
-                  if (features[6] < 35.769730f) {
-                      if (features[16] < 4.301980f) {
-                          if (features[5] < 0.644094f) {
-                              return -0.189859f;
+                  if (features[26] < 0.992078f) {
+                      if (features[26] < 0.272132f) {
+                          if (features[26] < -0.894478f) {
+                              return -0.050321f;
                           } else {
-                              return 0.146669f;
+                              return -0.459137f;
                           }
                       } else {
-                          if (features[26] < -0.914345f) {
-                              return -0.284250f;
+                          if (features[14] < 97.470714f) {
+                              return -0.007450f;
                           } else {
-                              return -0.780087f;
+                              return -0.447620f;
                           }
                       }
                   } else {
-                      return 0.374471f;
+                      if (features[25] < -0.009027f) {
+                          if (features[16] < 2.773052f) {
+                              return 0.467768f;
+                          } else {
+                              return -0.102049f;
+                          }
+                      } else {
+                          if (features[22] < 3.391838f) {
+                              return -2.228189f;
+                          } else {
+                              return -2.531486f;
+                          }
+                      }
                   }
               }
           } else {
-              if (features[25] < 0.249106f) {
-                  if (features[16] < 0.724352f) {
-                      return 0.000000f;
-                  } else {
-                      if (features[26] < -0.950278f) {
-                          if (features[21] < 0.647016f) {
-                              return 0.007138f;
+              if (features[21] < 2.357009f) {
+                  if (features[25] < 0.723919f) {
+                      if (features[16] < 5.323276f) {
+                          if (features[20] < 0.150524f) {
+                              return 0.057794f;
                           } else {
-                              return -0.703572f;
+                              return -0.154623f;
                           }
                       } else {
-                          return -1.180489f;
+                          if (features[25] < 0.466671f) {
+                              return -0.127457f;
+                          } else {
+                              return -0.377293f;
+                          }
+                      }
+                  } else {
+                      if (features[26] < 0.214918f) {
+                          if (features[25] < 0.871878f) {
+                              return 0.079314f;
+                          } else {
+                              return 1.344612f;
+                          }
+                      } else {
+                          if (features[26] < 0.253245f) {
+                              return 1.210569f;
+                          } else {
+                              return 0.000833f;
+                          }
                       }
                   }
               } else {
-                  if (features[24] < 0.056410f) {
-                      if (features[25] < 0.979584f) {
-                          if (features[26] < 0.698162f) {
-                              return 0.224676f;
+                  if (features[16] < 5.638694f) {
+                      if (features[22] < 2.132049f) {
+                          if (features[26] < 0.057024f) {
+                              return 1.501816f;
                           } else {
-                              return 0.001100f;
+                              return 2.023227f;
                           }
                       } else {
-                          if (features[16] < 0.886861f) {
-                              return 1.671263f;
+                          if (features[8] < 85.876762f) {
+                              return 1.234243f;
                           } else {
-                              return 0.783404f;
+                              return 1.381885f;
                           }
                       }
                   } else {
-                      return -1.402119f;
+                      if (features[26] < -0.295188f) {
+                          if (features[25] < 0.894413f) {
+                              return -0.093245f;
+                          } else {
+                              return 0.360301f;
+                          }
+                      } else {
+                          if (features[22] < 5.959567f) {
+                              return 1.054410f;
+                          } else {
+                              return 0.710759f;
+                          }
+                      }
                   }
               }
           }
@@ -987,173 +1163,253 @@ static inline float forecast_log_light_tree_8(const float *features, int32_t fea
         
 
 static inline float forecast_log_light_tree_9(const float *features, int32_t features_length) {
-          if (features[22] < 5.651893f) {
+          if (features[8] < 86.360412f) {
               if (features[25] < 0.834789f) {
-                  if (features[25] < -0.130347f) {
-                      if (features[22] < 3.841227f) {
-                          if (features[16] < 2.774318f) {
-                              return 0.060839f;
+                  if (features[16] < 3.686217f) {
+                      if (features[16] < 1.444268f) {
+                          if (features[25] < -0.569598f) {
+                              return 1.662220f;
                           } else {
-                              return -0.193871f;
+                              return 0.069998f;
                           }
                       } else {
-                          if (features[25] < -0.949620f) {
-                              return -1.428584f;
+                          if (features[26] < 0.961547f) {
+                              return -0.083286f;
                           } else {
-                              return -0.326960f;
+                              return -0.712207f;
                           }
                       }
                   } else {
-                      if (features[25] < 0.231236f) {
-                          if (features[16] < 0.571748f) {
-                              return -0.004308f;
+                      if (features[16] < 6.393934f) {
+                          if (features[25] < -0.973250f) {
+                              return -0.975060f;
                           } else {
-                              return -0.495468f;
+                              return -0.357034f;
                           }
                       } else {
-                          if (features[26] < 0.118662f) {
-                              return 0.403138f;
+                          if (features[16] < 9.380801f) {
+                              return -0.195336f;
                           } else {
-                              return -0.004248f;
+                              return -0.902160f;
                           }
                       }
                   }
               } else {
-                  if (features[26] < 0.361436f) {
-                      if (features[22] < 3.019922f) {
-                          if (features[25] < 0.977991f) {
-                              return 0.459891f;
+                  if (features[25] < 0.961278f) {
+                      if (features[16] < 2.820260f) {
+                          if (features[16] < 1.001240f) {
+                              return 0.136287f;
                           } else {
-                              return 1.116977f;
+                              return -0.282740f;
                           }
                       } else {
-                          if (features[26] < -0.476328f) {
-                              return 0.674516f;
+                          if (features[25] < 0.943751f) {
+                              return 0.321544f;
                           } else {
-                              return 0.269865f;
+                              return 0.542027f;
                           }
                       }
                   } else {
-                      if (features[13] < -0.044137f) {
-                          return 0.016853f;
-                      } else {
-                          if (features[3] < 0.031255f) {
-                              return 0.000725f;
+                      if (features[25] < 0.984016f) {
+                          if (features[25] < 0.976247f) {
+                              return 0.530372f;
                           } else {
-                              return -0.017438f;
+                              return 1.185668f;
+                          }
+                      } else {
+                          if (features[21] < 1.810435f) {
+                              return 2.405073f;
+                          } else {
+                              return 1.312036f;
                           }
                       }
                   }
               }
           } else {
-              if (features[26] < -0.205129f) {
-                  if (features[25] < 0.763976f) {
-                      if (features[8] < 70.099786f) {
-                          if (features[4] < -0.518636f) {
-                              return 0.157079f;
+              if (features[25] < 0.879072f) {
+                  if (features[26] < 0.976825f) {
+                      if (features[21] < -2.647912f) {
+                          if (features[25] < -0.855827f) {
+                              return 0.743109f;
                           } else {
-                              return -0.238714f;
+                              return 0.328865f;
                           }
                       } else {
-                          if (features[25] < -0.585489f) {
-                              return -0.981993f;
+                          if (features[16] < 4.074755f) {
+                              return -0.031814f;
                           } else {
-                              return -0.321601f;
+                              return -0.257321f;
                           }
                       }
                   } else {
-                      return 0.676221f;
+                      if (features[25] < 0.013493f) {
+                          if (features[26] < 0.996398f) {
+                              return -0.022610f;
+                          } else {
+                              return -0.578372f;
+                          }
+                      } else {
+                          if (features[16] < 2.724846f) {
+                              return -0.320939f;
+                          } else {
+                              return -2.389762f;
+                          }
+                      }
                   }
               } else {
-                  return -1.616141f;
+                  if (features[25] < 0.968865f) {
+                      if (features[16] < 3.388512f) {
+                          if (features[16] < 1.692852f) {
+                              return 0.031113f;
+                          } else {
+                              return -0.405107f;
+                          }
+                      } else {
+                          if (features[22] < 7.779986f) {
+                              return 0.487166f;
+                          } else {
+                              return 0.112682f;
+                          }
+                      }
+                  } else {
+                      if (features[16] < 0.828755f) {
+                          if (features[25] < 0.972623f) {
+                              return 1.493749f;
+                          } else {
+                              return 3.110347f;
+                          }
+                      } else {
+                          if (features[26] < -0.067596f) {
+                              return 1.064486f;
+                          } else {
+                              return 1.730428f;
+                          }
+                      }
+                  }
               }
           }
         }
         
 
 static inline float forecast_log_light_tree_10(const float *features, int32_t features_length) {
-          if (features[16] < 5.466821f) {
+          if (features[23] < 0.445279f) {
               if (features[25] < 0.109681f) {
-                  if (features[16] < 4.841691f) {
-                      if (features[16] < 1.130313f) {
-                          if (features[26] < 0.283895f) {
-                              return 0.766530f;
+                  if (features[25] < 0.043497f) {
+                      if (features[22] < 4.091969f) {
+                          if (features[16] < 1.394166f) {
+                              return 1.299439f;
                           } else {
-                              return -0.058511f;
+                              return -0.109096f;
                           }
                       } else {
-                          if (features[23] < 0.226281f) {
-                              return -0.244861f;
+                          if (features[26] < -0.621369f) {
+                              return -0.149264f;
                           } else {
-                              return -0.081961f;
+                              return -0.723287f;
                           }
                       }
                   } else {
-                      if (features[26] < -0.932567f) {
-                          if (features[17] < -0.368091f) {
-                              return 0.008836f;
+                      if (features[26] < -0.950483f) {
+                          if (features[16] < 7.088915f) {
+                              return 0.168135f;
                           } else {
-                              return -0.333738f;
+                              return -0.055342f;
                           }
                       } else {
-                          if (features[12] < 0.446274f) {
-                              return -0.706331f;
+                          if (features[22] < 1.969297f) {
+                              return -0.504179f;
                           } else {
-                              return -1.197721f;
+                              return -2.329349f;
                           }
                       }
                   }
               } else {
-                  if (features[23] < 0.070387f) {
-                      if (features[26] < 0.896617f) {
-                          if (features[26] < 0.335373f) {
-                              return 0.778066f;
+                  if (features[25] < 0.811472f) {
+                      if (features[16] < 3.576945f) {
+                          if (features[16] < 0.344557f) {
+                              return 0.298900f;
                           } else {
-                              return 0.002418f;
+                              return -0.171247f;
                           }
                       } else {
-                          if (features[16] < 1.290486f) {
-                              return -0.000566f;
+                          if (features[25] < 0.383749f) {
+                              return -0.025953f;
                           } else {
-                              return -1.414339f;
+                              return -0.283706f;
                           }
                       }
                   } else {
-                      if (features[26] < 0.240102f) {
-                          if (features[22] < 2.706137f) {
-                              return 1.231245f;
+                      if (features[17] < 0.714679f) {
+                          if (features[25] < 0.858289f) {
+                              return 0.111914f;
                           } else {
-                              return 0.398494f;
+                              return 0.649882f;
                           }
                       } else {
-                          if (features[4] < 0.061009f) {
-                              return -0.099748f;
+                          if (features[26] < 0.373906f) {
+                              return 2.666371f;
                           } else {
-                              return 0.079232f;
+                              return -0.244239f;
                           }
                       }
                   }
               }
           } else {
-              if (features[14] < 85.714049f) {
-                  if (features[21] < -1.042195f) {
-                      return -1.510624f;
-                  } else {
-                      if (features[6] < 35.734016f) {
-                          if (features[13] < -11.498533f) {
-                              return 0.094545f;
+              if (features[21] < 0.461032f) {
+                  if (features[26] < 0.027240f) {
+                      if (features[26] < -0.715202f) {
+                          if (features[19] < 0.119485f) {
+                              return 0.109110f;
                           } else {
-                              return -0.352174f;
+                              return -0.594846f;
                           }
                       } else {
-                          return 0.352350f;
+                          if (features[22] < 2.464894f) {
+                              return -0.220157f;
+                          } else {
+                              return -0.823643f;
+                          }
+                      }
+                  } else {
+                      if (features[26] < 0.259759f) {
+                          if (features[16] < 1.309089f) {
+                              return 2.366824f;
+                          } else {
+                              return 0.335617f;
+                          }
+                      } else {
+                          if (features[22] < 1.786614f) {
+                              return 0.181024f;
+                          } else {
+                              return -0.161801f;
+                          }
                       }
                   }
               } else {
-                  if (features[25] < 0.893017f) {
-                      return 0.147551f;
+                  if (features[25] < 0.186277f) {
+                      if (features[26] < 0.990913f) {
+                          if (features[26] < -0.983713f) {
+                              return -0.396005f;
+                          } else {
+                              return -0.007539f;
+                          }
+                      } else {
+                          return -2.762465f;
+                      }
                   } else {
-                      return 1.162011f;
+                      if (features[26] < 0.703957f) {
+                          if (features[25] < 0.867292f) {
+                              return -0.293570f;
+                          } else {
+                              return 1.306882f;
+                          }
+                      } else {
+                          if (features[20] < 0.881583f) {
+                              return -0.066903f;
+                          } else {
+                              return -0.366795f;
+                          }
+                      }
                   }
               }
           }
@@ -1161,97 +1417,129 @@ static inline float forecast_log_light_tree_10(const float *features, int32_t fe
         
 
 static inline float forecast_log_light_tree_11(const float *features, int32_t features_length) {
-          if (features[6] < 30.807323f) {
-              if (features[25] < 0.895404f) {
-                  if (features[26] < 0.271942f) {
-                      if (features[25] < -0.006698f) {
-                          if (features[16] < 1.978677f) {
-                              return 0.629379f;
+          if (features[22] < 2.960493f) {
+              if (features[26] < 0.375157f) {
+                  if (features[25] < -0.954989f) {
+                      if (features[22] < 1.370598f) {
+                          if (features[16] < 1.178120f) {
+                              return 2.187302f;
                           } else {
-                              return -0.222990f;
+                              return 0.091457f;
                           }
                       } else {
-                          if (features[26] < -0.588691f) {
-                              return 0.177530f;
+                          if (features[26] < 0.147838f) {
+                              return 0.544571f;
                           } else {
-                              return 0.716767f;
+                              return -0.013468f;
                           }
                       }
                   } else {
-                      if (features[22] < 1.107761f) {
-                          if (features[16] < 0.664910f) {
-                              return 0.003859f;
+                      if (features[25] < -0.163304f) {
+                          if (features[19] < 0.109553f) {
+                              return 0.042458f;
                           } else {
-                              return -0.371527f;
+                              return -0.056723f;
                           }
                       } else {
-                          if (features[6] < 29.992919f) {
-                              return -0.237926f;
+                          if (features[25] < 0.944520f) {
+                              return -0.022787f;
                           } else {
-                              return -0.568561f;
+                              return 1.543720f;
                           }
                       }
                   }
               } else {
-                  if (features[26] < 0.251018f) {
-                      if (features[22] < 1.854677f) {
-                          if (features[14] < 87.157736f) {
-                              return 1.223795f;
+                  if (features[22] < 0.801847f) {
+                      if (features[18] < 0.196226f) {
+                          if (features[19] < 0.604408f) {
+                              return 0.275966f;
                           } else {
-                              return 1.815115f;
+                              return -0.056670f;
                           }
                       } else {
-                          if (features[16] < 6.136044f) {
-                              return 0.389951f;
+                          if (features[16] < 0.880931f) {
+                              return 0.164957f;
                           } else {
-                              return 0.966537f;
+                              return -0.161577f;
                           }
                       }
                   } else {
-                      if (features[25] < 0.955028f) {
-                          if (features[5] < -0.241340f) {
-                              return 0.082216f;
+                      if (features[20] < -2.585678f) {
+                          if (features[16] < 0.693233f) {
+                              return 0.325844f;
                           } else {
-                              return -0.009841f;
+                              return 0.022524f;
                           }
                       } else {
-                          return 0.402207f;
+                          if (features[16] < 0.298919f) {
+                              return 0.349481f;
+                          } else {
+                              return -0.177526f;
+                          }
                       }
                   }
               }
           } else {
-              if (features[24] < 0.054671f) {
-                  if (features[25] < -0.835884f) {
-                      if (features[5] < -0.348628f) {
-                          if (features[25] < -0.971635f) {
-                              return -2.141648f;
+              if (features[25] < 0.300961f) {
+                  if (features[23] < 0.156167f) {
+                      if (features[23] < 0.136505f) {
+                          if (features[26] < -0.648535f) {
+                              return -0.101079f;
                           } else {
-                              return -0.490723f;
+                              return -0.217855f;
                           }
                       } else {
-                          if (features[25] < -0.879173f) {
-                              return -0.063148f;
+                          if (features[26] < -0.941530f) {
+                              return -0.040801f;
                           } else {
-                              return -0.281436f;
+                              return -0.476906f;
                           }
                       }
                   } else {
-                      if (features[0] < 31.389319f) {
-                          if (features[26] < 0.186377f) {
-                              return 0.249829f;
+                      if (features[26] < 0.521139f) {
+                          if (features[26] < -0.493510f) {
+                              return -0.139169f;
                           } else {
-                              return -0.066533f;
+                              return -0.797109f;
                           }
                       } else {
-                          if (features[3] < -0.011453f) {
-                              return -0.098066f;
+                          if (features[19] < -1.480735f) {
+                              return -0.107822f;
                           } else {
-                              return -0.310171f;
+                              return -2.347616f;
                           }
                       }
                   }
               } else {
-                  return -1.402119f;
+                  if (features[16] < 7.324717f) {
+                      if (features[25] < 0.911040f) {
+                          if (features[26] < -0.783001f) {
+                              return -0.141461f;
+                          } else {
+                              return 0.198238f;
+                          }
+                      } else {
+                          if (features[25] < 0.960558f) {
+                              return 0.559275f;
+                          } else {
+                              return 1.132631f;
+                          }
+                      }
+                  } else {
+                      if (features[26] < -0.513195f) {
+                          if (features[6] < 31.498669f) {
+                              return -0.191969f;
+                          } else {
+                              return -0.414055f;
+                          }
+                      } else {
+                          if (features[25] < 0.949611f) {
+                              return 0.325633f;
+                          } else {
+                              return 0.498535f;
+                          }
+                      }
+                  }
               }
           }
         }
@@ -1259,82 +1547,126 @@ static inline float forecast_log_light_tree_11(const float *features, int32_t fe
 
 static inline float forecast_log_light_tree_12(const float *features, int32_t features_length) {
           if (features[25] < 0.830692f) {
-              if (features[24] < 0.204763f) {
-                  if (features[25] < 0.634862f) {
-                      if (features[16] < 0.663195f) {
-                          if (features[25] < -0.008653f) {
-                              return 0.060795f;
+              if (features[16] < 1.635402f) {
+                  if (features[16] < 0.654552f) {
+                      if (features[25] < -0.298308f) {
+                          if (features[25] < -0.988252f) {
+                              return 2.411571f;
                           } else {
-                              return -0.000238f;
+                              return 0.081730f;
                           }
                       } else {
-                          if (features[25] < 0.376040f) {
-                              return -0.249199f;
+                          if (features[21] < -1.018449f) {
+                              return 0.324134f;
                           } else {
-                              return 0.042073f;
+                              return 0.237625f;
                           }
                       }
                   } else {
-                      if (features[26] < -0.010299f) {
-                          if (features[26] < -0.585512f) {
-                              return 0.240428f;
+                      if (features[18] < -0.215189f) {
+                          if (features[25] < -0.496891f) {
+                              return 1.464045f;
                           } else {
-                              return 0.859210f;
+                              return -0.165071f;
                           }
                       } else {
-                          if (features[1] < 0.009959f) {
-                              return 0.012180f;
+                          if (features[25] < -0.308441f) {
+                              return 0.370739f;
                           } else {
-                              return -0.016572f;
+                              return -0.207075f;
                           }
                       }
                   }
               } else {
-                  return -1.496263f;
+                  if (features[26] < 0.905952f) {
+                      if (features[26] < 0.252082f) {
+                          if (features[26] < -0.847784f) {
+                              return -0.102700f;
+                          } else {
+                              return -0.394493f;
+                          }
+                      } else {
+                          if (features[25] < 0.321457f) {
+                              return -0.002856f;
+                          } else {
+                              return -0.285540f;
+                          }
+                      }
+                  } else {
+                      if (features[23] < 0.351882f) {
+                          if (features[25] < 0.006962f) {
+                              return -0.112207f;
+                          } else {
+                              return -1.933744f;
+                          }
+                      } else {
+                          if (features[16] < 2.596177f) {
+                              return -0.821204f;
+                          } else {
+                              return -2.458142f;
+                          }
+                      }
+                  }
               }
           } else {
-              if (features[25] < 0.989538f) {
-                  if (features[26] < 0.370589f) {
-                      if (features[0] < 29.347289f) {
-                          if (features[0] < 26.751506f) {
-                              return 0.244558f;
+              if (features[25] < 0.934035f) {
+                  if (features[26] < -0.221073f) {
+                      if (features[22] < 7.393849f) {
+                          if (features[14] < 91.330838f) {
+                              return 0.382805f;
                           } else {
-                              return 0.759268f;
+                              return 0.693803f;
                           }
                       } else {
-                          if (features[20] < 0.523859f) {
-                              return 0.402503f;
+                          if (features[19] < 0.192803f) {
+                              return 0.311073f;
                           } else {
-                              return 0.257902f;
+                              return 0.186251f;
                           }
                       }
                   } else {
-                      if (features[6] < 28.333000f) {
-                          if (features[4] < -0.090267f) {
-                              return 0.002354f;
+                      if (features[16] < 1.062318f) {
+                          if (features[16] < 0.371402f) {
+                              return 0.379416f;
                           } else {
-                              return 0.015317f;
+                              return 0.046583f;
                           }
                       } else {
-                          return 0.000000f;
+                          if (features[22] < 1.556600f) {
+                              return -0.230034f;
+                          } else {
+                              return -0.362642f;
+                          }
                       }
                   }
               } else {
-                  if (features[22] < 0.598570f) {
-                      if (features[1] < -0.065895f) {
-                          return 1.489129f;
-                      } else {
-                          return 1.770674f;
-                      }
-                  } else {
-                      if (features[23] < 0.683308f) {
-                          if (features[22] < 2.528382f) {
-                              return 0.891931f;
+                  if (features[25] < 0.965060f) {
+                      if (features[26] < 0.251856f) {
+                          if (features[23] < 0.464700f) {
+                              return 0.550185f;
                           } else {
-                              return 0.516645f;
+                              return 0.403252f;
                           }
                       } else {
-                          return 1.244448f;
+                          if (features[22] < 0.782143f) {
+                              return 0.212769f;
+                          } else {
+                              return -0.143798f;
+                          }
+                      }
+                  } else {
+                      if (features[25] < 0.984229f) {
+                          if (features[25] < 0.972080f) {
+                              return 0.490992f;
+                          } else {
+                              return 1.354978f;
+                          }
+                      } else {
+                          if (features[21] < 0.112739f) {
+                              return 3.113860f;
+                          } else {
+                              return 1.587692f;
+                          }
                       }
                   }
               }
@@ -1344,102 +1676,126 @@ static inline float forecast_log_light_tree_12(const float *features, int32_t fe
 
 static inline float forecast_log_light_tree_13(const float *features, int32_t features_length) {
           if (features[25] < 0.353330f) {
-              if (features[14] < 83.838180f) {
-                  if (features[21] < -1.807855f) {
-                      if (features[22] < 5.754324f) {
-                          if (features[21] < -3.199549f) {
-                              return -0.776040f;
+              if (features[21] < -2.629063f) {
+                  if (features[4] < 0.249812f) {
+                      if (features[16] < 1.571603f) {
+                          if (features[25] < -0.597657f) {
+                              return 1.257420f;
                           } else {
-                              return 0.108106f;
+                              return 0.279462f;
                           }
                       } else {
-                          return -2.253495f;
+                          if (features[16] < 2.221950f) {
+                              return -0.027531f;
+                          } else {
+                              return -0.691590f;
+                          }
                       }
                   } else {
-                      if (features[6] < 34.675145f) {
-                          if (features[20] < -1.200738f) {
-                              return 0.109584f;
+                      if (features[18] < -0.338771f) {
+                          if (features[25] < -0.496026f) {
+                              return 1.935212f;
                           } else {
-                              return -0.272334f;
+                              return 0.515314f;
                           }
                       } else {
-                          if (features[22] < 7.569444f) {
-                              return 0.196656f;
+                          if (features[20] < -1.013896f) {
+                              return 0.064637f;
                           } else {
-                              return -0.403127f;
+                              return 1.680581f;
                           }
                       }
                   }
               } else {
-                  if (features[22] < 1.821002f) {
-                      if (features[25] < -0.553683f) {
-                          if (features[6] < 29.217556f) {
-                              return 0.733523f;
+                  if (features[26] < 0.856154f) {
+                      if (features[23] < 0.123259f) {
+                          if (features[26] < -0.076163f) {
+                              return -0.210366f;
                           } else {
-                              return -0.064692f;
+                              return -0.013999f;
                           }
                       } else {
-                          if (features[16] < 0.164471f) {
-                              return 0.003553f;
+                          if (features[16] < 0.395112f) {
+                              return 2.721357f;
                           } else {
-                              return -0.614076f;
+                              return -0.262874f;
                           }
                       }
                   } else {
-                      if (features[6] < 30.323754f) {
-                          if (features[12] < -0.316220f) {
-                              return -0.298669f;
+                      if (features[21] < 0.718030f) {
+                          if (features[25] < -0.328536f) {
+                              return -0.013991f;
                           } else {
-                              return -0.118742f;
+                              return -0.495760f;
                           }
                       } else {
-                          return -1.110875f;
+                          if (features[15] < 0.589875f) {
+                              return -2.539687f;
+                          } else {
+                              return -3.151950f;
+                          }
                       }
                   }
               }
           } else {
-              if (features[25] < 0.924626f) {
-                  if (features[22] < 10.404892f) {
-                      if (features[25] < 0.788130f) {
-                          if (features[21] < -0.403803f) {
-                              return 0.397967f;
+              if (features[25] < 0.656365f) {
+                  if (features[16] < 4.181454f) {
+                      if (features[16] < 1.619925f) {
+                          if (features[16] < 0.433232f) {
+                              return 0.297389f;
                           } else {
-                              return 0.010459f;
+                              return -0.131894f;
                           }
                       } else {
-                          if (features[26] < -0.174714f) {
-                              return 0.592061f;
+                          if (features[26] < -0.336785f) {
+                              return 0.383331f;
                           } else {
-                              return 0.005771f;
+                              return -0.276817f;
                           }
                       }
                   } else {
-                      return -1.014179f;
+                      if (features[26] < -0.916874f) {
+                          if (features[20] < -0.800230f) {
+                              return 0.018709f;
+                          } else {
+                              return -0.136327f;
+                          }
+                      } else {
+                          if (features[16] < 7.300602f) {
+                              return -0.247474f;
+                          } else {
+                              return -0.497613f;
+                          }
+                      }
                   }
               } else {
-                  if (features[25] < 0.982167f) {
-                      if (features[25] < 0.969027f) {
-                          if (features[6] < 29.510505f) {
-                              return 0.386211f;
+                  if (features[25] < 0.979539f) {
+                      if (features[25] < 0.794153f) {
+                          if (features[22] < 0.897398f) {
+                              return 0.177193f;
                           } else {
-                              return 0.139477f;
+                              return -0.149619f;
                           }
                       } else {
-                          if (features[26] < 0.188927f) {
-                              return 0.318183f;
+                          if (features[22] < 3.266442f) {
+                              return 0.124991f;
                           } else {
-                              return 1.083927f;
+                              return 0.390825f;
                           }
                       }
                   } else {
-                      if (features[18] < 0.858163f) {
-                          if (features[22] < 2.016924f) {
-                              return 1.439020f;
+                      if (features[26] < 0.029635f) {
+                          if (features[25] < 0.982096f) {
+                              return 0.871382f;
                           } else {
-                              return 0.535331f;
+                              return 1.285368f;
                           }
                       } else {
-                          return 1.729514f;
+                          if (features[23] < 0.648321f) {
+                              return 2.740519f;
+                          } else {
+                              return 1.968787f;
+                          }
                       }
                   }
               }
@@ -1450,109 +1806,125 @@ static inline float forecast_log_light_tree_13(const float *features, int32_t fe
 static inline float forecast_log_light_tree_14(const float *features, int32_t features_length) {
           if (features[25] < 0.758297f) {
               if (features[22] < 1.694392f) {
-                  if (features[25] < -0.322160f) {
-                      if (features[26] < -0.068938f) {
-                          return 1.040597f;
-                      } else {
-                          if (features[16] < 0.313266f) {
-                              return 0.122510f;
+                  if (features[25] < -0.322744f) {
+                      if (features[18] < -0.682656f) {
+                          if (features[9] < 0.275517f) {
+                              return 2.516531f;
                           } else {
-                              return -0.243966f;
+                              return 1.775385f;
+                          }
+                      } else {
+                          if (features[19] < -0.309893f) {
+                              return 2.120701f;
+                          } else {
+                              return 0.342129f;
                           }
                       }
                   } else {
-                      if (features[22] < 1.335525f) {
-                          if (features[4] < -0.187259f) {
-                              return -0.021409f;
+                      if (features[16] < 1.041557f) {
+                          if (features[16] < 0.002580f) {
+                              return 0.277493f;
                           } else {
-                              return -0.001327f;
+                              return 0.079239f;
                           }
                       } else {
-                          if (features[21] < -0.509655f) {
-                              return -0.167055f;
+                          if (features[13] < -0.018278f) {
+                              return -0.285065f;
                           } else {
-                              return -0.711428f;
+                              return -0.218954f;
                           }
                       }
                   }
               } else {
-                  if (features[25] < 0.273236f) {
-                      if (features[22] < 3.443501f) {
-                          if (features[25] < 0.126991f) {
-                              return -0.124499f;
+                  if (features[26] < -0.055372f) {
+                      if (features[26] < -0.623882f) {
+                          if (features[26] < -0.841571f) {
+                              return -0.111522f;
                           } else {
-                              return -0.992329f;
+                              return -0.270604f;
                           }
                       } else {
-                          if (features[25] < -0.924562f) {
-                              return -0.940102f;
+                          if (features[26] < -0.357834f) {
+                              return -0.492350f;
                           } else {
-                              return -0.262840f;
+                              return -0.988986f;
                           }
                       }
                   } else {
-                      if (features[5] < 1.014819f) {
-                          if (features[22] < 5.484419f) {
-                              return 0.236984f;
+                      if (features[25] < 0.058646f) {
+                          if (features[16] < 1.511481f) {
+                              return 1.725757f;
                           } else {
-                              return -0.046775f;
+                              return -0.101960f;
                           }
                       } else {
-                          if (features[13] < -16.636999f) {
-                              return 0.055845f;
+                          if (features[21] < -1.361323f) {
+                              return -0.047649f;
                           } else {
-                              return -0.766739f;
+                              return -1.472234f;
                           }
                       }
                   }
               }
           } else {
-              if (features[26] < 0.179618f) {
-                  if (features[22] < 1.614641f) {
-                      if (features[7] < 0.117047f) {
-                          if (features[7] < 0.089758f) {
-                              return 1.874373f;
+              if (features[25] < 0.864670f) {
+                  if (features[16] < 0.950407f) {
+                      if (features[16] < 0.811250f) {
+                          if (features[16] < 0.430604f) {
+                              return 0.334131f;
                           } else {
-                              return 0.985058f;
+                              return 0.101729f;
                           }
                       } else {
-                          return 1.175728f;
+                          if (features[0] < 29.359356f) {
+                              return -0.136728f;
+                          } else {
+                              return 0.132007f;
+                          }
                       }
                   } else {
-                      if (features[8] < 88.754160f) {
-                          if (features[7] < 0.248271f) {
-                              return 0.483226f;
+                      if (features[26] < -0.305631f) {
+                          if (features[16] < 6.832230f) {
+                              return 0.416985f;
                           } else {
-                              return 0.128441f;
+                              return 0.057518f;
                           }
                       } else {
-                          if (features[6] < 27.024800f) {
-                              return 0.362940f;
+                          if (features[23] < 0.153652f) {
+                              return -0.345192f;
                           } else {
-                              return 0.896128f;
+                              return -0.234747f;
                           }
                       }
                   }
               } else {
-                  if (features[25] < 0.967172f) {
-                      if (features[25] < 0.933619f) {
-                          if (features[22] < 2.128207f) {
-                              return 0.000000f;
+                  if (features[25] < 0.927569f) {
+                      if (features[26] < 0.200400f) {
+                          if (features[21] < 0.918826f) {
+                              return 0.429525f;
                           } else {
-                              return 0.055594f;
+                              return 0.289797f;
                           }
                       } else {
-                          if (features[2] < -0.006127f) {
-                              return 0.386562f;
+                          if (features[22] < 0.867743f) {
+                              return 0.258001f;
                           } else {
-                              return 0.068625f;
+                              return -0.195209f;
                           }
                       }
                   } else {
-                      if (features[8] < 88.230553f) {
-                          return 0.800857f;
+                      if (features[26] < -0.077726f) {
+                          if (features[16] < 6.723678f) {
+                              return 1.030055f;
+                          } else {
+                              return 0.555621f;
+                          }
                       } else {
-                          return 1.536840f;
+                          if (features[25] < 0.942364f) {
+                              return -0.029220f;
+                          } else {
+                              return 1.517577f;
+                          }
                       }
                   }
               }
@@ -1561,102 +1933,122 @@ static inline float forecast_log_light_tree_14(const float *features, int32_t fe
         
 
 static inline float forecast_log_light_tree_15(const float *features, int32_t features_length) {
-          if (features[25] < -0.188859f) {
-              if (features[22] < 4.951686f) {
-                  if (features[16] < 3.864699f) {
-                      if (features[20] < -0.931853f) {
-                          if (features[0] < 27.426988f) {
-                              return 0.499718f;
+          if (features[19] < 0.335465f) {
+              if (features[16] < 2.222311f) {
+                  if (features[25] < -0.568738f) {
+                      if (features[26] < -0.065433f) {
+                          if (features[22] < 1.736563f) {
+                              return 0.369090f;
                           } else {
-                              return -0.034905f;
+                              return -0.550774f;
                           }
                       } else {
-                          if (features[22] < 1.958087f) {
-                              return 0.037861f;
+                          if (features[25] < -0.986198f) {
+                              return 1.433275f;
                           } else {
-                              return -0.147153f;
+                              return 0.112352f;
                           }
                       }
                   } else {
-                      if (features[25] < -0.620147f) {
-                          if (features[21] < -0.101071f) {
-                              return -0.322443f;
+                      if (features[26] < 0.172197f) {
+                          if (features[21] < -0.653776f) {
+                              return 3.532698f;
                           } else {
-                              return -0.692962f;
+                              return 3.023044f;
                           }
                       } else {
-                          if (features[20] < -0.504903f) {
-                              return 0.199726f;
+                          if (features[25] < 0.982016f) {
+                              return 0.099402f;
                           } else {
-                              return -0.289812f;
+                              return 2.705483f;
                           }
                       }
                   }
               } else {
-                  if (features[25] < -0.929982f) {
-                      if (features[25] < -0.987076f) {
-                          return -3.300606f;
-                      } else {
-                          return -0.759693f;
-                      }
-                  } else {
-                      if (features[14] < 70.320754f) {
-                          if (features[14] < 58.877692f) {
-                              return 0.301729f;
+                  if (features[21] < -1.006682f) {
+                      if (features[25] < 0.010464f) {
+                          if (features[16] < 4.830198f) {
+                              return -0.740372f;
                           } else {
-                              return -0.360682f;
+                              return -0.466820f;
                           }
                       } else {
-                          if (features[16] < 5.436276f) {
-                              return -0.675040f;
+                          if (features[26] < -0.626404f) {
+                              return -0.050175f;
                           } else {
-                              return -1.247489f;
+                              return -1.917349f;
+                          }
+                      }
+                  } else {
+                      if (features[26] < 0.810991f) {
+                          if (features[25] < 0.553152f) {
+                              return -0.177297f;
+                          } else {
+                              return 0.082603f;
+                          }
+                      } else {
+                          if (features[25] < -0.231614f) {
+                              return -0.012154f;
+                          } else {
+                              return -0.774730f;
                           }
                       }
                   }
               }
           } else {
-              if (features[25] < 0.074386f) {
-                  if (features[13] < -2.752455f) {
-                      return 0.106812f;
-                  } else {
-                      if (features[7] < 0.046965f) {
-                          if (features[15] < 0.510959f) {
-                              return 0.035779f;
+              if (features[26] < 0.672861f) {
+                  if (features[25] < 0.011333f) {
+                      if (features[26] < -0.047355f) {
+                          if (features[26] < -0.457378f) {
+                              return -0.253861f;
                           } else {
-                              return -0.080027f;
+                              return -0.685810f;
                           }
                       } else {
-                          if (features[18] < -0.081856f) {
-                              return -0.044200f;
+                          if (features[19] < 0.567849f) {
+                              return -0.128347f;
                           } else {
-                              return -0.406716f;
+                              return -0.026669f;
+                          }
+                      }
+                  } else {
+                      if (features[22] < 5.609687f) {
+                          if (features[26] < 0.572721f) {
+                              return 1.202132f;
+                          } else {
+                              return -0.146951f;
+                          }
+                      } else {
+                          if (features[26] < -0.527388f) {
+                              return -0.132451f;
+                          } else {
+                              return 0.536268f;
                           }
                       }
                   }
               } else {
-                  if (features[25] < 0.257682f) {
-                      if (features[22] < 0.120147f) {
-                          return 0.000000f;
-                      } else {
-                          if (features[20] < -0.066452f) {
-                              return -0.069938f;
+                  if (features[16] < 3.143521f) {
+                      if (features[16] < 0.840389f) {
+                          if (features[16] < 0.479070f) {
+                              return 0.182105f;
                           } else {
-                              return -0.657904f;
+                              return 0.046413f;
+                          }
+                      } else {
+                          if (features[16] < 1.356238f) {
+                              return -0.157288f;
+                          } else {
+                              return -0.312972f;
                           }
                       }
                   } else {
-                      if (features[25] < 0.632081f) {
-                          if (features[18] < -0.211743f) {
-                              return 0.334734f;
-                          } else {
-                              return -0.022734f;
-                          }
+                      if (features[16] < 3.295133f) {
+                          return -2.094396f;
                       } else {
-                          if (features[25] < 0.707036f) {
-                              return -0.071242f;
+                          if (features[16] < 3.705789f) {
+                              return -2.756821f;
                           } else {
-                              return 0.459045f;
+                              return -2.411406f;
                           }
                       }
                   }
@@ -1667,109 +2059,125 @@ static inline float forecast_log_light_tree_15(const float *features, int32_t fe
 
 static inline float forecast_log_light_tree_16(const float *features, int32_t features_length) {
           if (features[25] < -0.039630f) {
-              if (features[16] < 5.653895f) {
-                  if (features[22] < 1.400437f) {
-                      if (features[6] < 28.675417f) {
-                          if (features[22] < 0.689057f) {
-                              return 0.000000f;
+              if (features[26] < -0.121469f) {
+                  if (features[21] < -0.533811f) {
+                      if (features[25] < -0.173122f) {
+                          if (features[25] < -0.841996f) {
+                              return -0.819603f;
                           } else {
-                              return 1.282815f;
+                              return -0.100011f;
                           }
                       } else {
-                          if (features[16] < 0.661986f) {
-                              return 0.075447f;
+                          if (features[2] < 0.018484f) {
+                              return 0.010144f;
                           } else {
-                              return -0.249946f;
+                              return 0.202647f;
                           }
                       }
                   } else {
-                      if (features[22] < 4.495804f) {
-                          if (features[22] < 3.024141f) {
-                              return -0.016773f;
+                      if (features[25] < -0.467806f) {
+                          if (features[26] < -0.659069f) {
+                              return -0.274896f;
                           } else {
-                              return -0.247306f;
+                              return -0.595335f;
                           }
                       } else {
-                          if (features[26] < -0.424813f) {
-                              return -0.389143f;
+                          if (features[26] < -0.938608f) {
+                              return -0.139222f;
                           } else {
-                              return -2.381708f;
+                              return -0.058254f;
                           }
                       }
                   }
               } else {
-                  if (features[21] < -1.384258f) {
-                      return -1.962320f;
-                  } else {
-                      if (features[23] < 0.321761f) {
-                          if (features[6] < 35.109848f) {
-                              return -0.372464f;
+                  if (features[16] < 0.931697f) {
+                      if (features[19] < -0.198293f) {
+                          if (features[4] < 0.083549f) {
+                              return 1.864546f;
                           } else {
-                              return 0.195200f;
+                              return 2.516431f;
                           }
                       } else {
-                          if (features[18] < 0.412513f) {
-                              return -1.009634f;
+                          if (features[26] < 0.824451f) {
+                              return 0.675381f;
                           } else {
-                              return -0.693566f;
+                              return -0.018603f;
+                          }
+                      }
+                  } else {
+                      if (features[16] < 3.811812f) {
+                          if (features[16] < 2.054902f) {
+                              return 0.843364f;
+                          } else {
+                              return -0.043504f;
+                          }
+                      } else {
+                          if (features[25] < -0.805941f) {
+                              return -1.203073f;
+                          } else {
+                              return -0.162442f;
                           }
                       }
                   }
               }
           } else {
-              if (features[25] < 0.957491f) {
-                  if (features[26] < 0.291561f) {
-                      if (features[16] < 9.339422f) {
-                          if (features[16] < 5.354864f) {
-                              return 0.428711f;
+              if (features[20] < 1.096411f) {
+                  if (features[25] < 0.116308f) {
+                      if (features[26] < 0.660856f) {
+                          if (features[16] < 7.660230f) {
+                              return 0.079600f;
                           } else {
-                              return -0.074567f;
+                              return -0.244734f;
                           }
                       } else {
-                          if (features[25] < 0.664974f) {
-                              return -1.404815f;
+                          if (features[25] < 0.034104f) {
+                              return -1.519751f;
                           } else {
-                              return -0.150675f;
+                              return -2.261508f;
                           }
                       }
                   } else {
-                      if (features[16] < 0.046740f) {
-                          if (features[10] < -0.057145f) {
-                              return 0.011033f;
+                      if (features[25] < 0.978416f) {
+                          if (features[25] < 0.785105f) {
+                              return -0.104896f;
                           } else {
-                              return 0.002791f;
+                              return 0.219384f;
                           }
                       } else {
-                          if (features[14] < 92.180084f) {
-                              return -0.813611f;
+                          if (features[21] < 1.588850f) {
+                              return 2.689898f;
                           } else {
-                              return 0.010787f;
+                              return 1.257308f;
                           }
                       }
                   }
               } else {
-                  if (features[22] < 1.575373f) {
-                      if (features[25] < 0.969844f) {
-                          return 0.438123f;
-                      } else {
-                          if (features[14] < 84.294221f) {
-                              return 1.269399f;
+                  if (features[19] < 0.989934f) {
+                      if (features[22] < 1.755268f) {
+                          if (features[26] < 0.313647f) {
+                              return 1.251073f;
                           } else {
-                              return 1.880178f;
+                              return -0.227754f;
+                          }
+                      } else {
+                          if (features[6] < 28.702692f) {
+                              return 1.047268f;
+                          } else {
+                              return 0.864632f;
                           }
                       }
                   } else {
-                      if (features[25] < 0.985421f) {
-                          if (features[22] < 4.348521f) {
-                              return 0.218951f;
+                      if (features[25] < 0.914977f) {
+                          if (features[0] < 30.807411f) {
+                              return -0.191238f;
                           } else {
-                              return 0.753935f;
+                              return -0.517613f;
                           }
                       } else {
-                          if (features[20] < 1.317255f) {
-                              return 0.520070f;
+                          if (features[22] < 1.826439f) {
+                              return 2.006671f;
                           } else {
-                              return 0.877508f;
+                              return 1.310893f;
                           }
                       }
                   }
@@ -1779,118 +2187,122 @@ static inline float forecast_log_light_tree_16(const float *features, int32_t fe
         
 
 static inline float forecast_log_light_tree_17(const float *features, int32_t features_length) {
-          if (features[25] < -0.093686f) {
-              if (features[16] < 5.930372f) {
-                  if (features[22] < 4.468790f) {
-                      if (features[22] < 1.173625f) {
-                          if (features[22] < 0.786071f) {
-                              return 0.009289f;
+          if (features[18] < 0.395633f) {
+              if (features[21] < 2.289311f) {
+                  if (features[16] < 0.941699f) {
+                      if (features[26] < 0.200047f) {
+                          if (features[25] < 0.981670f) {
+                              return 2.402353f;
                           } else {
-                              return 0.419759f;
+                              return 3.315277f;
                           }
                       } else {
-                          if (features[22] < 3.097453f) {
-                              return -0.016869f;
+                          if (features[16] < 0.517151f) {
+                              return 0.363864f;
                           } else {
-                              return -0.250010f;
+                              return 0.060061f;
                           }
                       }
                   } else {
-                      if (features[26] < -0.780527f) {
-                          if (features[16] < 4.746301f) {
-                              return -0.054098f;
+                      if (features[25] < -0.486117f) {
+                          if (features[22] < 2.336748f) {
+                              return 0.527999f;
                           } else {
-                              return -0.620134f;
+                              return -0.291347f;
                           }
                       } else {
-                          if (features[20] < -0.564122f) {
-                              return -2.269824f;
+                          if (features[26] < 0.172388f) {
+                              return -0.024120f;
                           } else {
-                              return -0.585474f;
+                              return -0.318941f;
                           }
                       }
                   }
               } else {
-                  if (features[26] < -0.554770f) {
-                      if (features[6] < 35.877872f) {
-                          if (features[23] < 0.351729f) {
-                              return -0.124162f;
+                  if (features[25] < 0.219338f) {
+                      if (features[22] < 3.724416f) {
+                          if (features[16] < 3.481320f) {
+                              return 0.008411f;
                           } else {
-                              return -1.126308f;
+                              return -0.030015f;
                           }
                       } else {
-                          return 0.380597f;
+                          return -0.213093f;
                       }
                   } else {
-                      if (features[22] < 7.182928f) {
-                          return -1.861066f;
-                      } else {
-                          if (features[16] < 7.902444f) {
-                              return -0.922023f;
+                      if (features[26] < -0.186846f) {
+                          if (features[14] < 89.345866f) {
+                              return 0.544513f;
                           } else {
-                              return -0.580324f;
+                              return 0.690025f;
+                          }
+                      } else {
+                          if (features[25] < 0.989702f) {
+                              return 1.018388f;
+                          } else {
+                              return 1.356675f;
                           }
                       }
                   }
               }
           } else {
-              if (features[26] < 0.305074f) {
-                  if (features[16] < 1.733481f) {
-                      if (features[18] < 0.163920f) {
-                          if (features[26] < 0.236720f) {
-                              return 1.469674f;
+              if (features[25] < 0.753317f) {
+                  if (features[22] < 0.919799f) {
+                      if (features[3] < -0.052418f) {
+                          if (features[22] < 0.378391f) {
+                              return 0.029633f;
                           } else {
-                              return 0.491541f;
+                              return -0.243652f;
                           }
                       } else {
-                          if (features[26] < 0.082298f) {
-                              return 1.411000f;
+                          if (features[19] < 0.696067f) {
+                              return 0.051467f;
                           } else {
-                              return 2.433393f;
+                              return -0.104259f;
                           }
                       }
                   } else {
-                      if (features[26] < -0.735039f) {
-                          if (features[18] < -0.350026f) {
-                              return 0.402406f;
+                      if (features[26] < 0.560488f) {
+                          if (features[18] < 1.509069f) {
+                              return -0.217618f;
                           } else {
-                              return -0.135266f;
+                              return -0.016461f;
                           }
                       } else {
-                          if (features[22] < 2.579629f) {
-                              return 0.889478f;
+                          if (features[22] < 2.992192f) {
+                              return -0.590120f;
                           } else {
-                              return 0.413313f;
+                              return -2.796540f;
                           }
                       }
                   }
               } else {
-                  if (features[16] < 0.822773f) {
-                      if (features[23] < 0.207979f) {
-                          if (features[23] < 0.003696f) {
-                              return 0.002894f;
+                  if (features[18] < 1.037566f) {
+                      if (features[26] < 0.198514f) {
+                          if (features[26] < 0.016929f) {
+                              return 0.903712f;
                           } else {
-                              return -0.035109f;
+                              return 2.001632f;
                           }
                       } else {
-                          if (features[12] < -0.329227f) {
-                              return 0.002947f;
+                          if (features[25] < 0.955413f) {
+                              return -0.078055f;
                           } else {
-                              return -0.065445f;
+                              return 0.367874f;
                           }
                       }
                   } else {
-                      if (features[0] < 26.989912f) {
-                          if (features[20] < -0.061475f) {
-                              return 0.141626f;
+                      if (features[21] < 3.565995f) {
+                          if (features[17] < 0.412660f) {
+                              return 1.334476f;
                           } else {
-                              return -0.070273f;
+                              return 2.011807f;
                           }
                       } else {
-                          if (features[25] < 0.326477f) {
-                              return -0.974353f;
+                          if (features[26] < 0.006786f) {
+                              return 1.033654f;
                           } else {
-                              return -0.003288f;
+                              return 1.561827f;
                           }
                       }
                   }
@@ -1900,93 +2312,125 @@ static inline float forecast_log_light_tree_17(const float *features, int32_t fe
         
 
 static inline float forecast_log_light_tree_18(const float *features, int32_t features_length) {
-          if (features[0] < 31.510399f) {
-              if (features[25] < 0.368023f) {
-                  if (features[22] < 5.791029f) {
-                      if (features[22] < 5.008393f) {
-                          if (features[16] < 2.076816f) {
-                              return -0.046043f;
+          if (features[23] < 0.302508f) {
+              if (features[21] < 0.886697f) {
+                  if (features[25] < 0.663202f) {
+                      if (features[23] < 0.092728f) {
+                          if (features[16] < 3.520911f) {
+                              return -0.075226f;
                           } else {
-                              return -0.178171f;
+                              return -0.204504f;
                           }
                       } else {
-                          if (features[6] < 29.149225f) {
-                              return -0.174698f;
+                          if (features[26] < 0.981650f) {
+                              return -0.232121f;
                           } else {
-                              return -0.861519f;
+                              return -1.722849f;
                           }
                       }
                   } else {
-                      if (features[8] < 77.197310f) {
-                          return -0.233846f;
+                      if (features[25] < 0.882655f) {
+                          if (features[25] < 0.782256f) {
+                              return -0.065059f;
+                          } else {
+                              return 0.122316f;
+                          }
                       } else {
-                          return -1.537692f;
+                          if (features[13] < 0.688247f) {
+                              return 0.959373f;
+                          } else {
+                              return 0.609339f;
+                          }
                       }
                   }
               } else {
-                  if (features[26] < 0.135833f) {
-                      if (features[22] < 0.987932f) {
-                          if (features[3] < -0.102012f) {
-                              return 1.370925f;
+                  if (features[26] < 0.255878f) {
+                      if (features[21] < 2.287451f) {
+                          if (features[16] < 2.052147f) {
+                              return 1.453306f;
                           } else {
-                              return 1.756461f;
+                              return 0.220741f;
                           }
                       } else {
-                          if (features[25] < 0.974879f) {
-                              return 0.357075f;
+                          if (features[16] < 5.701170f) {
+                              return 1.136788f;
                           } else {
-                              return 0.651852f;
+                              return 0.634804f;
                           }
                       }
                   } else {
-                      if (features[25] < 0.965288f) {
-                          if (features[23] < 0.101295f) {
-                              return 0.013432f;
+                      if (features[26] < 0.986399f) {
+                          if (features[25] < -0.928432f) {
+                              return -0.011091f;
                           } else {
-                              return -0.075870f;
+                              return -0.247083f;
                           }
                       } else {
-                          if (features[12] < 0.449143f) {
-                              return 0.837775f;
-                          } else {
-                              return 2.313126f;
-                          }
+                          return -2.611095f;
                       }
                   }
               }
           } else {
-              if (features[24] < 0.270645f) {
-                  if (features[7] < 0.230420f) {
-                      if (features[20] < -0.536252f) {
-                          if (features[20] < -0.867352f) {
-                              return 0.424142f;
+              if (features[25] < 0.535611f) {
+                  if (features[22] < 4.694621f) {
+                      if (features[16] < 0.365071f) {
+                          if (features[26] < 0.335650f) {
+                              return 2.621608f;
                           } else {
-                              return -0.099485f;
+                              return 0.349741f;
                           }
                       } else {
-                          if (features[6] < 34.976874f) {
-                              return -0.333160f;
+                          if (features[25] < -0.835674f) {
+                              return -0.049838f;
                           } else {
-                              return 0.157879f;
+                              return -0.427594f;
                           }
                       }
                   } else {
-                      if (features[25] < -0.586502f) {
-                          if (features[0] < 34.222229f) {
-                              return -1.849725f;
+                      if (features[25] < -0.958365f) {
+                          if (features[14] < 70.952391f) {
+                              return -2.247829f;
                           } else {
-                              return -0.430018f;
+                              return -1.149840f;
                           }
                       } else {
-                          if (features[12] < 0.636922f) {
-                              return -0.252028f;
+                          if (features[26] < -0.405465f) {
+                              return -0.181547f;
                           } else {
-                              return 0.498838f;
+                              return -0.825796f;
                           }
                       }
                   }
               } else {
-                  return -1.496263f;
+                  if (features[25] < 0.922539f) {
+                      if (features[21] < -1.054022f) {
+                          if (features[26] < -0.461530f) {
+                              return -0.088957f;
+                          } else {
+                              return 0.447238f;
+                          }
+                      } else {
+                          if (features[19] < -0.315881f) {
+                              return 0.190162f;
+                          } else {
+                              return -0.047657f;
+                          }
+                      }
+                  } else {
+                      if (features[25] < 0.960328f) {
+                          if (features[22] < 2.405552f) {
+                              return 0.047749f;
+                          } else {
+                              return 0.407204f;
+                          }
+                      } else {
+                          if (features[22] < 4.849645f) {
+                              return 1.743071f;
+                          } else {
+                              return 0.936274f;
+                          }
+                      }
+                  }
               }
           }
         }
@@ -1994,101 +2438,125 @@ static inline float forecast_log_light_tree_18(const float *features, int32_t fe
 
 static inline float forecast_log_light_tree_19(const float *features, int32_t features_length) {
           if (features[25] < -0.340384f) {
-              if (features[7] < 0.421774f) {
-                  if (features[22] < 4.981284f) {
-                      if (features[22] < 3.161117f) {
-                          if (features[21] < -1.186150f) {
-                              return 0.381708f;
+              if (features[5] < -0.667821f) {
+                  if (features[25] < -0.881955f) {
+                      if (features[26] < -0.228476f) {
+                          if (features[25] < -0.894911f) {
+                              return -0.876328f;
                           } else {
-                              return -0.025083f;
+                              return -0.573673f;
                           }
                       } else {
-                          if (features[5] < -1.213286f) {
-                              return -0.720805f;
+                          if (features[26] < 0.098254f) {
+                              return -0.902586f;
                           } else {
-                              return -0.282442f;
+                              return -0.006272f;
                           }
                       }
                   } else {
-                      if (features[6] < 33.013059f) {
-                          if (features[21] < -1.463341f) {
-                              return -2.274770f;
+                      if (features[22] < 5.498905f) {
+                          if (features[16] < 4.243367f) {
+                              return -0.007047f;
                           } else {
-                              return -0.887371f;
+                              return -0.215342f;
                           }
                       } else {
-                          if (features[14] < 60.151411f) {
-                              return 0.294219f;
+                          if (features[25] < -0.529645f) {
+                              return -0.394397f;
                           } else {
-                              return -0.494986f;
+                              return -0.088012f;
                           }
                       }
                   }
               } else {
-                  if (features[16] < 4.274700f) {
-                      return 0.308783f;
+                  if (features[26] < -0.071273f) {
+                      if (features[22] < 5.512519f) {
+                          if (features[25] < -0.934107f) {
+                              return -0.918114f;
+                          } else {
+                              return -0.256338f;
+                          }
+                      } else {
+                          if (features[25] < -0.889376f) {
+                              return -0.829743f;
+                          } else {
+                              return -0.212212f;
+                          }
+                      }
                   } else {
-                      return -1.479760f;
+                      if (features[19] < -1.233632f) {
+                          if (features[19] < -1.321198f) {
+                              return 1.938597f;
+                          } else {
+                              return 1.370712f;
+                          }
+                      } else {
+                          if (features[19] < -0.252305f) {
+                              return 0.559445f;
+                          } else {
+                              return -0.023835f;
+                          }
+                      }
                   }
               }
           } else {
-              if (features[25] < 0.667729f) {
-                  if (features[20] < -0.280147f) {
-                      if (features[26] < -0.119143f) {
-                          if (features[8] < 68.308869f) {
-                              return 0.072457f;
+              if (features[25] < 0.826538f) {
+                  if (features[21] < -0.520262f) {
+                      if (features[21] < -2.816982f) {
+                          if (features[0] < 27.441697f) {
+                              return 0.120125f;
                           } else {
-                              return 0.324191f;
+                              return 0.314544f;
                           }
                       } else {
-                          if (features[16] < 0.772004f) {
-                              return -0.046480f;
+                          if (features[16] < 1.118024f) {
+                              return 0.176079f;
                           } else {
-                              return -0.380817f;
+                              return -0.223026f;
                           }
                       }
                   } else {
-                      if (features[22] < 1.145651f) {
-                          if (features[5] < -0.095227f) {
-                              return -0.004941f;
+                      if (features[16] < 2.065071f) {
+                          if (features[16] < 1.228797f) {
+                              return 0.056325f;
                           } else {
-                              return 0.006226f;
+                              return -0.283280f;
                           }
                       } else {
-                          if (features[26] < -0.292242f) {
-                              return -0.223166f;
+                          if (features[26] < 0.667052f) {
+                              return -0.156489f;
                           } else {
-                              return -0.518834f;
+                              return -0.601066f;
                           }
                       }
                   }
               } else {
-                  if (features[25] < 0.781632f) {
-                      if (features[25] < 0.682472f) {
-                          if (features[10] < -0.272800f) {
-                              return -0.247885f;
+                  if (features[20] < 1.505632f) {
+                      if (features[25] < 0.965271f) {
+                          if (features[22] < 5.091740f) {
+                              return 0.054888f;
                           } else {
-                              return 0.074512f;
+                              return 0.352440f;
                           }
                       } else {
-                          if (features[26] < -0.071074f) {
-                              return 0.127988f;
+                          if (features[25] < 0.985232f) {
+                              return 1.147873f;
                           } else {
-                              return -0.006142f;
+                              return 2.214274f;
                           }
                       }
                   } else {
-                      if (features[18] < 0.416360f) {
-                          if (features[26] < 0.271780f) {
-                              return 0.643359f;
+                      if (features[25] < 0.966457f) {
+                          if (features[16] < 3.836715f) {
+                              return -0.419824f;
                           } else {
-                              return 0.024123f;
+                              return 0.426610f;
                           }
                       } else {
-                          if (features[22] < 1.838620f) {
-                              return 1.528539f;
+                          if (features[17] < 0.679634f) {
+                              return 1.329740f;
                           } else {
-                              return 0.597040f;
+                              return 2.215521f;
                           }
                       }
                   }
@@ -2098,85 +2566,125 @@ static inline float forecast_log_light_tree_19(const float *features, int32_t fe
         
 
 static inline float forecast_log_light_tree_20(const float *features, int32_t features_length) {
-          if (features[25] < 0.186426f) {
-              if (features[16] < 0.057790f) {
-                  if (features[26] < 0.450034f) {
-                      return 0.194889f;
-                  } else {
-                      if (features[0] < 29.864750f) {
-                          if (features[4] < -0.059172f) {
-                              return 0.000000f;
+          if (features[21] < 1.318785f) {
+              if (features[26] < -0.038833f) {
+                  if (features[26] < -0.559557f) {
+                      if (features[26] < -0.832061f) {
+                          if (features[22] < 8.365389f) {
+                              return -0.096994f;
                           } else {
-                              return 0.012352f;
+                              return -0.680317f;
                           }
                       } else {
-                          return 0.310391f;
+                          if (features[25] < 0.059378f) {
+                              return -0.285408f;
+                          } else {
+                              return -0.175093f;
+                          }
+                      }
+                  } else {
+                      if (features[25] < -0.016436f) {
+                          if (features[26] < -0.409500f) {
+                              return -0.483851f;
+                          } else {
+                              return -0.947113f;
+                          }
+                      } else {
+                          if (features[25] < 0.989062f) {
+                              return 0.336911f;
+                          } else {
+                              return 0.970755f;
+                          }
                       }
                   }
               } else {
-                  if (features[16] < 5.811228f) {
-                      if (features[16] < 3.861130f) {
-                          if (features[26] < 0.853704f) {
-                              return -0.070264f;
+                  if (features[26] < 0.170932f) {
+                      if (features[16] < 2.171539f) {
+                          if (features[25] < 0.438511f) {
+                              return 1.741558f;
                           } else {
-                              return -0.490232f;
+                              return 2.996241f;
                           }
                       } else {
-                          if (features[26] < -0.447603f) {
-                              return -0.292592f;
+                          if (features[26] < -0.011535f) {
+                              return -1.771833f;
                           } else {
-                              return -1.358250f;
+                              return 0.320100f;
                           }
                       }
                   } else {
-                      if (features[14] < 72.828335f) {
-                          if (features[14] < 58.737410f) {
-                              return 0.234436f;
+                      if (features[16] < 0.005428f) {
+                          if (features[25] < 0.845482f) {
+                              return 0.275574f;
                           } else {
-                              return -0.428637f;
+                              return 0.822878f;
                           }
                       } else {
-                          if (features[19] < -0.090226f) {
-                              return -1.434053f;
+                          if (features[26] < 0.232444f) {
+                              return 0.892043f;
                           } else {
-                              return -1.195352f;
+                              return -0.164329f;
                           }
                       }
                   }
               }
           } else {
-              if (features[24] < 0.054904f) {
-                  if (features[25] < 0.781424f) {
-                      if (features[4] < 0.570342f) {
-                          if (features[20] < -0.286755f) {
-                              return 0.289507f;
+              if (features[20] < 1.642764f) {
+                  if (features[20] < 0.544559f) {
+                      if (features[26] < 0.151764f) {
+                          if (features[25] < 0.977465f) {
+                              return 0.361811f;
                           } else {
-                              return 0.009339f;
+                              return 1.334258f;
                           }
                       } else {
-                          if (features[22] < 8.532872f) {
-                              return -0.109862f;
+                          if (features[26] < 0.203382f) {
+                              return 1.931305f;
                           } else {
-                              return -0.410162f;
+                              return -0.054003f;
                           }
                       }
                   } else {
-                      if (features[26] < 0.163540f) {
-                          if (features[16] < 1.591438f) {
-                              return 1.680432f;
+                      if (features[18] < 1.377147f) {
+                          if (features[21] < 2.937334f) {
+                              return 0.418988f;
                           } else {
-                              return 0.573489f;
+                              return 1.050974f;
                           }
                       } else {
-                          if (features[26] < 0.276617f) {
-                              return 1.056587f;
+                          if (features[12] < 0.488441f) {
+                              return 2.021995f;
                           } else {
-                              return 0.024123f;
+                              return 2.442877f;
                           }
                       }
                   }
               } else {
-                  return -1.402119f;
+                  if (features[25] < -0.465434f) {
+                      if (features[4] < -0.308006f) {
+                          return -0.127990f;
+                      } else {
+                          if (features[6] < 27.659446f) {
+                              return 0.038939f;
+                          } else {
+                              return -0.009689f;
+                          }
+                      }
+                  } else {
+                      if (features[25] < 0.989707f) {
+                          if (features[25] < 0.798677f) {
+                              return -0.351177f;
+                          } else {
+                              return 0.747792f;
+                          }
+                      } else {
+                          if (features[17] < 0.574879f) {
+                              return 1.407782f;
+                          } else {
+                              return 1.967963f;
+                          }
+                      }
+                  }
               }
           }
         }
@@ -2184,102 +2692,126 @@ static inline float forecast_log_light_tree_20(const float *features, int32_t fe
 
 static inline float forecast_log_light_tree_21(const float *features, int32_t features_length) {
           if (features[25] < 0.677476f) {
-              if (features[16] < 4.720910f) {
-                  if (features[26] < 0.849351f) {
+              if (features[22] < 4.419291f) {
+                  if (features[16] < 2.150468f) {
                       if (features[25] < -0.180064f) {
-                          if (features[16] < 4.046818f) {
-                              return -0.062235f;
+                          if (features[19] < -0.362832f) {
+                              return 1.251149f;
                           } else {
-                              return -0.358967f;
+                              return 0.403026f;
                           }
                       } else {
-                          if (features[26] < -0.532163f) {
-                              return 0.319137f;
+                          if (features[16] < 0.588708f) {
+                              return 0.275678f;
                           } else {
-                              return 0.009863f;
+                              return -0.202463f;
                           }
                       }
                   } else {
-                      if (features[16] < 0.503529f) {
-                          if (features[11] < -1.062525f) {
-                              return -0.015587f;
+                      if (features[20] < -0.150113f) {
+                          if (features[25] < -0.000546f) {
+                              return -0.372570f;
                           } else {
-                              return 0.000637f;
+                              return -2.018467f;
                           }
                       } else {
-                          if (features[26] < 0.938139f) {
-                              return -0.210710f;
+                          if (features[23] < 0.175490f) {
+                              return -0.121818f;
                           } else {
-                              return -0.569796f;
+                              return -0.502001f;
                           }
                       }
                   }
               } else {
-                  if (features[26] < -0.156584f) {
-                      if (features[20] < 1.129784f) {
-                          if (features[25] < -0.863955f) {
-                              return -0.683900f;
+                  if (features[25] < -0.686076f) {
+                      if (features[25] < -0.769547f) {
+                          if (features[25] < -0.822515f) {
+                              return -0.779401f;
                           } else {
-                              return -0.242038f;
+                              return -0.313377f;
                           }
                       } else {
-                          if (features[19] < 0.658870f) {
-                              return -1.114574f;
+                          if (features[5] < -1.995863f) {
+                              return -0.856276f;
                           } else {
-                              return -0.665979f;
+                              return -0.321724f;
                           }
                       }
                   } else {
-                      return -3.132468f;
+                      if (features[16] < 7.885735f) {
+                          if (features[26] < -0.860063f) {
+                              return -0.070945f;
+                          } else {
+                              return -0.235230f;
+                          }
+                      } else {
+                          if (features[2] < -0.388626f) {
+                              return 0.241955f;
+                          } else {
+                              return -0.507411f;
+                          }
+                      }
                   }
               }
           } else {
-              if (features[25] < 0.788061f) {
-                  if (features[22] < 3.631071f) {
-                      if (features[6] < 29.052468f) {
-                          if (features[12] < -0.391943f) {
-                              return 0.022038f;
+              if (features[25] < 0.877849f) {
+                  if (features[25] < 0.774563f) {
+                      if (features[16] < 1.914811f) {
+                          if (features[16] < 1.055135f) {
+                              return 0.185396f;
                           } else {
-                              return 0.004949f;
+                              return -0.297460f;
                           }
                       } else {
-                          if (features[8] < 72.214600f) {
-                              return -0.046529f;
+                          if (features[22] < 8.381014f) {
+                              return -0.042369f;
                           } else {
-                              return 0.000000f;
+                              return -0.223525f;
                           }
                       }
                   } else {
-                      if (features[19] < 0.537282f) {
-                          if (features[13] < -5.851454f) {
-                              return -0.011506f;
+                      if (features[16] < 1.041114f) {
+                          if (features[16] < 0.380097f) {
+                              return 0.360099f;
                           } else {
-                              return 0.263170f;
+                              return 0.055151f;
                           }
                       } else {
-                          return -0.065266f;
+                          if (features[26] < 0.166369f) {
+                              return 0.165756f;
+                          } else {
+                              return -0.286264f;
+                          }
                       }
                   }
               } else {
-                  if (features[23] < 0.559396f) {
-                      if (features[25] < 0.934465f) {
-                          if (features[16] < 1.361263f) {
-                              return 0.000000f;
+                  if (features[23] < 0.652915f) {
+                      if (features[17] < 0.807217f) {
+                          if (features[25] < 0.974322f) {
+                              return 0.261431f;
                           } else {
-                              return 0.530543f;
+                              return 1.682200f;
                           }
                       } else {
-                          if (features[25] < 0.970754f) {
-                              return 0.308351f;
+                          if (features[17] < 1.028986f) {
+                              return 2.423413f;
                           } else {
-                              return 0.877768f;
+                              return 2.924966f;
                           }
                       }
                   } else {
-                      if (features[17] < 0.287932f) {
-                          return 0.504342f;
+                      if (features[22] < 2.802813f) {
+                          if (features[17] < 0.267901f) {
+                              return 1.361385f;
+                          } else {
+                              return 1.866746f;
+                          }
                       } else {
-                          return 1.529849f;
+                          if (features[22] < 5.144064f) {
+                              return 1.348219f;
+                          } else {
+                              return 0.752111f;
+                          }
                       }
                   }
               }
@@ -2289,94 +2821,122 @@ static inline float forecast_log_light_tree_21(const float *features, int32_t fe
 
 static inline float forecast_log_light_tree_22(const float *features, int32_t features_length) {
           if (features[25] < 0.897948f) {
-              if (features[16] < 6.255578f) {
-                  if (features[25] < 0.042884f) {
-                      if (features[16] < 2.254399f) {
-                          if (features[0] < 31.099065f) {
-                              return 0.004239f;
+              if (features[23] < 0.578013f) {
+                  if (features[25] < 0.229764f) {
+                      if (features[16] < 2.106061f) {
+                          if (features[19] < -0.346694f) {
+                              return 1.354726f;
                           } else {
-                              return 0.476545f;
+                              return 0.275891f;
                           }
                       } else {
-                          if (features[16] < 4.558643f) {
-                              return -0.177084f;
+                          if (features[16] < 6.450419f) {
+                              return -0.311948f;
                           } else {
-                              return -0.588384f;
+                              return -0.163132f;
                           }
                       }
                   } else {
-                      if (features[26] < -0.125351f) {
-                          if (features[25] < 0.689528f) {
-                              return 0.127032f;
+                      if (features[16] < 0.122468f) {
+                          if (features[8] < 91.906772f) {
+                              return 0.338922f;
                           } else {
-                              return 0.482905f;
+                              return 0.094006f;
                           }
                       } else {
-                          if (features[22] < 1.351040f) {
-                              return -0.000968f;
+                          if (features[25] < 0.598833f) {
+                              return -0.223694f;
                           } else {
-                              return -0.422870f;
+                              return -0.044879f;
                           }
                       }
                   }
               } else {
-                  if (features[5] < -1.075140f) {
-                      if (features[7] < 0.351943f) {
-                          return -0.548653f;
+                  if (features[22] < 1.930051f) {
+                      if (features[16] < 0.816727f) {
+                          if (features[26] < 0.316940f) {
+                              return 2.167666f;
+                          } else {
+                              return 0.262994f;
+                          }
                       } else {
-                          return -1.188615f;
+                          if (features[25] < 0.029836f) {
+                              return 0.050564f;
+                          } else {
+                              return -0.171779f;
+                          }
                       }
                   } else {
-                      if (features[22] < 5.936101f) {
-                          return -1.040395f;
-                      } else {
-                          if (features[10] < 2.056885f) {
-                              return -0.354800f;
+                      if (features[18] < -2.072710f) {
+                          if (features[18] < -2.798983f) {
+                              return 0.375336f;
                           } else {
-                              return 0.281078f;
+                              return 0.036644f;
+                          }
+                      } else {
+                          if (features[25] < -0.270737f) {
+                              return -0.032648f;
+                          } else {
+                              return -0.232718f;
                           }
                       }
                   }
               }
           } else {
-              if (features[17] < 0.311243f) {
-                  if (features[25] < 0.938572f) {
-                      if (features[26] < 0.132177f) {
-                          if (features[11] < -0.126288f) {
-                              return 0.272926f;
+              if (features[25] < 0.932139f) {
+                  if (features[26] < 0.305810f) {
+                      if (features[16] < 8.677632f) {
+                          if (features[22] < 7.193181f) {
+                              return 0.415740f;
                           } else {
-                              return 0.331563f;
+                              return 0.328076f;
                           }
                       } else {
-                          if (features[14] < 84.966959f) {
-                              return 0.000000f;
-                          } else {
-                              return 0.003248f;
-                          }
+                          return -0.053143f;
                       }
                   } else {
-                      if (features[22] < 0.358855f) {
-                          if (features[25] < 0.961144f) {
-                              return 0.122384f;
+                      if (features[16] < 1.505130f) {
+                          if (features[22] < 0.918728f) {
+                              return 0.190186f;
                           } else {
-                              return 1.296973f;
+                              return -0.190809f;
                           }
                       } else {
-                          if (features[25] < 0.992998f) {
-                              return 0.376657f;
+                          if (features[17] < 0.254693f) {
+                              return -0.375641f;
                           } else {
-                              return 0.727677f;
+                              return -0.192256f;
                           }
                       }
                   }
               } else {
-                  if (features[4] < -0.105523f) {
-                      return 1.203964f;
-                  } else {
-                      if (features[8] < 94.392624f) {
-                          return 0.851203f;
+                  if (features[25] < 0.969616f) {
+                      if (features[22] < 2.486850f) {
+                          if (features[16] < 1.284953f) {
+                              return 0.101280f;
+                          } else {
+                              return -0.400447f;
+                          }
                       } else {
-                          return 1.878789f;
+                          if (features[22] < 7.523913f) {
+                              return 0.579276f;
+                          } else {
+                              return 0.336513f;
+                          }
+                      }
+                  } else {
+                      if (features[22] < 1.502048f) {
+                          if (features[25] < 0.975162f) {
+                              return 0.959472f;
+                          } else {
+                              return 2.551568f;
+                          }
+                      } else {
+                          if (features[26] < -0.045734f) {
+                              return 1.081175f;
+                          } else {
+                              return 1.510164f;
+                          }
                       }
                   }
               }
@@ -2386,109 +2946,125 @@ static inline float forecast_log_light_tree_22(const float *features, int32_t fe
 
 static inline float forecast_log_light_tree_23(const float *features, int32_t features_length) {
           if (features[25] < 0.804441f) {
-              if (features[25] < 0.439803f) {
-                  if (features[16] < 4.945117f) {
-                      if (features[26] < 0.993030f) {
-                          if (features[26] < -0.786081f) {
-                              return 0.077457f;
+              if (features[26] < 0.032991f) {
+                  if (features[26] < -0.257585f) {
+                      if (features[25] < -0.923588f) {
+                          if (features[25] < -0.933354f) {
+                              return -1.023405f;
                           } else {
-                              return -0.143377f;
+                              return -0.725643f;
                           }
                       } else {
-                          if (features[16] < 0.336597f) {
-                              return 0.000000f;
+                          if (features[26] < -0.833239f) {
+                              return -0.111522f;
                           } else {
-                              return -0.635017f;
+                              return -0.303431f;
                           }
                       }
                   } else {
-                      if (features[21] < -1.284784f) {
-                          if (features[14] < 74.950924f) {
-                              return -1.776471f;
+                      if (features[16] < 1.521185f) {
+                          if (features[20] < -0.348316f) {
+                              return 0.346052f;
                           } else {
-                              return -1.930479f;
+                              return 2.276984f;
                           }
                       } else {
-                          if (features[0] < 34.988978f) {
-                              return -0.402379f;
+                          if (features[22] < 3.488148f) {
+                              return -0.525075f;
                           } else {
-                              return 0.051124f;
+                              return -1.045055f;
                           }
                       }
                   }
               } else {
-                  if (features[24] < 0.172358f) {
-                      if (features[5] < 0.834363f) {
-                          if (features[16] < 1.896065f) {
-                              return 0.000000f;
+                  if (features[21] < -0.819116f) {
+                      if (features[26] < 0.706988f) {
+                          if (features[26] < 0.171625f) {
+                              return 1.451392f;
                           } else {
-                              return 0.205923f;
+                              return 0.163162f;
                           }
                       } else {
-                          if (features[14] < 71.829750f) {
-                              return -0.383538f;
+                          if (features[16] < 2.587359f) {
+                              return 0.014395f;
                           } else {
-                              return -0.090999f;
+                              return -1.607131f;
                           }
                       }
                   } else {
-                      return -1.496263f;
+                      if (features[25] < -0.454750f) {
+                          if (features[23] < 0.018024f) {
+                              return -0.030617f;
+                          } else {
+                              return -0.001827f;
+                          }
+                      } else {
+                          if (features[26] < 0.983563f) {
+                              return -0.041139f;
+                          } else {
+                              return -0.954469f;
+                          }
+                      }
                   }
               }
           } else {
-              if (features[25] < 0.971953f) {
-                  if (features[22] < 3.496662f) {
-                      if (features[14] < 81.150169f) {
-                          if (features[26] < -0.208517f) {
-                              return 0.243714f;
+              if (features[25] < 0.915984f) {
+                  if (features[16] < 3.542734f) {
+                      if (features[23] < 0.022985f) {
+                          if (features[11] < 0.417466f) {
+                              return 0.221769f;
                           } else {
-                              return 0.051346f;
+                              return 0.471406f;
                           }
                       } else {
-                          if (features[25] < 0.932167f) {
-                              return 0.035397f;
+                          if (features[16] < 1.598421f) {
+                              return 0.031947f;
                           } else {
-                              return 0.498675f;
+                              return -0.353700f;
                           }
                       }
                   } else {
-                      if (features[26] < -0.478053f) {
-                          if (features[19] < 0.201920f) {
-                              return 0.562914f;
+                      if (features[16] < 7.819684f) {
+                          if (features[14] < 94.633680f) {
+                              return 0.375383f;
                           } else {
-                              return 1.047841f;
+                              return 1.166218f;
                           }
                       } else {
-                          if (features[0] < 28.856794f) {
-                              return 0.454031f;
+                          if (features[22] < 8.649740f) {
+                              return 0.184843f;
                           } else {
-                              return 0.249481f;
+                              return -0.132113f;
                           }
                       }
                   }
               } else {
-                  if (features[16] < 0.682771f) {
-                      if (features[10] < -0.105042f) {
-                          return 1.256991f;
-                      } else {
-                          if (features[8] < 91.291157f) {
-                              return 1.409446f;
+                  if (features[25] < 0.957857f) {
+                      if (features[26] < -0.063432f) {
+                          if (features[26] < -0.325576f) {
+                              return 0.397352f;
                           } else {
-                              return 2.277466f;
+                              return 0.537970f;
+                          }
+                      } else {
+                          if (features[16] < 1.116190f) {
+                              return 0.145608f;
+                          } else {
+                              return -0.242615f;
                           }
                       }
                   } else {
-                      if (features[22] < 1.552980f) {
-                          if (features[8] < 87.331506f) {
-                              return 1.174963f;
+                      if (features[22] < 5.985069f) {
+                          if (features[25] < 0.974696f) {
+                              return 0.299050f;
                           } else {
-                              return 2.052812f;
+                              return 1.767765f;
                           }
                       } else {
-                          if (features[23] < 0.534459f) {
-                              return 0.482221f;
+                          if (features[16] < 6.792874f) {
+                              return 0.932854f;
                           } else {
-                              return 0.977645f;
+                              return 0.641178f;
                           }
                       }
                   }
@@ -2499,109 +3075,125 @@ static inline float forecast_log_light_tree_23(const float *features, int32_t fe
 
 static inline float forecast_log_light_tree_24(const float *features, int32_t features_length) {
           if (features[25] < 0.090221f) {
-              if (features[16] < 2.934505f) {
-                  if (features[25] < -0.295541f) {
-                      if (features[25] < -0.902954f) {
-                          if (features[1] < -0.069762f) {
-                              return -0.169565f;
+              if (features[22] < 2.763107f) {
+                  if (features[16] < 1.529762f) {
+                      if (features[25] < -0.849128f) {
+                          if (features[25] < -0.970483f) {
+                              return 1.716215f;
                           } else {
-                              return 0.254571f;
+                              return 0.037748f;
                           }
                       } else {
-                          if (features[26] < 0.604515f) {
-                              return 0.219953f;
+                          if (features[19] < -0.297879f) {
+                              return 0.175590f;
                           } else {
-                              return -0.123449f;
+                              return -0.060220f;
                           }
                       }
                   } else {
-                      if (features[7] < 0.129097f) {
-                          if (features[22] < 1.502258f) {
-                              return -0.012298f;
+                      if (features[16] < 1.896105f) {
+                          if (features[22] < 1.946275f) {
+                              return -0.166861f;
                           } else {
-                              return -0.472112f;
+                              return 0.641773f;
                           }
                       } else {
-                          return -0.944693f;
+                          if (features[26] < 0.890549f) {
+                              return 0.033820f;
+                          } else {
+                              return -0.209615f;
+                          }
                       }
                   }
               } else {
-                  if (features[4] < -1.187901f) {
-                      if (features[25] < -0.597550f) {
-                          return -1.683782f;
-                      } else {
-                          return 0.352321f;
-                      }
-                  } else {
-                      if (features[8] < 59.645704f) {
-                          if (features[18] < -0.017420f) {
-                              return 0.585665f;
+                  if (features[23] < 0.197575f) {
+                      if (features[23] < 0.148170f) {
+                          if (features[23] < 0.074076f) {
+                              return -0.088507f;
                           } else {
-                              return -0.005762f;
+                              return -0.292133f;
                           }
                       } else {
-                          if (features[22] < 5.494269f) {
-                              return -0.263650f;
+                          if (features[26] < 0.961480f) {
+                              return -0.315049f;
                           } else {
-                              return -0.530988f;
+                              return -2.163834f;
+                          }
+                      }
+                  } else {
+                      if (features[26] < -0.493656f) {
+                          if (features[26] < -0.737307f) {
+                              return -0.098124f;
+                          } else {
+                              return -0.312236f;
+                          }
+                      } else {
+                          if (features[25] < -0.426232f) {
+                              return -0.723707f;
+                          } else {
+                              return -2.356528f;
                           }
                       }
                   }
               }
           } else {
-              if (features[25] < 0.470548f) {
-                  if (features[25] < 0.251842f) {
-                      if (features[20] < 0.680178f) {
-                          if (features[23] < 0.257679f) {
-                              return -0.398680f;
+              if (features[21] < 2.732824f) {
+                  if (features[14] < 86.641981f) {
+                      if (features[26] < -0.568176f) {
+                          if (features[26] < -0.637511f) {
+                              return -0.211846f;
                           } else {
-                              return 0.050786f;
+                              return 0.034270f;
                           }
                       } else {
-                          return -0.839359f;
+                          if (features[25] < 0.876559f) {
+                              return -0.021098f;
+                          } else {
+                              return 0.593725f;
+                          }
                       }
                   } else {
-                      if (features[5] < -0.083143f) {
-                          if (features[16] < 2.041402f) {
-                              return -0.001509f;
+                      if (features[26] < 0.534702f) {
+                          if (features[25] < 0.903785f) {
+                              return 0.080577f;
                           } else {
-                              return 1.021869f;
+                              return 1.037387f;
                           }
                       } else {
-                          if (features[20] < -0.034503f) {
-                              return 0.167635f;
+                          if (features[16] < 2.765224f) {
+                              return -0.019931f;
                           } else {
-                              return -0.154685f;
+                              return -2.354875f;
                           }
                       }
                   }
               } else {
-                  if (features[26] < 0.190973f) {
-                      if (features[16] < 1.937577f) {
-                          if (features[7] < 0.078036f) {
-                              return 1.999789f;
+                  if (features[25] < 0.988765f) {
+                      if (features[16] < 7.464469f) {
+                          if (features[21] < 3.212405f) {
+                              return 0.737240f;
                           } else {
-                              return 1.248745f;
+                              return 0.956277f;
                           }
                       } else {
-                          if (features[26] < -0.664706f) {
-                              return -0.064349f;
+                          if (features[16] < 7.766395f) {
+                              return 0.511856f;
                           } else {
-                              return 0.523174f;
+                              return 0.190599f;
                           }
                       }
                   } else {
-                      if (features[25] < 0.959887f) {
-                          if (features[20] < 0.113401f) {
-                              return 0.011945f;
+                      if (features[26] < 0.055058f) {
+                          if (features[22] < 3.642401f) {
+                              return 1.439531f;
                           } else {
-                              return -0.124991f;
+                              return 1.313836f;
                           }
                       } else {
-                          if (features[6] < 28.820283f) {
-                              return 1.229816f;
+                          if (features[8] < 86.137129f) {
+                              return 1.457372f;
                           } else {
-                              return 0.320164f;
+                              return 1.972188f;
                           }
                       }
                   }
@@ -2611,96 +3203,112 @@ static inline float forecast_log_light_tree_24(const float *features, int32_t fe
         
 
 static inline float forecast_log_light_tree_25(const float *features, int32_t features_length) {
-          if (features[25] < -0.163211f) {
-              if (features[16] < 5.582747f) {
-                  if (features[22] < 2.057171f) {
-                      if (features[26] < -0.122800f) {
-                          return 0.708459f;
-                      } else {
-                          if (features[22] < 1.643523f) {
-                              return 0.027012f;
+          if (features[21] < 3.493022f) {
+              if (features[18] < 0.559145f) {
+                  if (features[26] < 0.980470f) {
+                      if (features[22] < 1.127882f) {
+                          if (features[25] < -0.220358f) {
+                              return 1.358705f;
                           } else {
-                              return -0.346752f;
+                              return 0.418417f;
+                          }
+                      } else {
+                          if (features[25] < 0.299775f) {
+                              return -0.166155f;
+                          } else {
+                              return 0.032319f;
                           }
                       }
                   } else {
-                      if (features[22] < 3.384011f) {
-                          if (features[25] < -0.402730f) {
-                              return -0.009628f;
+                      if (features[26] < 0.985774f) {
+                          if (features[16] < 0.774084f) {
+                              return 0.266221f;
                           } else {
-                              return -0.433616f;
+                              return -0.088078f;
                           }
                       } else {
-                          if (features[22] < 4.750706f) {
-                              return -0.277346f;
+                          if (features[26] < 0.994711f) {
+                              return -0.379363f;
                           } else {
-                              return -0.758500f;
+                              return -1.227185f;
                           }
                       }
                   }
               } else {
-                  if (features[26] < -0.210608f) {
-                      if (features[8] < 73.950617f) {
-                          if (features[8] < 59.009393f) {
-                              return 0.233912f;
+                  if (features[21] < 0.201192f) {
+                      if (features[22] < 2.820429f) {
+                          if (features[25] < 0.432636f) {
+                              return -0.093846f;
                           } else {
-                              return -0.426517f;
+                              return 0.394169f;
                           }
                       } else {
-                          return -1.214227f;
+                          if (features[26] < -0.508449f) {
+                              return -0.377299f;
+                          } else {
+                              return -0.088981f;
+                          }
                       }
                   } else {
-                      return -2.288786f;
+                      if (features[26] < 0.441247f) {
+                          if (features[25] < 0.380232f) {
+                              return -0.094874f;
+                          } else {
+                              return 1.446626f;
+                          }
+                      } else {
+                          if (features[16] < 2.685153f) {
+                              return -0.119125f;
+                          } else {
+                              return -2.688151f;
+                          }
+                      }
                   }
               }
           } else {
-              if (features[25] < 0.482644f) {
-                  if (features[19] < 0.737928f) {
-                      if (features[26] < -0.242422f) {
-                          if (features[3] < -0.205301f) {
-                              return 0.450200f;
+              if (features[16] < 6.613074f) {
+                  if (features[19] < 1.455248f) {
+                      if (features[16] < 4.605141f) {
+                          if (features[18] < 0.130993f) {
+                              return 0.806832f;
                           } else {
-                              return -0.036538f;
+                              return 1.439832f;
                           }
                       } else {
-                          if (features[16] < 2.565010f) {
-                              return -0.136220f;
+                          if (features[16] < 4.947349f) {
+                              return 1.441263f;
                           } else {
-                              return -0.701438f;
+                              return 1.208720f;
                           }
                       }
                   } else {
-                      if (features[3] < 0.183078f) {
-                          return -0.443207f;
+                      if (features[3] < 0.124030f) {
+                          if (features[26] < 0.010000f) {
+                              return 1.318119f;
+                          } else {
+                              return 1.592103f;
+                          }
                       } else {
-                          return -0.667525f;
+                          if (features[1] < 0.084111f) {
+                              return 1.203936f;
+                          } else {
+                              return 1.349207f;
+                          }
                       }
                   }
               } else {
-                  if (features[25] < 0.987972f) {
-                      if (features[24] < 0.084806f) {
-                          if (features[26] < 0.274450f) {
-                              return 0.382603f;
-                          } else {
-                              return 0.013752f;
-                          }
+                  if (features[22] < 7.289305f) {
+                      if (features[0] < 28.248056f) {
+                          return 0.558977f;
                       } else {
-                          return -1.402119f;
+                          if (features[26] < -0.189969f) {
+                              return 0.693092f;
+                          } else {
+                              return 0.800588f;
+                          }
                       }
                   } else {
-                      if (features[26] < 0.040931f) {
-                          if (features[15] < 0.496985f) {
-                              return 0.872426f;
-                          } else {
-                              return 0.572106f;
-                          }
-                      } else {
-                          if (features[15] < 0.206101f) {
-                              return 1.998023f;
-                          } else {
-                              return 1.279317f;
-                          }
-                      }
+                      return 0.056012f;
                   }
               }
           }
@@ -2711,73 +3319,121 @@ static inline float forecast_log_light_tree_26(const float *features, int32_t fe
           if (features[25] < 0.252041f) {
               if (features[22] < 1.032987f) {
                   if (features[26] < 0.459024f) {
-                      if (features[22] < 0.170356f) {
-                          return 0.129207f;
-                      } else {
-                          return 0.562546f;
-                      }
-                  } else {
-                      if (features[16] < 0.548520f) {
-                          if (features[0] < 29.724009f) {
-                              return -0.004627f;
+                      if (features[19] < 1.125193f) {
+                          if (features[18] < -0.354342f) {
+                              return 2.812773f;
                           } else {
-                              return 0.198359f;
+                              return 1.604855f;
                           }
                       } else {
-                          return -0.289631f;
+                          return 0.017761f;
+                      }
+                  } else {
+                      if (features[20] < -1.548813f) {
+                          if (features[16] < 0.341329f) {
+                              return 0.323600f;
+                          } else {
+                              return -0.124956f;
+                          }
+                      } else {
+                          if (features[16] < 0.531327f) {
+                              return 0.029005f;
+                          } else {
+                              return -0.239758f;
+                          }
                       }
                   }
               } else {
-                  if (features[22] < 1.233123f) {
-                      return 0.558913f;
-                  } else {
-                      if (features[0] < 34.908183f) {
-                          if (features[0] < 30.214653f) {
-                              return -0.206856f;
+                  if (features[23] < 1.118598f) {
+                      if (features[16] < 1.732968f) {
+                          if (features[25] < -0.677720f) {
+                              return 1.350076f;
                           } else {
-                              return -0.388296f;
+                              return -0.199767f;
                           }
                       } else {
-                          if (features[22] < 8.720665f) {
-                              return 0.223711f;
+                          if (features[18] < -0.175370f) {
+                              return -0.419934f;
                           } else {
-                              return -0.449372f;
+                              return -0.219373f;
+                          }
+                      }
+                  } else {
+                      if (features[20] < -2.930883f) {
+                          if (features[12] < 0.366712f) {
+                              return 0.441347f;
+                          } else {
+                              return 0.175124f;
+                          }
+                      } else {
+                          if (features[18] < -1.625572f) {
+                              return 0.122899f;
+                          } else {
+                              return 0.006661f;
                           }
                       }
                   }
               }
           } else {
-              if (features[16] < 9.450240f) {
-                  if (features[17] < 0.094739f) {
-                      if (features[16] < 7.174074f) {
-                          if (features[25] < 0.840435f) {
-                              return 0.072911f;
+              if (features[25] < 0.767966f) {
+                  if (features[22] < 5.614709f) {
+                      if (features[20] < -0.992721f) {
+                          if (features[6] < 29.334891f) {
+                              return 0.301836f;
                           } else {
-                              return 0.415469f;
+                              return 0.420602f;
                           }
                       } else {
-                          return 1.015819f;
+                          if (features[20] < 0.218860f) {
+                              return 0.050049f;
+                          } else {
+                              return -0.162738f;
+                          }
                       }
                   } else {
-                      if (features[26] < -0.133237f) {
-                          if (features[6] < 31.343767f) {
-                              return 0.331863f;
+                      if (features[26] < -0.904650f) {
+                          if (features[22] < 7.345008f) {
+                              return -0.048103f;
                           } else {
-                              return -0.017828f;
+                              return -0.228502f;
                           }
                       } else {
-                          if (features[26] < 0.193892f) {
-                              return 1.187096f;
+                          if (features[26] < -0.819605f) {
+                              return -0.556251f;
                           } else {
-                              return 0.136097f;
+                              return -0.240285f;
                           }
                       }
                   }
               } else {
-                  if (features[4] < 1.524194f) {
-                      return -1.255866f;
+                  if (features[25] < 0.966082f) {
+                      if (features[22] < 2.401646f) {
+                          if (features[22] < 0.308004f) {
+                              return 0.316642f;
+                          } else {
+                              return -0.109536f;
+                          }
+                      } else {
+                          if (features[25] < 0.884566f) {
+                              return 0.165536f;
+                          } else {
+                              return 0.435072f;
+                          }
+                      }
                   } else {
-                      return -0.194596f;
+                      if (features[16] < 0.618917f) {
+                          if (features[25] < 0.982435f) {
+                              return 2.122982f;
+                          } else {
+                              return 3.301689f;
+                          }
+                      } else {
+                          if (features[22] < 4.123987f) {
+                              return 1.755045f;
+                          } else {
+                              return 1.082405f;
+                          }
+                      }
                   }
               }
           }
@@ -2786,91 +3442,123 @@ static inline float forecast_log_light_tree_26(const float *features, int32_t fe
 
 static inline float forecast_log_light_tree_27(const float *features, int32_t features_length) {
           if (features[21] < 1.562057f) {
-              if (features[25] < 0.462129f) {
-                  if (features[22] < 1.256352f) {
-                      if (features[26] < 0.414640f) {
-                          if (features[3] < -0.106753f) {
-                              return 0.040389f;
+              if (features[22] < 2.665505f) {
+                  if (features[22] < 0.333118f) {
+                      if (features[26] < 0.540150f) {
+                          if (features[26] < 0.190529f) {
+                              return 3.123501f;
                           } else {
-                              return 1.049880f;
+                              return 0.622633f;
                           }
                       } else {
-                          if (features[16] < 0.112180f) {
-                              return 0.018154f;
+                          if (features[21] < -0.185388f) {
+                              return 0.305304f;
                           } else {
-                              return -0.266192f;
+                              return 0.176383f;
                           }
                       }
                   } else {
-                      if (features[25] < 0.236349f) {
-                          if (features[8] < 58.135727f) {
-                              return 0.140737f;
+                      if (features[26] < 0.221971f) {
+                          if (features[25] < -0.413090f) {
+                              return 0.692404f;
                           } else {
-                              return -0.296182f;
+                              return 2.397091f;
                           }
                       } else {
-                          if (features[5] < -0.343967f) {
-                              return 1.316847f;
+                          if (features[18] < -0.174178f) {
+                              return 0.071687f;
                           } else {
-                              return -0.054426f;
+                              return -0.149019f;
                           }
                       }
                   }
               } else {
-                  if (features[25] < 0.882415f) {
-                      if (features[22] < 9.040444f) {
-                          if (features[26] < -0.214111f) {
-                              return 0.327639f;
+                  if (features[25] < 0.546887f) {
+                      if (features[25] < -0.923525f) {
+                          if (features[26] < 0.230199f) {
+                              return -0.778046f;
                           } else {
-                              return 0.005002f;
+                              return -0.017415f;
                           }
                       } else {
-                          return -1.084872f;
+                          if (features[25] < 0.463188f) {
+                              return -0.205735f;
+                          } else {
+                              return -0.586172f;
+                          }
                       }
                   } else {
-                      if (features[25] < 0.965077f) {
-                          if (features[16] < 1.060153f) {
-                              return 0.049193f;
+                      if (features[25] < 0.762131f) {
+                          if (features[25] < 0.651565f) {
+                              return -0.377856f;
                           } else {
-                              return 0.321774f;
+                              return -0.156766f;
                           }
                       } else {
-                          if (features[22] < 2.763699f) {
-                              return 1.268534f;
+                          if (features[16] < 8.342875f) {
+                              return 0.336074f;
                           } else {
-                              return 0.213918f;
+                              return -0.044644f;
                           }
                       }
                   }
               }
           } else {
-              if (features[25] < 0.933497f) {
-                  if (features[25] < 0.527295f) {
-                      if (features[8] < 73.982214f) {
-                          return -0.516595f;
+              if (features[25] < 0.748327f) {
+                  if (features[26] < -0.426899f) {
+                      if (features[3] < 0.382675f) {
+                          if (features[16] < 7.245181f) {
+                              return -0.019378f;
+                          } else {
+                              return -0.398553f;
+                          }
                       } else {
-                          return 0.082456f;
+                          return -0.618255f;
                       }
                   } else {
-                      if (features[26] < -0.690447f) {
-                          return 0.027927f;
+                      if (features[16] < 2.671443f) {
+                          if (features[25] < -0.646709f) {
+                              return 0.055606f;
+                          } else {
+                              return -0.286239f;
+                          }
                       } else {
-                          return 0.267889f;
+                          if (features[17] < 0.592756f) {
+                              return -0.008137f;
+                          } else {
+                              return -0.120906f;
+                          }
                       }
                   }
               } else {
-                  if (features[19] < 1.384398f) {
-                      if (features[26] < -0.002038f) {
-                          if (features[22] < 2.518269f) {
-                              return 0.935723f;
+                  if (features[25] < 0.973684f) {
+                      if (features[16] < 3.979170f) {
+                          if (features[26] < -0.197666f) {
+                              return 0.260498f;
                           } else {
-                              return 0.411967f;
+                              return -0.390722f;
                           }
                       } else {
-                          return 0.927634f;
+                          if (features[16] < 6.086205f) {
+                              return 0.661106f;
+                          } else {
+                              return 0.425194f;
+                          }
                       }
                   } else {
-                      return 1.474255f;
+                      if (features[26] < -0.037093f) {
+                          if (features[26] < -0.154668f) {
+                              return 0.893993f;
+                          } else {
+                              return 1.288556f;
+                          }
+                      } else {
+                          if (features[26] < 0.032761f) {
+                              return 1.403691f;
+                          } else {
+                              return 1.915466f;
+                          }
+                      }
                   }
               }
           }
@@ -2878,94 +3566,118 @@ static inline float forecast_log_light_tree_27(const float *features, int32_t fe
         
 
 static inline float forecast_log_light_tree_28(const float *features, int32_t features_length) {
-          if (features[25] < -0.384746f) {
-              if (features[16] < 5.294329f) {
-                  if (features[16] < 2.422585f) {
-                      if (features[1] < -0.009516f) {
-                          if (features[6] < 27.512081f) {
-                              return 0.528909f;
+          if (features[21] < 1.499455f) {
+              if (features[22] < 0.325699f) {
+                  if (features[26] < 0.765859f) {
+                      if (features[26] < 0.127991f) {
+                          if (features[25] < 0.641437f) {
+                              return 3.223215f;
                           } else {
-                              return -0.057104f;
+                              return 2.184955f;
                           }
                       } else {
-                          if (features[14] < 78.488312f) {
-                              return 0.596193f;
+                          if (features[26] < 0.227881f) {
+                              return 2.974312f;
                           } else {
-                              return 0.377129f;
+                              return 0.327113f;
                           }
                       }
                   } else {
-                      if (features[19] < -1.113313f) {
-                          return -1.282096f;
-                      } else {
-                          if (features[26] < 0.179266f) {
-                              return -0.268350f;
+                      if (features[16] < 0.380225f) {
+                          if (features[21] < -0.441081f) {
+                              return 0.354019f;
                           } else {
-                              return -0.113788f;
+                              return 0.184142f;
+                          }
+                      } else {
+                          if (features[23] < 0.266876f) {
+                              return 0.121887f;
+                          } else {
+                              return -0.052048f;
                           }
                       }
                   }
               } else {
-                  if (features[21] < -1.074073f) {
-                      return -2.083861f;
-                  } else {
-                      if (features[8] < 59.276972f) {
-                          return 0.321056f;
-                      } else {
-                          if (features[8] < 70.646138f) {
-                              return -0.321460f;
+                  if (features[16] < 0.602357f) {
+                      if (features[26] < 0.721763f) {
+                          if (features[25] < -0.812173f) {
+                              return 2.242208f;
                           } else {
-                              return -0.999137f;
+                              return 0.900466f;
+                          }
+                      } else {
+                          if (features[16] < 0.381547f) {
+                              return 0.344483f;
+                          } else {
+                              return 0.151522f;
+                          }
+                      }
+                  } else {
+                      if (features[17] < 0.677190f) {
+                          if (features[22] < 3.129355f) {
+                              return -0.000939f;
+                          } else {
+                              return -0.263378f;
+                          }
+                      } else {
+                          if (features[25] < 0.429688f) {
+                              return -0.259825f;
+                          } else {
+                              return 2.157288f;
                           }
                       }
                   }
               }
           } else {
-              if (features[25] < 0.184037f) {
-                  if (features[3] < -0.488014f) {
-                      return 0.318488f;
-                  } else {
-                      if (features[19] < -0.280980f) {
-                          if (features[26] < -0.935942f) {
-                              return 0.097919f;
+              if (features[25] < 0.702658f) {
+                  if (features[25] < -0.341084f) {
+                      if (features[26] < -0.023050f) {
+                          return -0.265635f;
+                      } else {
+                          if (features[4] < 0.074846f) {
+                              return -0.013328f;
                           } else {
-                              return -0.318614f;
+                              return 0.012261f;
+                          }
+                      }
+                  } else {
+                      if (features[3] < 0.434649f) {
+                          if (features[4] < 0.253395f) {
+                              return -0.290804f;
+                          } else {
+                              return -0.137978f;
                           }
                       } else {
-                          if (features[20] < 0.264581f) {
-                              return -0.286698f;
-                          } else {
-                              return -0.725344f;
-                          }
+                          return -0.793400f;
                       }
                   }
               } else {
-                  if (features[25] < 0.643337f) {
-                      if (features[0] < 33.253349f) {
-                          if (features[18] < 0.576972f) {
-                              return 0.046805f;
+                  if (features[25] < 0.997856f) {
+                      if (features[16] < 6.255524f) {
+                          if (features[26] < 0.245029f) {
+                              return 1.257128f;
                           } else {
-                              return -0.514047f;
+                              return -0.370191f;
                           }
                       } else {
-                          if (features[1] < 0.053165f) {
-                              return -0.842345f;
+                          if (features[26] < -0.179885f) {
+                              return 0.459632f;
                           } else {
-                              return -0.307977f;
+                              return 0.934475f;
                           }
                       }
                   } else {
-                      if (features[25] < 0.758756f) {
-                          if (features[13] < -7.592574f) {
-                              return -0.343617f;
+                      if (features[18] < 1.011178f) {
+                          if (features[22] < 2.565112f) {
+                              return 1.552164f;
                           } else {
-                              return 0.034320f;
+                              return 1.375946f;
                           }
                       } else {
-                          if (features[26] < 0.383216f) {
-                              return 0.638152f;
+                          if (features[26] < 0.055429f) {
+                              return 1.507220f;
                           } else {
-                              return 0.006794f;
+                              return 1.892393f;
                           }
                       }
                   }
@@ -2978,83 +3690,123 @@ static inline float forecast_log_light_tree_29(const float *features, int32_t fe
           if (features[25] < 0.254743f) {
               if (features[22] < 1.222892f) {
                   if (features[26] < 0.508039f) {
-                      if (features[22] < 0.522045f) {
-                          return 0.159260f;
-                      } else {
-                          return 0.984073f;
-                      }
-                  } else {
-                      if (features[16] < 0.512236f) {
-                          if (features[0] < 29.860490f) {
-                              return -0.001385f;
+                      if (features[26] < 0.116239f) {
+                          if (features[26] < 0.103028f) {
+                              return 2.059208f;
                           } else {
-                              return 0.143016f;
+                              return 3.096680f;
                           }
                       } else {
-                          if (features[7] < 0.065612f) {
-                              return -0.044522f;
+                          if (features[18] < 0.354512f) {
+                              return 0.149458f;
                           } else {
-                              return -0.635256f;
+                              return -0.026711f;
+                          }
+                      }
+                  } else {
+                      if (features[16] < 0.527145f) {
+                          if (features[21] < -1.325367f) {
+                              return 0.251091f;
+                          } else {
+                              return 0.013826f;
+                          }
+                      } else {
+                          if (features[4] < 0.110226f) {
+                              return -0.141459f;
+                          } else {
+                              return -0.476142f;
                           }
                       }
                   }
               } else {
-                  if (features[22] < 5.055178f) {
-                      if (features[25] < 0.136843f) {
-                          if (features[25] < -0.013088f) {
-                              return -0.172038f;
+                  if (features[5] < -0.399853f) {
+                      if (features[26] < 0.055040f) {
+                          if (features[26] < -0.623653f) {
+                              return -0.199246f;
                           } else {
-                              return -0.656521f;
+                              return -0.709571f;
                           }
                       } else {
-                          if (features[26] < 0.054400f) {
-                              return -0.074532f;
+                          if (features[25] < -0.062285f) {
+                              return 0.015550f;
                           } else {
-                              return -1.073172f;
+                              return -0.966859f;
                           }
                       }
                   } else {
-                      if (features[26] < -0.623653f) {
-                          if (features[14] < 57.177290f) {
-                              return 0.140316f;
+                      if (features[21] < -1.859113f) {
+                          if (features[21] < -2.320580f) {
+                              return 0.408955f;
                           } else {
-                              return -0.341569f;
+                              return -0.120261f;
                           }
                       } else {
-                          if (features[26] < -0.125072f) {
-                              return -0.638132f;
+                          if (features[26] < 0.563258f) {
+                              return -0.154123f;
                           } else {
-                              return -3.838305f;
+                              return -0.321058f;
                           }
                       }
                   }
               }
           } else {
-              if (features[8] < 55.992430f) {
-                  return -1.488976f;
-              } else {
-                  if (features[25] < 0.871979f) {
-                      if (features[16] < 9.917207f) {
-                          if (features[26] < -0.139782f) {
-                              return 0.277403f;
+              if (features[20] < 0.648760f) {
+                  if (features[25] < 0.893653f) {
+                      if (features[16] < 2.173916f) {
+                          if (features[20] < -0.284351f) {
+                              return 0.159735f;
                           } else {
-                              return 0.001121f;
+                              return -0.030056f;
                           }
                       } else {
-                          return -0.624809f;
+                          if (features[16] < 5.465815f) {
+                              return 0.320270f;
+                          } else {
+                              return -0.185803f;
+                          }
                       }
                   } else {
-                      if (features[17] < 0.296896f) {
-                          if (features[26] < 0.366846f) {
-                              return 0.539929f;
+                      if (features[25] < 0.916711f) {
+                          if (features[26] < 0.275524f) {
+                              return 0.362512f;
                           } else {
-                              return 0.005418f;
+                              return 0.038823f;
                           }
                       } else {
-                          if (features[22] < 0.839941f) {
-                              return 2.069348f;
+                          if (features[25] < 0.972852f) {
+                              return 0.217076f;
                           } else {
-                              return 0.842991f;
+                              return 2.482440f;
+                          }
+                      }
+                  }
+              } else {
+                  if (features[25] < 0.861820f) {
+                      if (features[26] < -0.793721f) {
+                          if (features[22] < 6.923713f) {
+                              return -0.296567f;
+                          } else {
+                              return -0.840903f;
+                          }
+                      } else {
+                          if (features[16] < 3.132372f) {
+                              return -0.195826f;
+                          } else {
+                              return -0.021718f;
+                          }
+                      }
+                  } else {
+                      if (features[25] < 0.959736f) {
+                          if (features[22] < 2.675893f) {
+                              return -0.129124f;
+                          } else {
+                              return 0.350857f;
+                          }
+                      } else {
+                          if (features[16] < 5.266442f) {
+                              return 1.579710f;
+                          } else {
+                              return 0.937620f;
                           }
                       }
                   }
@@ -3064,118 +3816,126 @@ static inline float forecast_log_light_tree_29(const float *features, int32_t fe
         
 
 static inline float forecast_log_light_tree_30(const float *features, int32_t features_length) {
-          if (features[25] < -0.095894f) {
-              if (features[16] < 5.626694f) {
-                  if (features[16] < 3.372556f) {
-                      if (features[16] < 2.167279f) {
-                          if (features[25] < -0.923493f) {
-                              return 0.339229f;
+          if (features[16] < 2.035905f) {
+              if (features[26] < 0.286352f) {
+                  if (features[16] < 1.220938f) {
+                      if (features[16] < 0.775560f) {
+                          if (features[26] < 0.148210f) {
+                              return 2.827237f;
                           } else {
-                              return -0.012190f;
+                              return 1.921550f;
                           }
                       } else {
-                          if (features[22] < 2.912846f) {
-                              return -0.038022f;
+                          if (features[26] < -0.086524f) {
+                              return 0.280101f;
                           } else {
-                              return -0.209967f;
+                              return 1.648642f;
                           }
                       }
                   } else {
-                      if (features[16] < 3.550996f) {
-                          if (features[11] < 0.338398f) {
-                              return -0.099036f;
+                      if (features[17] < 0.431097f) {
+                          if (features[0] < 27.221407f) {
+                              return 0.173925f;
                           } else {
-                              return -0.002300f;
+                              return 0.828756f;
                           }
                       } else {
-                          if (features[16] < 5.411580f) {
-                              return -0.370094f;
+                          if (features[17] < 0.688357f) {
+                              return 1.718629f;
                           } else {
-                              return -1.358772f;
+                              return 2.830378f;
                           }
                       }
                   }
               } else {
-                  if (features[0] < 34.183096f) {
-                      if (features[16] < 7.702727f) {
-                          if (features[26] < -0.756531f) {
-                              return -0.755925f;
+                  if (features[16] < 1.130741f) {
+                      if (features[16] < 0.609453f) {
+                          if (features[14] < 93.845924f) {
+                              return 0.304727f;
                           } else {
-                              return -1.892153f;
+                              return -0.006370f;
                           }
                       } else {
-                          if (features[26] < -0.649338f) {
-                              return 0.007711f;
+                          if (features[16] < 0.937621f) {
+                              return -0.029705f;
                           } else {
-                              return -0.653672f;
+                              return -0.157055f;
                           }
                       }
                   } else {
-                      if (features[14] < 58.882510f) {
-                          if (features[12] < 1.286707f) {
-                              return -0.016827f;
+                      if (features[25] < 0.086529f) {
+                          if (features[13] < -0.901004f) {
+                              return -0.735170f;
                           } else {
-                              return 0.755954f;
+                              return 0.007063f;
                           }
                       } else {
-                          if (features[5] < 0.175102f) {
-                              return -0.690554f;
+                          if (features[16] < 1.514600f) {
+                              return -0.238525f;
                           } else {
-                              return -0.055005f;
+                              return -0.322772f;
                           }
                       }
                   }
               }
           } else {
-              if (features[25] < 0.574725f) {
-                  if (features[25] < 0.319817f) {
-                      if (features[20] < -0.767668f) {
-                          if (features[26] < -0.720851f) {
-                              return 0.666641f;
+              if (features[21] < 1.656679f) {
+                  if (features[25] < 0.231884f) {
+                      if (features[20] < -0.749339f) {
+                          if (features[26] < -0.720552f) {
+                              return 0.102490f;
                           } else {
-                              return -0.027869f;
+                              return -0.746330f;
                           }
                       } else {
-                          if (features[20] < 0.250667f) {
-                              return -0.241019f;
+                          if (features[26] < -0.661886f) {
+                              return -0.108224f;
                           } else {
-                              return -0.576177f;
+                              return -0.294311f;
                           }
                       }
                   } else {
-                      if (features[20] < 0.757536f) {
-                          if (features[13] < 3.230102f) {
-                              return 0.047672f;
+                      if (features[25] < 0.573431f) {
+                          if (features[25] < 0.480959f) {
+                              return -0.161716f;
                           } else {
-                              return 0.549407f;
+                              return -0.558120f;
                           }
                       } else {
-                          return -0.553488f;
+                          if (features[23] < 0.402739f) {
+                              return 0.007012f;
+                          } else {
+                              return 1.432976f;
+                          }
                       }
                   }
               } else {
-                  if (features[25] < 0.978354f) {
-                      if (features[8] < 59.920125f) {
-                          return -1.247076f;
-                      } else {
-                          if (features[25] < 0.752138f) {
-                              return 0.031150f;
+                  if (features[25] < 0.887919f) {
+                      if (features[25] < 0.874997f) {
+                          if (features[26] < -0.897384f) {
+                              return -0.567333f;
                           } else {
-                              return 0.326232f;
+                              return -0.006135f;
+                          }
+                      } else {
+                          if (features[20] < 0.773115f) {
+                              return 0.335985f;
+                          } else {
+                              return 0.049268f;
                           }
                       }
                   } else {
-                      if (features[22] < 2.028737f) {
-                          if (features[7] < 0.027026f) {
-                              return 2.719222f;
+                      if (features[22] < 5.970306f) {
+                          if (features[26] < -0.100302f) {
+                              return 1.055783f;
                           } else {
-                              return 1.288731f;
+                              return 1.509943f;
                           }
                       } else {
-                          if (features[21] < 1.755158f) {
-                              return 0.279940f;
+                          if (features[16] < 7.762524f) {
+                              return 0.626330f;
                           } else {
-                              return 0.685820f;
+                              return 0.235866f;
                           }
                       }
                   }
@@ -3187,91 +3947,127 @@ static inline float forecast_log_light_tree_30(const float *features, int32_t fe
 static inline float forecast_log_light_tree_31(const float *features, int32_t features_length) {
           if (features[25] < 0.029825f) {
               if (features[16] < 3.748594f) {
-                  if (features[16] < 1.194252f) {
+                  if (features[16] < 1.195004f) {
                       if (features[26] < 0.220915f) {
-                          return 0.881748f;
+                          if (features[26] < -0.053471f) {
+                              return 0.080920f;
+                          } else {
+                              return 2.268103f;
+                          }
                       } else {
-                          if (features[16] < 0.086213f) {
+                          if (features[16] < 0.095647f) {
                               return 0.047125f;
                           } else {
-                              return -0.344300f;
+                              return -0.265169f;
                           }
                       }
                   } else {
-                      if (features[23] < 0.163725f) {
-                          if (features[22] < 3.554958f) {
-                              return -0.155917f;
+                      if (features[26] < -0.045703f) {
+                          if (features[26] < -0.639273f) {
+                              return 0.156703f;
                           } else {
-                              return -0.614288f;
+                              return -0.832151f;
                           }
                       } else {
-                          if (features[8] < 67.120229f) {
-                              return 0.240144f;
+                          if (features[26] < 0.994373f) {
+                              return 0.016421f;
                           } else {
-                              return -0.088951f;
+                              return -0.764443f;
                           }
                       }
                   }
               } else {
                   if (features[25] < -0.714213f) {
-                      if (features[20] < -0.953259f) {
-                          return -2.089496f;
-                      } else {
-                          if (features[13] < 1.937077f) {
-                              return -0.317225f;
+                      if (features[25] < -0.785955f) {
+                          if (features[26] < -0.479513f) {
+                              return -0.387060f;
                           } else {
-                              return -0.787847f;
+                              return -0.875057f;
+                          }
+                      } else {
+                          if (features[22] < 5.845184f) {
+                              return -0.170398f;
+                          } else {
+                              return -0.370984f;
                           }
                       }
                   } else {
-                      if (features[7] < 0.313777f) {
-                          if (features[20] < -1.044346f) {
-                              return 0.241067f;
+                      if (features[26] < -0.996290f) {
+                          if (features[0] < 28.489003f) {
+                              return 0.195298f;
                           } else {
-                              return -0.359929f;
+                              return -0.026275f;
                           }
                       } else {
-                          if (features[16] < 8.534374f) {
-                              return 0.129620f;
+                          if (features[25] < -0.672656f) {
+                              return -0.317618f;
                           } else {
-                              return -0.074727f;
+                              return -0.129775f;
                           }
                       }
                   }
               }
           } else {
-              if (features[24] < 0.208844f) {
-                  if (features[26] < 0.745541f) {
-                      if (features[25] < 0.847479f) {
-                          if (features[16] < 9.975371f) {
-                              return 0.140365f;
+              if (features[25] < 0.750619f) {
+                  if (features[16] < 0.938160f) {
+                      if (features[16] < 0.730708f) {
+                          if (features[16] < 0.671348f) {
+                              return 0.275475f;
                           } else {
-                              return -0.766232f;
+                              return 0.000780f;
                           }
                       } else {
-                          if (features[25] < 0.927741f) {
-                              return 0.217642f;
+                          if (features[13] < 0.879367f) {
+                              return -0.130418f;
                           } else {
-                              return 0.709122f;
+                              return 0.000225f;
                           }
                       }
                   } else {
-                      if (features[22] < 1.102715f) {
-                          if (features[21] < -2.405555f) {
-                              return -0.016655f;
+                      if (features[26] < 0.319995f) {
+                          if (features[16] < 6.293788f) {
+                              return 0.046205f;
                           } else {
-                              return 0.002931f;
+                              return -0.223915f;
                           }
                       } else {
-                          if (features[6] < 30.352740f) {
-                              return -0.290084f;
+                          if (features[16] < 1.966189f) {
+                              return -0.244631f;
                           } else {
-                              return -1.266938f;
+                              return -2.031545f;
                           }
                       }
                   }
               } else {
-                  return -1.496263f;
+                  if (features[25] < 0.896372f) {
+                      if (features[22] < 8.322633f) {
+                          if (features[26] < 0.569998f) {
+                              return 0.160868f;
+                          } else {
+                              return -0.014950f;
+                          }
+                      } else {
+                          if (features[4] < 0.787053f) {
+                              return -0.105310f;
+                          } else {
+                              return 0.121842f;
+                          }
+                      }
+                  } else {
+                      if (features[25] < 0.984553f) {
+                          if (features[26] < 0.313854f) {
+                              return 0.594437f;
+                          } else {
+                              return -0.001074f;
+                          }
+                      } else {
+                          if (features[22] < 1.024298f) {
+                              return 2.950689f;
+                          } else {
+                              return 1.549107f;
+                          }
+                      }
+                  }
               }
           }
         }
@@ -3279,95 +4075,127 @@ static inline float forecast_log_light_tree_31(const float *features, int32_t fe
 
 static inline float forecast_log_light_tree_32(const float *features, int32_t features_length) {
           if (features[25] < -0.160745f) {
-              if (features[22] < 4.785481f) {
-                  if (features[22] < 3.021384f) {
-                      if (features[25] < -0.608598f) {
-                          if (features[6] < 28.475208f) {
-                              return 0.268192f;
+              if (features[26] < 0.035425f) {
+                  if (features[26] < -0.545175f) {
+                      if (features[25] < -0.519892f) {
+                          if (features[26] < -0.823053f) {
+                              return -0.151448f;
                           } else {
-                              return 0.075643f;
+                              return -0.294948f;
                           }
                       } else {
-                          if (features[4] < 0.029876f) {
-                              return -0.078916f;
+                          if (features[16] < 7.571563f) {
+                              return -0.065381f;
                           } else {
-                              return -0.492633f;
+                              return -0.335622f;
                           }
                       }
                   } else {
-                      if (features[0] < 29.753730f) {
-                          if (features[20] < -0.293590f) {
-                              return -0.031529f;
+                      if (features[16] < 1.310383f) {
+                          if (features[20] < -1.879762f) {
+                              return -0.471576f;
                           } else {
-                              return -0.271269f;
+                              return 0.869591f;
                           }
                       } else {
-                          if (features[14] < 73.710285f) {
-                              return -0.252088f;
+                          if (features[26] < -0.449486f) {
+                              return -0.469662f;
                           } else {
-                              return -0.779609f;
+                              return -0.846372f;
                           }
                       }
                   }
               } else {
-                  if (features[26] < -0.237784f) {
-                      if (features[14] < 60.392231f) {
-                          if (features[6] < 35.745363f) {
-                              return 0.017830f;
+                  if (features[19] < -0.282460f) {
+                      if (features[22] < 2.773155f) {
+                          if (features[16] < 1.749906f) {
+                              return 2.082091f;
                           } else {
-                              return 0.542401f;
+                              return 0.842306f;
                           }
                       } else {
-                          if (features[16] < 7.816821f) {
-                              return -0.683899f;
+                          if (features[16] < 3.172973f) {
+                              return 0.562131f;
                           } else {
-                              return -0.307019f;
+                              return -0.237514f;
                           }
                       }
                   } else {
-                      return -2.578379f;
+                      if (features[21] < -0.951834f) {
+                          if (features[16] < 2.035019f) {
+                              return 1.113969f;
+                          } else {
+                              return 0.034607f;
+                          }
+                      } else {
+                          if (features[20] < -0.016496f) {
+                              return 0.013628f;
+                          } else {
+                              return -0.022990f;
+                          }
+                      }
                   }
               }
           } else {
-              if (features[25] < 0.321046f) {
-                  if (features[20] < -1.225186f) {
-                      if (features[8] < 79.910607f) {
-                          if (features[20] < -1.796711f) {
-                              return -0.028940f;
+              if (features[25] < 0.119217f) {
+                  if (features[26] < 0.532453f) {
+                      if (features[21] < -0.310554f) {
+                          if (features[16] < 4.848694f) {
+                              return 0.427512f;
                           } else {
-                              return 0.691294f;
+                              return 0.123889f;
                           }
                       } else {
-                          return -0.134713f;
+                          if (features[3] < -0.393482f) {
+                              return -0.416822f;
+                          } else {
+                              return -0.060611f;
+                          }
                       }
                   } else {
-                      if (features[4] < 1.119245f) {
-                          if (features[8] < 91.409245f) {
-                              return -0.300455f;
+                      if (features[20] < 0.355631f) {
+                          if (features[26] < 0.992628f) {
+                              return -0.008511f;
                           } else {
-                              return 0.026152f;
+                              return -1.054362f;
                           }
                       } else {
-                          return -0.937845f;
+                          if (features[16] < 2.865864f) {
+                              return -0.479235f;
+                          } else {
+                              return -2.514946f;
+                          }
                       }
                   }
               } else {
-                  if (features[6] < 34.963035f) {
-                      if (features[25] < 0.880321f) {
-                          if (features[16] < 3.927159f) {
-                              return 0.043407f;
+                  if (features[21] < 3.442040f) {
+                      if (features[19] < 0.423877f) {
+                          if (features[25] < 0.815309f) {
+                              return -0.098056f;
                           } else {
-                              return 0.240099f;
+                              return 0.570015f;
                           }
                       } else {
-                          if (features[25] < 0.921363f) {
-                              return 0.162404f;
+                          if (features[26] < 0.572908f) {
+                              return 0.824237f;
                           } else {
-                              return 0.678977f;
+                              return -0.130676f;
                           }
                       }
                   } else {
-                      return -1.186847f;
+                      if (features[16] < 5.326080f) {
+                          if (features[16] < 4.815092f) {
+                              return 1.485474f;
+                          } else {
+                              return 1.344109f;
+                          }
+                      } else {
+                          if (features[16] < 7.709498f) {
+                              return 1.077573f;
+                          } else {
+                              return 0.167970f;
+                          }
+                      }
                   }
               }
           }
@@ -3375,114 +4203,118 @@ static inline float forecast_log_light_tree_32(const float *features, int32_t fe
         
 
 static inline float forecast_log_light_tree_33(const float *features, int32_t features_length) {
-          if (features[25] < -0.389470f) {
-              if (features[16] < 3.237882f) {
-                  if (features[16] < 1.869520f) {
-                      if (features[26] < 0.305253f) {
-                          if (features[6] < 28.668676f) {
-                              return 1.280761f;
+          if (features[26] < 0.997593f) {
+              if (features[25] < 0.062887f) {
+                  if (features[26] < 0.276187f) {
+                      if (features[22] < 0.584917f) {
+                          if (features[5] < 0.190771f) {
+                              return 1.505293f;
                           } else {
-                              return 0.136910f;
+                              return 3.036361f;
                           }
                       } else {
-                          if (features[16] < 0.259639f) {
-                              return 0.074574f;
+                          if (features[16] < 1.397058f) {
+                              return 1.757517f;
                           } else {
-                              return -0.342256f;
+                              return -0.317731f;
                           }
                       }
                   } else {
-                      if (features[22] < 3.210999f) {
-                          if (features[25] < -0.995328f) {
-                              return 0.376810f;
+                      if (features[22] < 3.039201f) {
+                          if (features[8] < 96.926403f) {
+                              return 0.033921f;
                           } else {
-                              return -0.057923f;
+                              return -0.287052f;
                           }
                       } else {
-                          if (features[15] < 1.305465f) {
-                              return -0.301957f;
+                          if (features[25] < -0.219624f) {
+                              return -0.015597f;
                           } else {
-                              return -0.775991f;
+                              return -0.098602f;
                           }
                       }
                   }
               } else {
-                  if (features[25] < -0.787927f) {
-                      if (features[17] < -0.031730f) {
-                          if (features[26] < -0.195999f) {
-                              return -0.462487f;
+                  if (features[25] < 0.537329f) {
+                      if (features[22] < 0.659154f) {
+                          if (features[18] < 0.253263f) {
+                              return 0.266079f;
                           } else {
-                              return -2.196148f;
+                              return 0.009642f;
                           }
                       } else {
-                          if (features[14] < 64.118367f) {
-                              return 0.234438f;
+                          if (features[21] < -1.420957f) {
+                              return -0.043224f;
                           } else {
-                              return -0.304580f;
+                              return -0.310811f;
                           }
                       }
                   } else {
-                      if (features[19] < 0.134758f) {
-                          if (features[3] < -0.400490f) {
-                              return -0.029303f;
+                      if (features[25] < 0.994321f) {
+                          if (features[26] < -0.519856f) {
+                              return -0.138122f;
                           } else {
-                              return -0.201956f;
+                              return 0.467927f;
                           }
                       } else {
-                          if (features[14] < 69.535282f) {
-                              return -0.016374f;
+                          if (features[22] < 2.700438f) {
+                              return 1.785499f;
                           } else {
-                              return -0.710814f;
+                              return 1.355665f;
                           }
                       }
                   }
               }
           } else {
-              if (features[25] < 0.273295f) {
-                  if (features[20] < 1.003236f) {
-                      if (features[19] < -0.399526f) {
-                          if (features[26] < 0.876643f) {
-                              return 0.103357f;
+              if (features[25] < -0.005374f) {
+                  if (features[19] < -0.095590f) {
+                      if (features[16] < 3.091055f) {
+                          if (features[5] < -0.166445f) {
+                              return 0.609043f;
                           } else {
-                              return -0.257259f;
+                              return 0.251645f;
                           }
                       } else {
-                          if (features[22] < 1.119981f) {
-                              return -0.009583f;
-                          } else {
-                              return -0.377959f;
-                          }
+                          return -0.172492f;
                       }
                   } else {
-                      return -0.937021f;
+                      if (features[22] < 3.306524f) {
+                          if (features[2] < -0.062918f) {
+                              return 0.074577f;
+                          } else {
+                              return 0.187279f;
+                          }
+                      } else {
+                          if (features[16] < 3.718227f) {
+                              return -0.252099f;
+                          } else {
+                              return -0.675527f;
+                          }
+                      }
                   }
               } else {
-                  if (features[25] < 0.652661f) {
-                      if (features[5] < 0.586391f) {
-                          if (features[5] < -0.587960f) {
-                              return 1.055218f;
-                          } else {
-                              return 0.060640f;
-                          }
+                  if (features[16] < 2.492121f) {
+                      if (features[16] < 0.219634f) {
+                          return 0.000000f;
                       } else {
-                          if (features[19] < -0.142504f) {
-                              return 0.230799f;
+                          if (features[23] < 0.174003f) {
+                              return -1.250820f;
                           } else {
-                              return -0.461946f;
+                              return -1.846504f;
                           }
                       }
                   } else {
-                      if (features[25] < 0.908673f) {
-                          if (features[26] < 0.357575f) {
-                              return 0.371048f;
+                      if (features[16] < 3.148854f) {
+                          if (features[16] < 3.020120f) {
+                              return -2.058158f;
                           } else {
-                              return 0.001939f;
+                              return -2.194268f;
                           }
                       } else {
-                          if (features[26] < 0.271814f) {
-                              return 0.762515f;
+                          if (features[16] < 3.267717f) {
+                              return -2.044193f;
                           } else {
-                              return 0.053165f;
+                              return -2.594117f;
                           }
                       }
                   }
@@ -3493,118 +4325,122 @@ static inline float forecast_log_light_tree_33(const float *features, int32_t fe
 
 static inline float forecast_log_light_tree_34(const float *features, int32_t features_length) {
           if (features[25] < 0.124718f) {
-              if (features[16] < 4.368434f) {
-                  if (features[16] < 2.309606f) {
-                      if (features[26] < 0.631487f) {
-                          if (features[13] < 3.140119f) {
-                              return 0.431118f;
+              if (features[22] < 3.068633f) {
+                  if (features[25] < -0.026351f) {
+                      if (features[16] < 2.397785f) {
+                          if (features[16] < 1.247941f) {
+                              return 1.504170f;
                           } else {
-                              return 0.005646f;
+                              return 0.397501f;
                           }
                       } else {
-                          if (features[16] < 0.234801f) {
-                              return 0.003425f;
+                          if (features[26] < 0.590227f) {
+                              return -0.055846f;
                           } else {
-                              return -0.373169f;
+                              return 0.041933f;
                           }
                       }
                   } else {
-                      if (features[15] < 1.893610f) {
-                          if (features[22] < 4.567077f) {
-                              return -0.192937f;
-                          } else {
-                              return -0.721771f;
-                          }
+                      if (features[16] < 0.792181f) {
+                          return 0.000000f;
                       } else {
-                          if (features[6] < 29.185004f) {
-                              return 0.279403f;
+                          if (features[25] < 0.053856f) {
+                              return -1.506955f;
                           } else {
-                              return -0.018679f;
+                              return -1.980160f;
                           }
                       }
                   }
               } else {
-                  if (features[26] < -0.463456f) {
-                      if (features[5] < 0.922547f) {
-                          if (features[26] < -0.958285f) {
-                              return -0.227911f;
+                  if (features[25] < -0.866528f) {
+                      if (features[26] < 0.024135f) {
+                          if (features[25] < -0.952595f) {
+                              return -1.043619f;
                           } else {
-                              return -0.490985f;
+                              return -0.677976f;
                           }
                       } else {
-                          if (features[23] < 0.130687f) {
-                              return -0.140470f;
+                          if (features[26] < 0.078773f) {
+                              return 0.180126f;
                           } else {
-                              return 0.201135f;
+                              return -0.006084f;
                           }
                       }
                   } else {
-                      if (features[25] < -0.950918f) {
-                          if (features[18] < -0.261045f) {
-                              return -2.719321f;
+                      if (features[25] < -0.020241f) {
+                          if (features[16] < 6.155487f) {
+                              return -0.074185f;
                           } else {
-                              return -1.120793f;
+                              return -0.204358f;
                           }
                       } else {
-                          return -0.633390f;
+                          if (features[26] < -0.446664f) {
+                              return 0.064206f;
+                          } else {
+                              return -2.430644f;
+                          }
                       }
                   }
               }
           } else {
-              if (features[25] < 0.396000f) {
-                  if (features[14] < 73.449440f) {
-                      if (features[25] < 0.277047f) {
-                          if (features[4] < -0.095044f) {
-                              return -1.225748f;
+              if (features[21] < 2.422754f) {
+                  if (features[25] < 0.765245f) {
+                      if (features[16] < 6.526484f) {
+                          if (features[20] < -0.496269f) {
+                              return 0.091096f;
                           } else {
-                              return -0.216291f;
+                              return -0.050815f;
                           }
                       } else {
-                          if (features[25] < 0.358428f) {
-                              return -0.072688f;
+                          if (features[22] < 7.882788f) {
+                              return -0.144925f;
                           } else {
-                              return 0.190002f;
+                              return -0.397955f;
                           }
                       }
                   } else {
-                      if (features[25] < 0.231955f) {
-                          if (features[22] < 0.341162f) {
-                              return 0.000000f;
+                      if (features[26] < 0.135413f) {
+                          if (features[25] < 0.955757f) {
+                              return 0.251660f;
                           } else {
-                              return -0.362192f;
+                              return 2.007602f;
                           }
                       } else {
-                          if (features[26] < 0.046326f) {
-                              return 0.209976f;
+                          if (features[26] < 0.219294f) {
+                              return 2.312830f;
                           } else {
-                              return 0.002160f;
+                              return 0.037676f;
                           }
                       }
                   }
               } else {
-                  if (features[25] < 0.794528f) {
-                      if (features[16] < 5.798893f) {
-                          if (features[26] < -0.035481f) {
-                              return 0.259496f;
+                  if (features[26] < -0.006233f) {
+                      if (features[6] < 29.138537f) {
+                          if (features[16] < 5.583323f) {
+                              return 1.340270f;
                           } else {
-                              return 0.000524f;
+                              return 0.834576f;
                           }
                       } else {
-                          if (features[16] < 9.980478f) {
-                              return -0.078983f;
+                          if (features[16] < 7.554344f) {
+                              return 0.980388f;
                           } else {
-                              return -1.389691f;
+                              return 0.268119f;
                           }
                       }
                   } else {
-                      if (features[18] < 0.792632f) {
-                          if (features[18] < 0.420196f) {
-                              return 0.456887f;
+                      if (features[26] < 0.048160f) {
+                          if (features[25] < 0.999394f) {
+                              return 1.592896f;
                           } else {
-                              return 0.905544f;
+                              return 1.410438f;
                           }
                       } else {
-                          return 1.270546f;
+                          if (features[26] < 0.073611f) {
+                              return 1.830193f;
+                          } else {
+                              return 2.224798f;
+                          }
                       }
                   }
               }
@@ -3613,122 +4449,126 @@ static inline float forecast_log_light_tree_34(const float *features, int32_t fe
         
 
 static inline float forecast_log_light_tree_35(const float *features, int32_t features_length) {
-          if (features[6] < 30.867384f) {
+          if (features[18] < 0.683015f) {
               if (features[25] < 0.833509f) {
-                  if (features[25] < 0.725137f) {
-                      if (features[25] < 0.028270f) {
-                          if (features[20] < -0.589858f) {
-                              return 0.090026f;
+                  if (features[26] < -0.894152f) {
+                      if (features[16] < 6.879626f) {
+                          if (features[7] < 0.216719f) {
+                              return 0.067113f;
                           } else {
-                              return -0.213062f;
+                              return -0.132989f;
                           }
                       } else {
-                          if (features[13] < 4.304241f) {
-                              return -0.034119f;
+                          if (features[26] < -0.923269f) {
+                              return -0.129534f;
                           } else {
-                              return 0.500237f;
+                              return -0.262054f;
                           }
                       }
                   } else {
-                      if (features[26] < -0.544276f) {
-                          if (features[25] < 0.791450f) {
-                              return 0.145469f;
+                      if (features[22] < 2.936324f) {
+                          if (features[25] < 0.070342f) {
+                              return 0.192956f;
                           } else {
-                              return 0.895908f;
+                              return -0.028352f;
                           }
                       } else {
-                          if (features[0] < 26.492618f) {
-                              return 0.061727f;
+                          if (features[20] < -0.165564f) {
+                              return -0.545639f;
                           } else {
-                              return -0.012534f;
+                              return -0.232844f;
                           }
                       }
                   }
               } else {
-                  if (features[25] < 0.940246f) {
-                      if (features[26] < -0.038185f) {
-                          if (features[26] < -0.442369f) {
-                              return 0.609726f;
+                  if (features[25] < 0.913400f) {
+                      if (features[26] < -0.236283f) {
+                          if (features[22] < 7.862110f) {
+                              return 0.378485f;
                           } else {
-                              return 0.296201f;
+                              return 0.186547f;
                           }
                       } else {
-                          if (features[26] < 0.394921f) {
-                              return -0.008580f;
+                          if (features[22] < 0.252102f) {
+                              return 0.383483f;
                           } else {
-                              return 0.004896f;
+                              return -0.043683f;
                           }
                       }
                   } else {
-                      if (features[25] < 0.960616f) {
-                          if (features[13] < -0.704331f) {
-                              return 0.626686f;
+                      if (features[26] < 0.373703f) {
+                          if (features[25] < 0.978036f) {
+                              return 0.425658f;
                           } else {
-                              return 0.184247f;
+                              return 1.769203f;
                           }
                       } else {
-                          if (features[4] < 0.061240f) {
-                              return 1.046535f;
+                          if (features[16] < 0.747587f) {
+                              return 0.308961f;
                           } else {
-                              return 0.609020f;
+                              return -0.259515f;
                           }
                       }
                   }
               }
           } else {
-              if (features[16] < 2.748351f) {
-                  if (features[26] < 0.319829f) {
-                      if (features[14] < 66.619672f) {
-                          return 0.733076f;
-                      } else {
-                          if (features[25] < -0.981031f) {
-                              return -0.082844f;
+              if (features[26] < 0.147993f) {
+                  if (features[25] < 0.206521f) {
+                      if (features[25] < -0.637512f) {
+                          if (features[4] < -0.033732f) {
+                              return -0.067529f;
                           } else {
-                              return 0.363413f;
+                              return -0.009814f;
+                          }
+                      } else {
+                          if (features[26] < -0.993706f) {
+                              return -0.257141f;
+                          } else {
+                              return -0.706837f;
                           }
                       }
                   } else {
-                      if (features[16] < 1.384594f) {
-                          if (features[0] < 31.191385f) {
-                              return 0.000000f;
+                      if (features[16] < 5.682801f) {
+                          if (features[21] < 2.138791f) {
+                              return 2.218802f;
                           } else {
-                              return 0.000000f;
+                              return 1.555217f;
                           }
                       } else {
-                          if (features[0] < 31.472858f) {
-                              return -0.234102f;
+                          if (features[22] < 8.010689f) {
+                              return 0.760657f;
                           } else {
-                              return -0.134688f;
+                              return -0.295729f;
                           }
                       }
                   }
               } else {
-                  if (features[26] < -0.078659f) {
-                      if (features[25] < -0.938379f) {
-                          if (features[26] < -0.162017f) {
-                              return -0.542465f;
+                  if (features[26] < 0.368139f) {
+                      if (features[17] < 0.151410f) {
+                          if (features[23] < 0.460862f) {
+                              return -0.215984f;
                           } else {
-                              return -0.997521f;
+                              return -0.014964f;
                           }
                       } else {
-                          if (features[16] < 4.572185f) {
-                              return 0.057797f;
+                          if (features[26] < 0.230230f) {
+                              return 2.039257f;
                           } else {
-                              return -0.282120f;
+                              return -0.121145f;
                           }
                       }
                   } else {
-                      if (features[22] < 3.106429f) {
-                          if (features[8] < 68.469420f) {
-                              return 0.053334f;
+                      if (features[22] < 1.277667f) {
+                          if (features[9] < 0.635117f) {
+                              return -0.156986f;
                           } else {
-                              return -0.016363f;
+                              return 0.256719f;
                           }
                       } else {
-                          if (features[17] < -0.019734f) {
-                              return -3.258143f;
+                          if (features[21] < -1.200146f) {
+                              return -0.126315f;
                           } else {
-                              return -0.432705f;
+                              return -2.495427f;
                           }
                       }
                   }
@@ -3738,104 +4578,112 @@ static inline float forecast_log_light_tree_35(const float *features, int32_t fe
         
 
 static inline float forecast_log_light_tree_36(const float *features, int32_t features_length) {
-          if (features[22] < 5.603588f) {
+          if (features[21] < 3.852328f) {
               if (features[25] < 0.828656f) {
-                  if (features[25] < 0.332383f) {
-                      if (features[16] < 1.400484f) {
-                          if (features[26] < 0.693202f) {
-                              return 0.270935f;
+                  if (features[16] < 0.483295f) {
+                      if (features[25] < -0.340608f) {
+                          if (features[4] < -0.046363f) {
+                              return 0.384848f;
                           } else {
-                              return -0.045078f;
+                              return 2.866376f;
                           }
                       } else {
-                          if (features[25] < 0.179691f) {
-                              return -0.243353f;
+                          if (features[14] < 95.459866f) {
+                              return 0.310754f;
                           } else {
-                              return 0.078522f;
+                              return -0.002904f;
                           }
                       }
                   } else {
-                      if (features[26] < -0.011724f) {
-                          if (features[6] < 27.620223f) {
-                              return 0.072109f;
+                      if (features[16] < 1.234593f) {
+                          if (features[26] < 0.076612f) {
+                              return 1.388951f;
                           } else {
-                              return 0.462246f;
+                              return 0.030441f;
                           }
                       } else {
-                          if (features[25] < 0.435733f) {
-                              return -0.023839f;
+                          if (features[22] < 3.007892f) {
+                              return -0.107474f;
                           } else {
-                              return 0.003589f;
+                              return -0.285846f;
                           }
                       }
                   }
               } else {
-                  if (features[25] < 0.983648f) {
-                      if (features[26] < -0.234940f) {
-                          if (features[25] < 0.834547f) {
-                              return 1.009783f;
+                  if (features[25] < 0.953740f) {
+                      if (features[26] < 0.417325f) {
+                          if (features[16] < 3.178968f) {
+                              return -0.003445f;
                           } else {
-                              return 0.378132f;
+                              return 0.342342f;
                           }
                       } else {
-                          if (features[25] < 0.976938f) {
-                              return 0.176773f;
+                          if (features[21] < 0.462157f) {
+                              return 0.104931f;
                           } else {
-                              return 0.797538f;
+                              return -0.145628f;
                           }
                       }
                   } else {
-                      if (features[22] < 1.053920f) {
-                          if (features[11] < -0.333548f) {
-                              return 1.289104f;
+                      if (features[26] < -0.086596f) {
+                          if (features[26] < -0.211434f) {
+                              return 0.706502f;
                           } else {
-                              return 1.781164f;
+                              return 1.043023f;
                           }
                       } else {
-                          if (features[22] < 1.673506f) {
-                              return 1.166666f;
+                          if (features[25] < 0.965207f) {
+                              return 0.042089f;
                           } else {
-                              return 0.626281f;
+                              return 1.865201f;
                           }
                       }
                   }
               }
           } else {
-              if (features[25] < -0.013291f) {
-                  if (features[20] < -0.769609f) {
-                      if (features[16] < 5.784156f) {
-                          return -1.482323f;
-                      } else {
-                          return -1.490081f;
-                      }
+              if (features[5] < 0.092764f) {
+                  if (features[26] < -0.161226f) {
+                      return 0.897222f;
                   } else {
-                      if (features[0] < 34.825501f) {
-                          if (features[22] < 8.383972f) {
-                              return -0.695968f;
+                      if (features[22] < 4.741274f) {
+                          if (features[19] < 1.638778f) {
+                              return 1.377908f;
                           } else {
-                              return -0.219427f;
+                              return 1.583432f;
                           }
                       } else {
-                          if (features[16] < 7.319390f) {
-                              return 0.351992f;
+                          if (features[15] < 0.464462f) {
+                              return 1.261572f;
                           } else {
-                              return -0.271256f;
+                              return 1.064100f;
                           }
                       }
                   }
               } else {
-                  if (features[24] < 0.249492f) {
-                      if (features[25] < 0.916733f) {
-                          if (features[20] < -0.069813f) {
-                              return 0.134463f;
+                  if (features[8] < 89.588657f) {
+                      if (features[5] < 0.968471f) {
+                          if (features[16] < 6.255528f) {
+                              return 1.274758f;
                           } else {
-                              return -0.224254f;
+                              return 0.894224f;
                           }
                       } else {
-                          return 0.995600f;
+                          return 0.638311f;
                       }
                   } else {
-                      return -1.496263f;
+                      if (features[15] < 0.340354f) {
+                          if (features[26] < -0.131674f) {
+                              return 1.073136f;
+                          } else {
+                              return 1.405219f;
+                          }
+                      } else {
+                          if (features[22] < 5.259230f) {
+                              return 1.321517f;
+                          } else {
+                              return 0.966831f;
+                          }
+                      }
                   }
               }
           }
@@ -3844,109 +4692,121 @@ static inline float forecast_log_light_tree_36(const float *features, int32_t fe
 
 static inline float forecast_log_light_tree_37(const float *features, int32_t features_length) {
           if (features[25] < 0.795481f) {
-              if (features[16] < 4.737898f) {
-                  if (features[18] < -1.679846f) {
-                      return -0.789937f;
-                  } else {
-                      if (features[16] < 1.095858f) {
-                          if (features[26] < 0.466412f) {
-                              return 0.499920f;
+              if (features[19] < -1.163894f) {
+                  if (features[26] < 0.029744f) {
+                      if (features[4] < 0.249030f) {
+                          if (features[25] < -0.852548f) {
+                              return -0.771250f;
                           } else {
-                              return -0.015657f;
+                              return 0.352780f;
                           }
                       } else {
-                          if (features[26] < -0.610713f) {
-                              return 0.068710f;
+                          return 0.162190f;
+                      }
+                  } else {
+                      if (features[26] < 0.649405f) {
+                          if (features[22] < 2.430655f) {
+                              return 2.152859f;
                           } else {
-                              return -0.217931f;
+                              return 0.953066f;
+                          }
+                      } else {
+                          if (features[16] < 1.242341f) {
+                              return 0.189258f;
+                          } else {
+                              return -0.280748f;
                           }
                       }
                   }
               } else {
-                  if (features[25] < -0.839565f) {
-                      if (features[22] < 6.906999f) {
-                          return -2.309306f;
-                      } else {
-                          if (features[16] < 7.542111f) {
-                              return -1.255295f;
+                  if (features[22] < 0.521173f) {
+                      if (features[20] < -0.427287f) {
+                          if (features[25] < -0.856133f) {
+                              return 2.466011f;
                           } else {
-                              return -0.627332f;
+                              return 0.346630f;
+                          }
+                      } else {
+                          if (features[23] < 0.248498f) {
+                              return 0.240273f;
+                          } else {
+                              return 0.053917f;
                           }
                       }
                   } else {
-                      if (features[16] < 9.281242f) {
-                          if (features[8] < 59.768330f) {
-                              return 0.170228f;
+                      if (features[25] < -0.786092f) {
+                          if (features[26] < 0.174468f) {
+                              return -0.456825f;
                           } else {
-                              return -0.217809f;
+                              return -0.010058f;
                           }
                       } else {
-                          if (features[0] < 33.887773f) {
-                              return -0.444185f;
+                          if (features[25] < -0.268241f) {
+                              return -0.092129f;
                           } else {
-                              return -1.283245f;
+                              return -0.265154f;
                           }
                       }
                   }
               }
           } else {
-              if (features[25] < 0.965944f) {
-                  if (features[26] < -0.107969f) {
-                      if (features[25] < 0.836725f) {
-                          if (features[19] < 0.042271f) {
-                              return 0.624771f;
+              if (features[25] < 0.955935f) {
+                  if (features[26] < 0.118485f) {
+                      if (features[22] < 8.254149f) {
+                          if (features[22] < 7.451277f) {
+                              return 0.452953f;
                           } else {
-                              return 1.017679f;
+                              return 0.294276f;
                           }
                       } else {
-                          if (features[0] < 28.860811f) {
-                              return 0.544036f;
+                          if (features[20] < 0.628856f) {
+                              return 0.030138f;
                           } else {
-                              return 0.317888f;
+                              return -0.101126f;
                           }
                       }
                   } else {
-                      if (features[26] < 0.361998f) {
-                          if (features[0] < 27.677483f) {
-                              return 0.446935f;
+                      if (features[16] < 0.995815f) {
+                          if (features[16] < 0.842324f) {
+                              return 0.290507f;
                           } else {
-                              return 0.070317f;
+                              return -0.092567f;
                           }
                       } else {
-                          if (features[13] < -0.487345f) {
-                              return 0.032702f;
+                          if (features[5] < 0.224061f) {
+                              return -0.261812f;
                           } else {
-                              return -0.000257f;
+                              return -0.084923f;
                           }
                       }
                   }
               } else {
-                  if (features[16] < 2.231980f) {
-                      if (features[7] < 0.068830f) {
-                          if (features[14] < 82.687021f) {
-                              return 1.383458f;
+                  if (features[25] < 0.974504f) {
+                      if (features[22] < 4.259300f) {
+                          if (features[16] < 0.982005f) {
+                              return 0.652598f;
                           } else {
-                              return 2.405984f;
+                              return -0.211298f;
                           }
                       } else {
-                          if (features[2] < 0.053915f) {
-                              return 1.400334f;
+                          if (features[19] < 0.308196f) {
+                              return 0.803631f;
                           } else {
-                              return 0.833416f;
+                              return 0.653041f;
                           }
                       }
                   } else {
-                      if (features[15] < 0.230180f) {
-                          if (features[20] < 1.505362f) {
-                              return 0.357240f;
+                      if (features[16] < 2.078267f) {
+                          if (features[16] < 1.064010f) {
+                              return 2.912429f;
                           } else {
-                              return 1.585433f;
+                              return 2.113381f;
                           }
                       } else {
-                          if (features[26] < 0.056842f) {
-                              return 0.519525f;
+                          if (features[22] < 2.498848f) {
+                              return 1.821375f;
                           } else {
-                              return 0.089182f;
+                              return 1.196265f;
                           }
                       }
                   }
@@ -3956,102 +4816,126 @@ static inline float forecast_log_light_tree_37(const float *features, int32_t fe
         
 
 static inline float forecast_log_light_tree_38(const float *features, int32_t features_length) {
-          if (features[25] < -0.674138f) {
-              if (features[22] < 4.358537f) {
-                  if (features[22] < 2.374142f) {
-                      if (features[26] < 0.371198f) {
-                          if (features[22] < 2.133372f) {
-                              return 0.379253f;
+          if (features[21] < 2.894712f) {
+              if (features[25] < 0.826296f) {
+                  if (features[21] < -1.879054f) {
+                      if (features[22] < 1.741398f) {
+                          if (features[26] < 0.131587f) {
+                              return 1.879318f;
                           } else {
-                              return 0.007241f;
+                              return 0.068849f;
                           }
                       } else {
-                          if (features[16] < 0.747042f) {
-                              return 0.066119f;
+                          if (features[22] < 4.146111f) {
+                              return -0.006265f;
                           } else {
-                              return -0.273551f;
+                              return -0.691822f;
                           }
                       }
                   } else {
-                      if (features[22] < 3.964304f) {
-                          if (features[22] < 3.004320f) {
-                              return 0.115692f;
+                      if (features[16] < 1.087967f) {
+                          if (features[16] < 0.365454f) {
+                              return 0.304828f;
                           } else {
-                              return -0.281483f;
+                              return 0.015000f;
                           }
                       } else {
-                          if (features[15] < 0.952078f) {
-                              return -0.235701f;
+                          if (features[26] < -0.987024f) {
+                              return -0.006719f;
                           } else {
-                              return -1.086329f;
+                              return -0.269338f;
                           }
                       }
                   }
               } else {
-                  if (features[14] < 65.482822f) {
-                      if (features[14] < 61.643197f) {
-                          return 0.481247f;
-                      } else {
-                          return -0.371378f;
-                      }
-                  } else {
-                      if (features[26] < -0.114952f) {
-                          if (features[3] < -0.385081f) {
-                              return -1.165981f;
+                  if (features[25] < 0.875015f) {
+                      if (features[26] < -0.101436f) {
+                          if (features[22] < 5.138675f) {
+                              return 0.825359f;
                           } else {
-                              return -0.652610f;
+                              return 0.207774f;
                           }
                       } else {
-                          return -3.742186f;
+                          if (features[16] < 1.245470f) {
+                              return 0.157718f;
+                          } else {
+                              return -0.275006f;
+                          }
+                      }
+                  } else {
+                      if (features[25] < 0.932932f) {
+                          if (features[26] < 0.274308f) {
+                              return 0.331994f;
+                          } else {
+                              return 0.021504f;
+                          }
+                      } else {
+                          if (features[25] < 0.993391f) {
+                              return 1.026642f;
+                          } else {
+                              return 1.963523f;
+                          }
                       }
                   }
               }
           } else {
-              if (features[25] < 0.868433f) {
-                  if (features[24] < 0.203540f) {
-                      if (features[19] < -0.256380f) {
-                          if (features[26] < -0.524746f) {
-                              return 0.174774f;
+              if (features[16] < 6.326620f) {
+                  if (features[25] < 0.363593f) {
+                      if (features[16] < 3.502789f) {
+                          if (features[21] < 3.161348f) {
+                              return 0.036661f;
                           } else {
-                              return -0.120301f;
+                              return -0.049021f;
                           }
                       } else {
-                          if (features[25] < -0.090694f) {
-                              return -0.254106f;
+                          if (features[25] < -0.947556f) {
+                              return -0.064208f;
                           } else {
-                              return -0.018407f;
+                              return -0.033074f;
                           }
                       }
                   } else {
-                      return -1.496263f;
+                      if (features[16] < 5.293813f) {
+                          if (features[26] < 0.001026f) {
+                              return 1.382968f;
+                          } else {
+                              return 1.568839f;
+                          }
+                      } else {
+                          if (features[4] < 0.303283f) {
+                              return 1.096742f;
+                          } else {
+                              return 1.242896f;
+                          }
+                      }
                   }
               } else {
-                  if (features[25] < 0.976581f) {
-                      if (features[26] < 0.302211f) {
-                          if (features[15] < 1.856079f) {
-                              return 0.358324f;
+                  if (features[22] < 6.432286f) {
+                      if (features[5] < 0.760368f) {
+                          if (features[5] < 0.567536f) {
+                              return 0.784146f;
                           } else {
-                              return 0.923497f;
+                              return 0.924363f;
                           }
                       } else {
-                          if (features[11] < 0.329467f) {
-                              return -0.005836f;
+                          if (features[22] < 5.983269f) {
+                              return 1.081238f;
                           } else {
-                              return 0.031639f;
+                              return 0.872009f;
                           }
                       }
                   } else {
-                      if (features[16] < 2.284979f) {
-                          if (features[6] < 26.467050f) {
-                              return 1.003461f;
+                      if (features[0] < 30.473922f) {
+                          if (features[22] < 7.037900f) {
+                              return 0.602753f;
                           } else {
-                              return 1.629740f;
+                              return 0.316932f;
                           }
                       } else {
-                          if (features[20] < 2.086323f) {
-                              return 0.505964f;
+                          if (features[13] < -3.789619f) {
+                              return 0.036187f;
                           } else {
-                              return 1.232529f;
+                              return 0.483711f;
                           }
                       }
                   }
@@ -4061,115 +4945,127 @@ static inline float forecast_log_light_tree_38(const float *features, int32_t fe
         
 
 static inline float forecast_log_light_tree_39(const float *features, int32_t features_length) {
-          if (features[16] < 5.305690f) {
-              if (features[25] < 0.505231f) {
-                  if (features[16] < 0.107319f) {
-                      if (features[25] < -0.685205f) {
-                          if (features[2] < -0.076940f) {
-                              return -0.006996f;
+          if (features[22] < 1.358676f) {
+              if (features[26] < 0.742846f) {
+                  if (features[26] < 0.117932f) {
+                      if (features[17] < 0.529496f) {
+                          if (features[18] < -0.290875f) {
+                              return 2.663482f;
                           } else {
-                              return 0.491924f;
+                              return 1.717218f;
                           }
                       } else {
-                          if (features[23] < 0.749905f) {
-                              return 0.001473f;
+                          if (features[17] < 0.785902f) {
+                              return 2.106911f;
                           } else {
-                              return 0.023667f;
+                              return 2.661747f;
                           }
                       }
                   } else {
-                      if (features[26] < -0.383725f) {
-                          if (features[25] < -0.669727f) {
-                              return -0.283529f;
+                      if (features[26] < 0.317489f) {
+                          if (features[26] < 0.237531f) {
+                              return 2.562627f;
                           } else {
-                              return 0.039518f;
+                              return 0.280033f;
                           }
                       } else {
-                          if (features[26] < 0.372295f) {
-                              return -0.122673f;
+                          if (features[22] < 0.657482f) {
+                              return 0.242899f;
                           } else {
-                              return -0.308230f;
+                              return -0.094735f;
                           }
                       }
                   }
               } else {
-                  if (features[18] < 0.495607f) {
-                      if (features[16] < 0.266813f) {
-                          if (features[25] < 0.762432f) {
-                              return 0.005053f;
+                  if (features[16] < 0.989783f) {
+                      if (features[16] < 0.049808f) {
+                          if (features[21] < -2.587533f) {
+                              return 0.390894f;
                           } else {
-                              return 0.338872f;
+                              return 0.238743f;
                           }
                       } else {
-                          if (features[6] < 26.482052f) {
-                              return 0.235168f;
+                          if (features[16] < 0.917722f) {
+                              return 0.127859f;
                           } else {
-                              return 0.489870f;
+                              return -0.178862f;
                           }
                       }
                   } else {
-                      if (features[22] < 1.218527f) {
-                          if (features[14] < 87.010632f) {
-                              return 1.238821f;
+                      if (features[12] < -1.127755f) {
+                          if (features[26] < 0.812515f) {
+                              return -0.125915f;
                           } else {
-                              return 2.369213f;
+                              return -0.374134f;
                           }
                       } else {
-                          if (features[14] < 88.844661f) {
-                              return 0.198017f;
+                          if (features[14] < 80.863472f) {
+                              return -0.336724f;
                           } else {
-                              return 0.697506f;
+                              return -0.162463f;
                           }
                       }
                   }
               }
           } else {
-              if (features[25] < 0.224004f) {
-                  if (features[22] < 5.967430f) {
-                      if (features[14] < 65.355214f) {
-                          if (features[26] < -0.984656f) {
-                              return -0.191225f;
+              if (features[20] < 1.550687f) {
+                  if (features[25] < 0.519351f) {
+                      if (features[16] < 3.029332f) {
+                          if (features[16] < 1.919694f) {
+                              return 0.219030f;
                           } else {
-                              return -0.723133f;
+                              return -0.144963f;
                           }
                       } else {
-                          if (features[12] < -0.204323f) {
-                              return -0.789977f;
+                          if (features[19] < -0.275763f) {
+                              return -0.462783f;
                           } else {
-                              return -1.378720f;
+                              return -0.245293f;
                           }
                       }
                   } else {
-                      if (features[25] < -0.979937f) {
-                          return -2.293049f;
-                      } else {
-                          if (features[14] < 68.254714f) {
-                              return -0.059805f;
+                      if (features[20] < 0.915819f) {
+                          if (features[25] < 0.913316f) {
+                              return -0.100968f;
                           } else {
-                              return -0.686257f;
+                              return 0.648337f;
+                          }
+                      } else {
+                          if (features[22] < 6.055244f) {
+                              return 1.062709f;
+                          } else {
+                              return 0.426958f;
                           }
                       }
                   }
               } else {
-                  if (features[14] < 84.064771f) {
-                      if (features[0] < 33.248647f) {
-                          if (features[16] < 7.467678f) {
-                              return -0.124527f;
+                  if (features[25] < -0.272244f) {
+                      if (features[21] < 1.907395f) {
+                          if (features[16] < 2.676926f) {
+                              return 0.101882f;
                           } else {
-                              return 0.219556f;
+                              return -0.010344f;
                           }
                       } else {
-                          if (features[16] < 9.730302f) {
-                              return -0.010391f;
+                          if (features[3] < -0.019145f) {
+                              return -0.087699f;
                           } else {
-                              return -1.200176f;
+                              return -0.010930f;
                           }
                       }
                   } else {
-                      if (features[25] < 0.845941f) {
-                          return 0.476716f;
+                      if (features[26] < -0.355362f) {
+                          if (features[25] < 0.859983f) {
+                              return -0.376299f;
+                          } else {
+                              return 0.190324f;
+                          }
                       } else {
-                          return 1.070439f;
+                          if (features[26] < -0.146222f) {
+                              return 0.783308f;
+                          } else {
+                              return 1.442222f;
+                          }
                       }
                   }
               }
@@ -4177,7 +5073,7 @@ static inline float forecast_log_light_tree_39(const float *features, int32_t fe
         }
         
 
-static const uint8_t forecast_log_light_leaves[4044] = { 36, 84, 106, 62, 144, 250, 78, 63, 218, 62, 30, 62, 115, 46, 184, 190, 140, 7, 199, 63, 161, 250, 67, 63, 157, 179, 127, 62, 31, 247, 241, 62, 21, 212, 156, 61, 41, 196, 152, 63, 229, 148, 245, 60, 61, 220, 6, 59, 200, 107, 243, 189, 194, 107, 167, 62, 131, 136, 192, 190, 156, 235, 61, 60, 54, 22, 186, 190, 157, 0, 224, 62, 32, 3, 158, 63, 147, 64, 175, 190, 12, 237, 224, 62, 236, 71, 8, 192, 87, 9, 40, 191, 202, 72, 96, 191, 33, 183, 9, 190, 91, 196, 245, 190, 62, 38, 56, 63, 192, 41, 136, 190, 32, 8, 84, 63, 184, 56, 227, 62, 154, 186, 0, 191, 107, 99, 105, 62, 78, 122, 155, 189, 56, 231, 124, 190, 145, 90, 111, 61, 101, 121, 171, 190, 6, 151, 60, 190, 152, 10, 250, 191, 255, 108, 48, 191, 77, 107, 129, 190, 18, 102, 82, 63, 254, 78, 166, 57, 188, 253, 173, 189, 255, 154, 195, 62, 145, 203, 68, 190, 0, 0, 0, 0, 108, 145, 66, 191, 105, 152, 250, 190, 93, 3, 197, 61, 22, 255, 95, 190, 198, 202, 121, 191, 122, 7, 29, 61, 66, 144, 41, 63, 238, 175, 57, 62, 162, 227, 23, 62, 47, 24, 79, 190, 169, 109, 44, 190, 96, 188, 161, 189, 143, 72, 176, 190, 111, 127, 30, 191, 134, 20, 94, 191, 151, 43, 114, 192, 138, 179, 130, 190, 84, 250, 67, 191, 151, 158, 18, 189, 43, 21, 242, 62, 95, 179, 195, 190, 148, 117, 132, 62, 73, 54, 34, 188, 203, 41, 40, 191, 67, 212, 215, 189, 171, 25, 50, 191, 232, 33, 47, 63, 184, 194, 208, 190, 239, 214, 199, 188, 130, 67, 66, 191, 84, 155, 120, 61, 102, 230, 62, 191, 188, 160, 241, 62, 189, 132, 216, 185, 242, 130, 47, 62, 1, 137, 53, 63, 97, 26, 100, 63, 97, 123, 190, 188, 149, 83, 87, 189, 91, 32, 79, 190, 153, 177, 7, 191, 22, 15, 26, 192, 75, 132, 167, 61, 205, 188, 14, 191, 188, 155, 144, 191, 174, 20, 159, 191, 102, 250, 151, 190, 75, 66, 230, 62, 246, 242, 117, 190, 65, 115, 219, 189, 214, 74, 151, 190, 183, 129, 13, 63, 175, 225, 74, 61, 140, 247, 230, 190, 22, 11, 39, 191, 106, 176, 89, 191, 96, 165, 181, 62, 27, 151, 84, 190, 88, 76, 232, 186, 118, 203, 129, 63, 116, 76, 120, 186, 245, 66, 202, 190, 25, 89, 137, 191, 170, 178, 175, 188, 228, 175, 157, 63, 53, 37, 116, 61, 161, 56, 33, 187, 229, 230, 12, 190, 43, 102, 71, 63, 24, 217, 183, 189, 65, 173, 37, 190, 104, 27, 15, 191, 125, 95, 26, 191, 55, 5, 24, 192, 139, 52, 247, 190, 131, 48, 70, 62, 239, 111, 63, 63, 192, 179, 228, 61, 140, 205, 172, 190, 111, 107, 124, 189, 62, 18, 101, 191, 48, 241, 146, 61, 149, 167, 189, 190, 10, 155, 129, 188, 241, 47, 9, 62, 213, 245, 17, 63, 101, 40, 162, 62, 156, 90, 10, 63, 61, 32, 134, 61, 122, 215, 184, 187, 137, 13, 130, 63, 136, 104, 205, 63, 94, 25, 216, 62, 238, 217, 165, 63, 197, 206, 92, 63, 75, 158, 38, 188, 182, 98, 12, 63, 136, 21, 193, 189, 170, 101, 112, 187, 127, 199, 133, 189, 105, 192, 106, 60, 25, 22, 160, 190, 42, 130, 147, 62, 195, 24, 143, 190, 163, 194, 183, 189, 37, 163, 140, 190, 138, 177, 231, 191, 178, 195, 32, 191, 28, 143, 179, 191, 237, 204, 178, 62, 34, 139, 26, 62, 77, 19, 46, 61, 157, 217, 137, 190, 133, 127, 110, 62, 164, 241, 2, 63, 104, 195, 152, 61, 59, 111, 237, 58, 209, 158, 65, 63, 33, 78, 243, 61, 210, 72, 216, 62, 195, 218, 143, 63, 103, 218, 139, 63, 18, 170, 20, 63, 28, 176, 133, 190, 35, 201, 51, 62, 162, 193, 57, 62, 214, 216, 181, 189, 48, 138, 219, 190, 82, 238, 70, 190, 201, 166, 117, 192, 11, 51, 98, 191, 231, 135, 240, 61, 36, 246, 239, 190, 233, 134, 53, 188, 15, 85, 135, 190, 59, 62, 157, 190, 6, 137, 142, 191, 38, 240, 74, 190, 55, 242, 191, 62, 9, 71, 253, 185, 217, 203, 61, 62, 38, 156, 51, 191, 160, 185, 190, 191, 72, 173, 97, 63, 31, 211, 164, 62, 231, 1, 197, 60, 234, 42, 91, 185, 30, 49, 206, 62, 48, 236, 240, 60, 250, 128, 200, 62, 41, 33, 110, 63, 142, 169, 29, 61, 40, 103, 79, 190, 33, 176, 26, 190, 80, 78, 32, 191, 146, 125, 183, 62, 80, 74, 28, 58, 218, 65, 187, 61, 15, 226, 56, 191, 135, 52, 147, 61, 7, 36, 236, 62, 108, 146, 175, 63, 2, 142, 217, 62, 169, 174, 158, 63, 116, 144, 140, 62, 43, 212, 21, 63, 116, 49, 141, 63, 55, 70, 205, 62, 73, 149, 140, 62, 0, 223, 58, 189, 237, 93, 36, 191, 228, 119, 107, 190, 125, 2, 167, 191, 89, 65, 35, 190, 167, 205, 170, 190, 10, 200, 74, 63, 242, 44, 180, 190, 183, 77, 91, 189, 44, 62, 136, 61, 143, 22, 218, 61, 44, 233, 218, 190, 170, 186, 191, 62, 125, 106, 66, 190, 83, 48, 22, 62, 42, 137, 145, 190, 197, 179, 71, 191, 69, 26, 151, 191, 92, 232, 233, 59, 72, 29, 52, 191, 167, 120, 179, 191, 129, 17, 102, 62, 92, 43, 144, 58, 241, 235, 213, 63, 39, 141, 72, 63, 78, 50, 121, 61, 9, 134, 70, 190, 213, 219, 182, 191, 76, 103, 167, 190, 108, 43, 141, 187, 249, 173, 253, 190, 36, 104, 206, 62, 61, 53, 139, 187, 206, 118, 235, 62, 27, 249, 142, 63, 14, 173, 44, 63, 184, 43, 138, 62, 4, 16, 138, 60, 120, 45, 62, 58, 68, 218, 142, 188, 181, 221, 206, 191, 206, 28, 45, 63, 62, 217, 32, 62, 112, 113, 116, 190, 227, 99, 123, 191, 240, 168, 164, 190, 74, 59, 68, 63, 190, 168, 111, 189, 218, 188, 122, 190, 45, 219, 167, 189, 179, 195, 16, 60, 168, 223, 170, 190, 31, 210, 52, 191, 236, 78, 153, 191, 81, 47, 71, 63, 37, 125, 30, 59, 60, 88, 20, 186, 12, 9, 181, 191, 110, 153, 157, 63, 120, 7, 204, 62, 222, 72, 204, 189, 54, 68, 162, 61, 34, 92, 193, 191, 44, 103, 180, 62, 13, 161, 193, 61, 37, 80, 180, 190, 177, 23, 23, 62, 196, 188, 148, 63, 255, 30, 33, 63, 109, 87, 100, 190, 119, 202, 53, 62, 13, 126, 55, 63, 7, 227, 124, 59, 194, 56, 190, 190, 222, 162, 115, 190, 57, 141, 17, 191, 83, 165, 156, 63, 176, 85, 232, 63, 155, 167, 199, 62, 255, 110, 119, 63, 3, 238, 205, 62, 236, 96, 168, 61, 138, 60, 33, 188, 167, 120, 179, 191, 196, 16, 9, 192, 253, 63, 251, 190, 159, 83, 129, 189, 100, 24, 144, 190, 31, 211, 127, 62, 52, 66, 136, 189, 155, 214, 200, 189, 183, 206, 158, 190, 138, 133, 191, 191, 227, 3, 121, 61, 250, 215, 121, 185, 244, 45, 127, 190, 82, 84, 44, 61, 216, 50, 118, 62, 48, 245, 91, 63, 169, 143, 71, 60, 252, 194, 135, 188, 123, 109, 122, 62, 102, 95, 66, 63, 228, 20, 206, 62, 179, 11, 132, 62, 68, 73, 26, 59, 60, 244, 122, 60, 202, 155, 190, 63, 116, 165, 226, 63, 19, 74, 159, 63, 155, 85, 100, 63, 213, 66, 4, 63, 67, 57, 16, 192, 135, 170, 70, 191, 151, 102, 221, 61, 157, 109, 224, 61, 90, 111, 139, 190, 55, 96, 73, 62, 154, 102, 206, 190, 38, 200, 59, 63, 105, 125, 132, 189, 220, 223, 104, 59, 15, 52, 29, 191, 39, 49, 142, 191, 25, 235, 152, 190, 45, 47, 243, 189, 155, 208, 129, 191, 87, 194, 203, 62, 13, 94, 43, 60, 72, 145, 23, 63, 233, 23, 189, 59, 114, 189, 197, 62, 253, 210, 14, 62, 239, 232, 162, 62, 33, 190, 138, 63, 182, 96, 221, 63, 203, 49, 184, 63, 110, 11, 9, 63, 75, 50, 133, 63, 164, 230, 250, 61, 62, 210, 121, 190, 180, 97, 175, 188, 33, 223, 173, 186, 124, 16, 43, 190, 43, 32, 54, 191, 116, 249, 254, 189, 74, 9, 126, 191, 126, 170, 112, 191, 251, 146, 134, 190, 227, 171, 114, 62, 222, 150, 63, 189, 70, 189, 100, 61, 1, 73, 68, 191, 66, 126, 150, 63, 119, 235, 239, 63, 189, 44, 124, 63, 104, 105, 247, 62, 247, 133, 3, 62, 73, 211, 185, 62, 163, 104, 101, 63, 61, 182, 99, 61, 126, 235, 197, 62, 95, 139, 140, 61, 247, 4, 77, 63, 43, 183, 196, 63, 26, 219, 255, 62, 48, 248, 14, 189, 116, 20, 27, 61, 96, 175, 22, 190, 62, 23, 165, 190, 248, 101, 49, 191, 245, 132, 76, 62, 52, 98, 148, 190, 33, 61, 83, 192, 63, 123, 66, 191, 58, 124, 154, 62, 70, 171, 184, 190, 106, 207, 44, 191, 186, 173, 159, 191, 6, 192, 218, 61, 234, 140, 18, 61, 114, 229, 163, 189, 15, 11, 53, 189, 29, 61, 208, 190, 204, 59, 143, 189, 98, 108, 40, 191, 67, 98, 171, 62, 48, 60, 186, 188, 121, 231, 145, 189, 241, 7, 235, 62, 70, 51, 164, 63, 17, 132, 154, 61, 193, 241, 127, 190, 90, 104, 137, 188, 218, 61, 125, 190, 204, 61, 199, 190, 233, 109, 24, 192, 80, 45, 251, 191, 166, 179, 190, 190, 164, 226, 71, 62, 173, 59, 129, 191, 137, 141, 49, 191, 15, 128, 219, 62, 199, 182, 152, 189, 249, 208, 179, 191, 173, 74, 26, 190, 231, 196, 52, 60, 88, 225, 54, 59, 213, 72, 80, 191, 246, 189, 48, 60, 178, 81, 224, 62, 174, 123, 162, 63, 176, 169, 240, 63, 199, 52, 96, 62, 227, 1, 65, 63, 70, 35, 5, 63, 87, 164, 96, 63, 130, 47, 24, 60, 170, 234, 214, 62, 121, 48, 138, 188, 95, 1, 128, 190, 93, 149, 93, 189, 27, 193, 30, 191, 202, 68, 17, 192, 156, 225, 21, 191, 157, 221, 194, 62, 176, 72, 254, 189, 220, 42, 144, 191, 108, 55, 238, 191, 180, 9, 108, 191, 23, 144, 20, 191, 73, 30, 188, 63, 76, 171, 251, 62, 167, 155, 180, 63, 181, 188, 27, 64, 27, 8, 206, 62, 15, 131, 10, 190, 206, 180, 99, 63, 186, 157, 211, 62, 31, 172, 61, 59, 106, 206, 15, 189, 25, 38, 65, 59, 45, 8, 134, 189, 96, 6, 17, 62, 123, 235, 143, 189, 54, 111, 121, 191, 105, 122, 87, 187, 89, 151, 60, 189, 144, 114, 54, 190, 36, 228, 50, 190, 137, 140, 92, 191, 67, 117, 111, 190, 27, 211, 196, 191, 120, 122, 175, 63, 179, 211, 224, 63, 124, 210, 182, 62, 190, 223, 38, 63, 124, 19, 92, 60, 237, 97, 155, 189, 103, 120, 86, 63, 68, 10, 20, 64, 46, 41, 217, 62, 192, 190, 203, 189, 240, 147, 170, 190, 252, 170, 33, 62, 205, 195, 236, 191, 93, 43, 220, 190, 194, 9, 129, 190, 167, 103, 255, 62, 44, 111, 195, 62, 188, 123, 205, 188, 173, 134, 56, 191, 72, 156, 144, 190, 213, 149, 17, 192, 188, 42, 99, 191, 213, 163, 150, 62, 219, 110, 253, 190, 195, 24, 158, 62, 200, 104, 189, 191, 90, 100, 148, 61, 89, 252, 165, 62, 189, 97, 62, 189, 117, 250, 194, 190, 114, 233, 161, 187, 58, 6, 204, 59, 168, 133, 100, 190, 78, 210, 4, 191, 151, 213, 125, 190, 132, 153, 152, 61, 79, 15, 3, 62, 212, 69, 201, 187, 47, 179, 36, 63, 90, 157, 197, 60, 44, 167, 195, 63, 165, 215, 24, 63, 237, 144, 71, 62, 152, 235, 158, 62, 5, 97, 74, 60, 212, 230, 143, 189, 164, 255, 250, 190, 146, 206, 149, 190, 33, 219, 173, 191, 11, 16, 112, 62, 94, 118, 219, 190, 8, 143, 183, 191, 79, 1, 153, 191, 81, 58, 148, 62, 20, 2, 25, 60, 86, 255, 224, 189, 189, 0, 210, 190, 99, 24, 215, 63, 45, 208, 18, 63, 63, 62, 135, 63, 197, 233, 126, 189, 127, 202, 183, 190, 223, 101, 163, 62, 225, 153, 33, 60, 247, 95, 127, 188, 254, 16, 39, 58, 91, 196, 87, 190, 45, 222, 17, 191, 89, 122, 72, 192, 19, 20, 47, 191, 198, 216, 119, 190, 93, 170, 142, 191, 147, 125, 42, 191, 9, 138, 180, 60, 194, 44, 162, 59, 55, 149, 62, 189, 245, 169, 133, 189, 86, 130, 60, 188, 66, 190, 134, 62, 164, 209, 7, 63, 61, 224, 157, 62, 111, 181, 96, 63, 146, 28, 1, 63, 23, 210, 195, 63, 7, 235, 138, 59, 176, 253, 243, 62, 126, 85, 53, 190, 89, 160, 22, 191, 170, 20, 2, 62, 94, 63, 247, 62, 157, 198, 125, 186, 94, 130, 216, 190, 126, 116, 12, 191, 134, 36, 152, 191, 171, 43, 133, 191, 97, 168, 181, 190, 111, 233, 143, 62, 247, 188, 139, 62, 162, 194, 169, 62, 251, 220, 84, 59, 59, 164, 250, 61, 53, 3, 166, 63, 58, 217, 192, 62, 8, 73, 58, 63, 125, 27, 154, 63, 106, 232, 89, 63, 40, 124, 240, 63, 238, 161, 158, 61, 114, 209, 18, 190, 118, 144, 34, 191, 104, 99, 227, 191, 236, 25, 247, 191, 167, 4, 206, 190, 75, 103, 81, 61, 130, 221, 82, 62, 38, 95, 196, 190, 114, 93, 186, 189, 60, 144, 121, 62, 159, 80, 82, 61, 248, 251, 16, 61, 97, 82, 255, 62, 36, 27, 16, 63, 166, 31, 134, 63, 182, 118, 232, 62, 213, 119, 127, 62, 21, 229, 160, 63, 182, 104, 180, 63, 2, 194, 17, 64, 49, 101, 150, 63, 71, 97, 3, 64, 179, 229, 246, 62, 243, 70, 122, 63, 95, 162, 45, 190, 30, 87, 130, 62, 72, 59, 97, 62, 210, 210, 252, 189, 99, 215, 113, 191, 69, 127, 73, 188, 181, 184, 241, 190, 40, 134, 215, 191, 123, 99, 180, 62, 35, 238, 21, 63, 27, 209, 188, 187, 28, 253, 134, 190, 215, 238, 7, 191, 57, 224, 86, 191, 196, 31, 204, 190, 249, 4, 80, 61, 251, 202, 197, 186, 153, 204, 130, 63, 104, 168, 43, 62, 168, 101, 30, 190, 21, 249, 255, 63, 225, 214, 159, 63, 148, 201, 131, 189, 188, 238, 5, 63, 32, 181, 67, 60, 18, 251, 255, 189, 158, 106, 157, 63, 142, 236, 163, 62, 144, 93, 53, 63, 113, 72, 221, 60, 112, 137, 177, 190, 131, 192, 29, 188, 251, 2, 222, 190, 91, 0, 142, 190, 16, 45, 66, 191, 120, 123, 18, 192, 205, 107, 155, 191, 150, 134, 111, 62, 105, 96, 218, 190, 158, 128, 230, 62, 113, 168, 21, 189, 60, 125, 11, 190, 116, 145, 51, 191, 13, 236, 226, 190, 234, 226, 42, 191, 167, 120, 179, 191, 123, 228, 195, 62, 221, 81, 97, 60, 72, 87, 95, 63, 130, 117, 18, 63, 58, 191, 255, 63, 172, 192, 163, 63, 196, 78, 4, 62, 253, 2, 16, 63, 131, 74, 148, 190, 29, 157, 151, 187, 144, 30, 75, 62, 229, 20, 15, 63, 248, 209, 83, 190, 172, 206, 198, 190, 124, 20, 101, 62, 8, 20, 230, 190, 93, 6, 130, 63, 160, 82, 149, 61, 94, 184, 212, 62, 248, 233, 169, 62, 114, 11, 146, 188, 192, 242, 151, 63, 7, 93, 11, 62, 59, 192, 160, 191, 33, 68, 71, 190, 86, 111, 37, 61, 119, 98, 134, 63, 62, 183, 148, 60, 87, 74, 136, 190, 120, 29, 16, 62, 53, 165, 151, 190, 114, 142, 168, 63, 184, 237, 94, 189, 18, 221, 138, 191, 91, 192, 167, 62, 211, 230, 163, 59, 2, 127, 73, 61, 158, 191, 164, 62, 80, 95, 162, 63, 52, 13, 91, 62, 142, 63, 4, 191, 124, 222, 168, 61, 87, 199, 228, 60, 200, 40, 137, 62, 102, 180, 188, 63, 103, 121, 109, 63, 140, 139, 111, 63, 98, 237, 210, 62, 140, 102, 7, 63, 228, 229, 105, 189, 35, 160, 24, 63, 10, 23, 193, 62, 186, 27, 164, 191, 42, 101, 137, 190, 206, 9, 233, 189, 249, 93, 5, 192, 128, 97, 164, 62, 89, 150, 164, 190, 114, 199, 127, 191, 231, 16, 163, 62, 212, 137, 200, 61, 99, 33, 163, 190, 7, 202, 146, 190, 31, 176, 57, 191, 61, 182, 63, 61, 157, 152, 3, 191, 234, 163, 87, 191, 40, 175, 157, 190, 161, 238, 175, 190, 124, 147, 12, 61, 239, 93, 35, 63, 143, 161, 222, 59, 5, 21, 35, 62, 45, 236, 123, 63, 181, 124, 181, 186, 210, 114, 18, 62, 51, 93, 54, 189, 40, 160, 34, 191, 192, 42, 48, 190, 191, 17, 40, 191, 82, 164, 152, 189, 179, 93, 137, 191, 21, 175, 15, 62, 40, 226, 174, 190, 161, 92, 35, 191, 201, 166, 117, 192, 200, 150, 190, 191, 124, 243, 31, 191, 180, 7, 142, 62, 14, 227, 146, 58, 209, 56, 10, 63, 163, 140, 177, 59, 51, 112, 4, 64, 72, 206, 87, 63, 113, 175, 173, 62, 42, 183, 71, 188, 70, 189, 27, 189, 124, 1, 87, 190, 129, 211, 202, 189, 102, 186, 22, 187, 250, 124, 189, 190, 60, 236, 173, 191, 76, 132, 65, 191, 19, 50, 242, 191, 169, 170, 252, 59, 7, 87, 39, 191, 44, 217, 137, 188, 51, 134, 65, 63, 34, 200, 48, 191, 152, 76, 97, 189, 247, 168, 42, 63, 41, 78, 228, 188, 149, 205, 118, 190, 82, 128, 19, 191, 108, 177, 13, 191, 57, 68, 67, 61, 244, 165, 12, 63, 47, 160, 159, 191, 128, 46, 255, 60, 240, 7, 167, 62, 187, 7, 46, 64, 39, 245, 164, 63, 86, 84, 143, 62, 224, 145, 47, 63, 68, 186, 97, 63, 213, 5, 65, 61, 17, 72, 176, 190, 151, 168, 31, 190, 253, 65, 29, 191, 81, 232, 117, 62, 184, 43, 182, 189, 79, 186, 5, 192, 85, 107, 162, 190, 80, 176, 73, 191, 35, 218, 118, 62, 148, 72, 184, 190, 50, 187, 4, 62, 113, 10, 153, 189, 193, 187, 15, 62, 206, 39, 68, 191, 145, 221, 94, 62, 1, 137, 53, 63, 42, 111, 136, 188, 130, 23, 64, 59, 241, 133, 148, 190, 5, 43, 162, 191, 116, 80, 137, 62, 204, 234, 154, 61, 207, 158, 161, 189, 86, 58, 252, 190, 117, 36, 1, 189, 207, 227, 138, 190, 165, 17, 129, 190, 122, 148, 71, 191, 43, 4, 37, 192, 46, 16, 146, 60, 201, 218, 10, 63, 254, 19, 47, 191, 156, 49, 157, 190, 28, 242, 9, 190, 196, 18, 237, 188, 158, 248, 48, 63, 163, 22, 112, 191, 70, 213, 153, 190, 172, 60, 214, 60, 153, 234, 151, 191, 214, 203, 49, 61, 150, 220, 117, 62, 82, 77, 38, 62, 114, 209, 45, 63, 246, 239, 163, 63, 20, 50, 12, 62, 82, 186, 152, 61, 52, 60, 175, 190, 62, 237, 192, 62, 206, 64, 109, 189, 36, 154, 154, 190, 82, 167, 70, 191, 31, 203, 236, 190, 175, 141, 12, 192, 125, 16, 112, 62, 240, 241, 155, 190, 253, 11, 240, 188, 145, 205, 78, 190, 229, 33, 134, 188, 238, 247, 53, 191, 156, 224, 111, 191, 182, 172, 211, 61, 112, 183, 131, 190, 168, 3, 29, 188, 230, 131, 193, 190, 98, 17, 135, 63, 33, 97, 120, 61, 172, 86, 108, 62, 55, 132, 236, 190, 16, 250, 189, 62, 142, 48, 254, 58, 40, 52, 67, 63, 40, 195, 89, 61, 138, 187, 220, 62, 194, 5, 185, 59, 249, 118, 96, 59, 11, 16, 191, 190, 94, 145, 69, 190, 249, 197, 56, 191, 232, 13, 143, 62, 117, 5, 153, 188, 105, 97, 105, 190, 82, 98, 251, 190, 106, 215, 15, 190, 97, 246, 77, 62, 221, 37, 34, 191, 90, 9, 46, 192, 38, 118, 143, 191, 78, 229, 156, 191, 128, 123, 93, 190, 131, 221, 148, 189, 238, 143, 66, 62, 48, 113, 185, 190, 215, 3, 87, 62, 90, 139, 13, 59, 170, 220, 132, 62, 73, 101, 9, 58, 182, 193, 161, 189, 99, 225, 177, 191, 64, 161, 162, 63, 31, 237, 233, 62, 181, 209, 103, 63, 95, 95, 184, 61, 223, 44, 90, 190, 138, 192, 11, 189, 136, 15, 0, 63, 224, 245, 20, 62, 57, 90, 101, 63, 37, 213, 124, 61, 99, 89, 77, 188, 5, 23, 28, 63, 179, 167, 151, 62, 195, 148, 12, 188, 198, 109, 160, 59, 134, 110, 32, 63, 43, 171, 60, 62, 223, 244, 133, 63, 183, 232, 27, 63, 218, 170, 59, 63, 20, 170, 169, 189, 80, 17, 186, 62, 113, 184, 111, 190, 145, 235, 9, 190, 255, 222, 10, 191, 142, 93, 127, 191, 131, 188, 108, 61, 10, 114, 144, 190, 80, 116, 90, 61, 27, 11, 134, 188, 106, 133, 80, 192, 136, 139, 221, 190, 254, 183, 138, 62, 150, 163, 56, 189, 113, 49, 121, 190, 3, 208, 160, 61, 7, 174, 147, 61, 115, 171, 236, 62, 9, 73, 195, 188, 121, 60, 107, 59, 150, 64, 129, 63, 146, 154, 193, 62, 29, 4, 53, 62, 117, 43, 76, 63, 90, 1, 165, 63, 43, 253, 227, 63, 81, 85, 149, 63, 241, 83, 32, 63, 192, 188, 189, 191, 251, 186, 190, 191, 250, 42, 50, 191, 153, 177, 96, 190, 75, 56, 180, 62, 11, 226, 138, 190, 158, 223, 126, 63, 154, 176, 9, 62, 232, 162, 101, 190, 83, 57, 74, 191, 143, 245, 255, 62, 123, 66, 128, 188, 193, 183, 140, 61, 93, 41, 95, 190, 171, 203, 19, 192, 128, 173, 160, 191, 209, 152, 32, 191, 70, 80, 46, 62, 54, 9, 95, 190, 47, 108, 227, 190, 98, 65, 164, 191, 248, 240, 31, 63, 82, 67, 130, 63, 236, 69, 11, 63, 42, 194, 162, 62, 184, 212, 228, 62, 84, 2, 144, 61, 219, 242, 5, 61, 42, 195, 134, 185, 35, 21, 177, 63, 166, 251, 25, 64, 40, 62, 179, 63, 194, 90, 85, 63, 31, 232, 182, 62, 122, 239, 202, 63, 152, 255, 4, 63, 70, 165, 182, 61, 124, 45, 194, 62, 104, 71, 237, 59, 90, 105, 135, 61, 212, 14, 140, 190, 34, 240, 236, 61, 150, 30, 144, 190, 130, 91, 113, 190, 211, 12, 139, 191, 250, 101, 246, 62, 62, 37, 190, 190, 248, 127, 111, 192, 220, 62, 149, 191, 114, 17, 39, 191, 138, 133, 191, 191, 12, 248, 50, 62, 160, 96, 246, 189, 39, 26, 130, 190, 220, 202, 150, 188, 52, 118, 183, 62, 80, 106, 108, 63, 190, 59, 191, 187, 210, 151, 1, 61, 103, 113, 128, 63, 80, 155, 208, 63, 225, 134, 1, 63, 134, 195, 157, 63, 140, 66, 229, 187, 116, 221, 251, 62, 40, 10, 193, 58, 86, 225, 193, 60, 187, 42, 145, 190, 36, 222, 33, 61, 211, 59, 251, 189, 78, 208, 157, 190, 201, 145, 165, 59, 160, 128, 173, 62, 211, 207, 112, 62, 63, 208, 250, 62, 178, 145, 158, 63, 48, 161, 23, 64, 3, 197, 74, 62, 186, 143, 50, 63, 141, 208, 67, 190, 66, 31, 57, 191, 234, 59, 74, 191, 233, 121, 176, 191, 79, 193, 18, 192, 62, 246, 116, 189, 134, 174, 47, 191, 255, 7, 255, 189, 77, 211, 96, 62, 26, 64, 42, 188, 91, 159, 153, 191, 25, 20, 244, 62, 40, 4, 137, 63 };
+static const uint8_t forecast_log_light_leaves[5020] = { 11, 201, 6, 64, 152, 221, 131, 62, 26, 34, 234, 188, 35, 161, 13, 64, 130, 134, 159, 62, 70, 217, 4, 190, 234, 59, 136, 190, 214, 198, 185, 190, 204, 134, 1, 190, 127, 234, 221, 187, 104, 145, 249, 190, 68, 29, 69, 190, 213, 44, 145, 190, 23, 173, 252, 189, 211, 66, 96, 63, 36, 131, 75, 62, 146, 124, 122, 190, 73, 163, 213, 189, 103, 115, 152, 190, 185, 253, 154, 188, 89, 35, 99, 190, 208, 150, 42, 192, 93, 26, 26, 192, 181, 51, 139, 62, 101, 54, 116, 63, 140, 125, 167, 63, 100, 203, 141, 189, 5, 252, 23, 64, 167, 87, 231, 63, 241, 207, 135, 63, 31, 177, 170, 63, 57, 49, 61, 64, 238, 105, 68, 62, 47, 243, 69, 64, 7, 187, 38, 63, 135, 250, 48, 62, 203, 152, 174, 62, 54, 128, 120, 62, 62, 32, 85, 60, 105, 38, 6, 63, 6, 249, 21, 190, 167, 192, 35, 188, 184, 162, 43, 191, 207, 67, 101, 190, 80, 25, 31, 63, 205, 9, 110, 60, 67, 171, 1, 64, 69, 207, 154, 62, 64, 59, 206, 60, 184, 105, 139, 188, 36, 236, 94, 189, 63, 100, 76, 60, 10, 173, 62, 189, 209, 244, 141, 62, 95, 9, 108, 62, 250, 254, 49, 63, 4, 133, 194, 63, 150, 201, 22, 64, 171, 34, 139, 63, 112, 206, 42, 63, 44, 244, 173, 63, 22, 66, 135, 63, 71, 247, 20, 64, 118, 177, 195, 63, 208, 218, 225, 190, 211, 67, 149, 63, 96, 96, 113, 59, 108, 251, 154, 190, 226, 46, 237, 62, 131, 101, 153, 59, 178, 66, 162, 190, 203, 104, 244, 189, 165, 102, 182, 189, 51, 244, 55, 191, 9, 180, 167, 59, 104, 255, 37, 189, 140, 196, 179, 189, 248, 29, 2, 191, 93, 130, 173, 60, 137, 239, 35, 63, 162, 93, 116, 62, 174, 215, 220, 189, 72, 41, 115, 62, 251, 56, 242, 189, 55, 217, 22, 190, 233, 159, 148, 191, 88, 105, 109, 62, 100, 245, 119, 63, 247, 150, 164, 63, 139, 179, 200, 190, 240, 242, 192, 61, 254, 66, 205, 189, 1, 192, 5, 63, 105, 69, 95, 62, 137, 247, 157, 62, 160, 55, 55, 190, 138, 230, 16, 64, 48, 173, 70, 64, 179, 139, 245, 62, 142, 96, 97, 190, 95, 70, 98, 191, 216, 15, 240, 63, 7, 66, 31, 191, 106, 234, 124, 191, 73, 223, 168, 191, 247, 109, 29, 62, 44, 253, 173, 189, 229, 197, 117, 63, 238, 180, 65, 190, 217, 13, 170, 191, 206, 210, 22, 64, 113, 101, 182, 62, 105, 164, 63, 62, 128, 129, 75, 190, 86, 36, 218, 189, 163, 213, 225, 61, 99, 159, 83, 191, 181, 1, 29, 190, 135, 253, 1, 63, 104, 3, 30, 62, 92, 154, 152, 190, 64, 248, 139, 62, 255, 92, 213, 62, 158, 175, 183, 63, 65, 61, 22, 64, 182, 16, 237, 63, 129, 233, 231, 63, 3, 47, 186, 60, 219, 10, 60, 62, 94, 231, 77, 190, 93, 218, 138, 61, 172, 133, 203, 190, 138, 109, 65, 190, 96, 217, 177, 190, 61, 200, 166, 188, 171, 243, 103, 190, 217, 12, 135, 191, 220, 96, 65, 191, 188, 48, 195, 59, 153, 114, 11, 190, 29, 229, 187, 190, 102, 51, 35, 191, 61, 55, 196, 61, 228, 117, 158, 189, 14, 211, 210, 190, 44, 208, 77, 190, 88, 82, 170, 60, 20, 14, 6, 190, 51, 112, 97, 62, 179, 64, 210, 60, 153, 110, 235, 62, 47, 138, 41, 63, 62, 166, 182, 62, 147, 105, 86, 190, 150, 21, 156, 63, 193, 252, 31, 64, 108, 194, 77, 63, 89, 181, 166, 63, 79, 239, 26, 64, 112, 155, 174, 63, 168, 106, 237, 189, 227, 158, 8, 62, 251, 64, 161, 62, 189, 122, 58, 62, 125, 187, 133, 189, 130, 243, 77, 61, 159, 205, 63, 189, 103, 250, 98, 191, 71, 69, 189, 189, 109, 226, 60, 191, 212, 39, 18, 191, 181, 228, 148, 189, 13, 122, 66, 189, 92, 141, 223, 190, 89, 110, 62, 62, 100, 148, 202, 62, 87, 75, 141, 61, 215, 217, 189, 62, 84, 78, 146, 190, 161, 105, 135, 189, 155, 99, 161, 62, 246, 104, 234, 189, 164, 92, 29, 63, 22, 7, 195, 62, 229, 240, 172, 62, 134, 245, 58, 190, 17, 9, 30, 64, 219, 225, 213, 63, 236, 38, 100, 63, 24, 234, 166, 63, 110, 103, 173, 63, 12, 151, 29, 64, 199, 144, 21, 188, 92, 226, 207, 62, 107, 37, 49, 60, 180, 60, 102, 191, 195, 217, 54, 63, 136, 35, 49, 188, 105, 30, 88, 191, 85, 12, 188, 190, 13, 45, 123, 189, 169, 172, 174, 190, 88, 27, 195, 61, 58, 116, 156, 188, 43, 207, 149, 189, 189, 1, 175, 190, 47, 153, 200, 62, 104, 75, 142, 62, 59, 219, 59, 62, 205, 214, 25, 190, 115, 102, 158, 188, 138, 43, 91, 190, 22, 215, 168, 190, 32, 162, 106, 191, 214, 222, 149, 62, 26, 235, 125, 63, 98, 79, 167, 62, 230, 126, 14, 189, 23, 195, 22, 63, 162, 21, 213, 61, 227, 237, 37, 64, 68, 137, 173, 63, 47, 124, 32, 64, 185, 224, 140, 62, 85, 206, 196, 62, 79, 154, 105, 190, 109, 184, 219, 190, 146, 23, 96, 190, 166, 172, 28, 190, 135, 111, 155, 62, 124, 45, 4, 64, 22, 191, 165, 63, 70, 252, 14, 64, 106, 42, 65, 64, 146, 190, 241, 62, 181, 88, 97, 63, 240, 114, 94, 63, 94, 144, 164, 63, 143, 108, 102, 63, 19, 121, 128, 62, 221, 4, 169, 61, 23, 190, 169, 190, 68, 10, 131, 60, 175, 15, 183, 188, 105, 126, 97, 190, 101, 231, 153, 191, 12, 21, 215, 62, 69, 87, 145, 62, 42, 74, 231, 62, 18, 215, 152, 62, 19, 219, 25, 63, 58, 144, 159, 63, 113, 92, 171, 61, 213, 117, 8, 64, 65, 171, 7, 64, 167, 239, 142, 190, 37, 63, 86, 191, 132, 215, 175, 63, 242, 125, 138, 61, 204, 187, 136, 62, 229, 210, 199, 188, 52, 40, 53, 191, 197, 29, 78, 189, 4, 20, 235, 190, 161, 27, 244, 187, 105, 46, 229, 190, 84, 127, 239, 62, 65, 255, 208, 189, 167, 154, 14, 192, 221, 3, 34, 192, 235, 185, 108, 61, 107, 85, 30, 190, 53, 132, 2, 190, 134, 44, 193, 190, 113, 111, 162, 61, 63, 28, 172, 63, 234, 243, 154, 63, 246, 74, 90, 58, 130, 59, 192, 63, 141, 124, 1, 64, 173, 251, 157, 63, 159, 225, 176, 63, 117, 247, 190, 189, 91, 121, 184, 62, 236, 246, 134, 63, 82, 244, 53, 63, 161, 195, 212, 63, 66, 91, 143, 61, 170, 145, 170, 189, 57, 83, 54, 191, 137, 157, 121, 191, 26, 205, 182, 190, 31, 6, 72, 190, 252, 243, 102, 191, 214, 142, 11, 62, 65, 195, 144, 190, 101, 161, 164, 62, 71, 194, 10, 63, 125, 198, 7, 63, 251, 195, 151, 63, 184, 236, 25, 64, 204, 240, 167, 63, 102, 60, 62, 63, 248, 96, 168, 62, 233, 79, 2, 189, 159, 191, 131, 190, 221, 56, 185, 188, 44, 16, 20, 191, 29, 82, 164, 190, 220, 241, 24, 192, 67, 224, 254, 60, 48, 106, 207, 190, 208, 109, 249, 62, 186, 197, 230, 61, 41, 51, 191, 63, 237, 15, 71, 64, 17, 65, 136, 63, 170, 126, 221, 63, 4, 84, 166, 63, 141, 109, 223, 189, 175, 216, 24, 190, 85, 41, 57, 191, 181, 43, 44, 62, 231, 173, 98, 189, 220, 17, 1, 191, 12, 20, 21, 192, 114, 9, 153, 62, 78, 91, 47, 190, 90, 155, 212, 188, 230, 65, 145, 190, 15, 51, 229, 61, 169, 94, 38, 63, 210, 165, 42, 64, 179, 25, 122, 190, 11, 117, 223, 61, 209, 71, 24, 191, 240, 112, 97, 190, 65, 218, 82, 191, 11, 122, 23, 64, 253, 213, 171, 62, 91, 94, 57, 62, 62, 175, 37, 190, 56, 204, 48, 192, 58, 193, 202, 190, 187, 13, 247, 187, 193, 78, 150, 190, 236, 71, 167, 63, 88, 4, 137, 189, 156, 204, 187, 190, 196, 252, 11, 64, 170, 77, 187, 61, 254, 104, 11, 63, 147, 170, 92, 188, 244, 231, 45, 61, 113, 86, 104, 189, 70, 172, 186, 188, 160, 152, 197, 63, 94, 75, 141, 62, 173, 30, 104, 189, 116, 234, 40, 62, 85, 116, 37, 190, 2, 213, 166, 62, 28, 133, 184, 60, 38, 239, 178, 62, 86, 201, 53, 190, 112, 2, 207, 189, 110, 21, 95, 190, 65, 31, 39, 189, 2, 45, 244, 190, 88, 130, 14, 190, 81, 15, 76, 191, 177, 209, 220, 189, 88, 63, 22, 192, 24, 219, 16, 190, 213, 254, 74, 62, 173, 44, 15, 63, 16, 250, 144, 63, 106, 147, 68, 190, 252, 254, 211, 190, 93, 185, 166, 62, 8, 64, 255, 62, 45, 87, 26, 64, 26, 98, 167, 61, 217, 244, 165, 62, 13, 84, 115, 62, 213, 101, 187, 63, 69, 8, 41, 190, 136, 209, 189, 62, 118, 11, 84, 190, 63, 84, 210, 189, 253, 250, 201, 190, 26, 43, 59, 187, 61, 50, 146, 190, 204, 204, 229, 189, 235, 132, 247, 191, 101, 58, 82, 191, 51, 82, 29, 192, 12, 255, 195, 62, 12, 157, 49, 63, 238, 68, 159, 62, 178, 184, 62, 62, 224, 66, 194, 62, 49, 206, 62, 61, 21, 142, 107, 190, 58, 172, 185, 190, 240, 216, 12, 63, 252, 118, 206, 62, 28, 224, 89, 62, 216, 63, 19, 190, 88, 99, 251, 62, 232, 111, 173, 63, 125, 73, 71, 64, 125, 57, 203, 63, 39, 243, 160, 63, 171, 21, 143, 62, 20, 137, 225, 188, 12, 12, 49, 191, 4, 181, 247, 63, 158, 235, 3, 63, 104, 96, 132, 61, 70, 29, 215, 63, 76, 106, 87, 190, 245, 91, 101, 188, 183, 42, 46, 64, 91, 151, 134, 190, 109, 60, 101, 188, 50, 212, 253, 190, 58, 138, 34, 192, 141, 185, 73, 192, 105, 67, 152, 62, 27, 15, 7, 190, 253, 67, 196, 62, 238, 186, 141, 190, 172, 66, 153, 60, 96, 153, 11, 190, 237, 105, 125, 190, 28, 199, 254, 190, 16, 114, 53, 62, 184, 53, 25, 190, 59, 251, 255, 61, 69, 26, 200, 62, 229, 18, 95, 63, 240, 134, 164, 63, 169, 100, 47, 64, 54, 1, 252, 63, 217, 14, 33, 64, 210, 63, 227, 63, 147, 185, 7, 64, 146, 43, 175, 62, 130, 19, 142, 62, 47, 72, 162, 61, 15, 244, 145, 190, 140, 53, 96, 190, 191, 101, 228, 189, 160, 140, 138, 190, 88, 21, 252, 190, 50, 46, 125, 191, 155, 229, 220, 63, 96, 208, 208, 189, 64, 43, 67, 189, 44, 114, 188, 191, 55, 19, 171, 62, 88, 87, 208, 61, 137, 2, 12, 190, 209, 44, 7, 62, 16, 127, 213, 62, 101, 152, 107, 61, 244, 188, 176, 190, 135, 97, 112, 190, 178, 234, 219, 62, 82, 96, 148, 62, 176, 24, 132, 62, 215, 228, 71, 190, 212, 216, 131, 63, 47, 61, 14, 63, 203, 94, 239, 188, 246, 63, 194, 63, 84, 249, 188, 62, 135, 255, 12, 191, 143, 117, 183, 63, 149, 24, 230, 61, 185, 23, 98, 64, 144, 121, 65, 64, 85, 147, 203, 61, 164, 38, 45, 64, 4, 137, 61, 191, 15, 3, 239, 190, 90, 132, 77, 189, 174, 107, 245, 191, 97, 141, 53, 190, 212, 43, 169, 61, 64, 33, 71, 188, 178, 84, 70, 191, 33, 250, 129, 190, 68, 145, 47, 191, 88, 109, 3, 190, 117, 120, 218, 188, 119, 223, 153, 63, 77, 122, 22, 190, 80, 161, 7, 190, 218, 72, 9, 63, 172, 121, 58, 62, 220, 27, 62, 61, 47, 16, 33, 190, 216, 61, 160, 190, 148, 10, 6, 192, 192, 111, 48, 192, 121, 84, 26, 192, 125, 209, 81, 191, 115, 210, 204, 189, 28, 52, 38, 60, 157, 130, 79, 62, 38, 191, 140, 190, 231, 103, 24, 191, 26, 144, 14, 190, 223, 155, 110, 189, 117, 169, 238, 63, 53, 13, 33, 64, 202, 229, 44, 63, 111, 101, 152, 188, 174, 230, 87, 63, 83, 49, 50, 189, 72, 254, 153, 191, 26, 87, 38, 190, 40, 5, 163, 61, 149, 155, 122, 190, 47, 135, 194, 191, 141, 188, 16, 192, 184, 211, 214, 189, 22, 166, 96, 62, 75, 39, 44, 64, 120, 239, 160, 63, 45, 35, 160, 63, 118, 56, 105, 190, 227, 12, 134, 63, 127, 88, 93, 63, 240, 211, 67, 190, 73, 130, 4, 191, 74, 109, 0, 64, 89, 203, 167, 63, 41, 192, 25, 64, 127, 45, 84, 64, 84, 76, 186, 62, 92, 2, 118, 61, 236, 42, 7, 63, 119, 43, 149, 190, 116, 150, 197, 188, 73, 76, 163, 190, 3, 53, 90, 190, 116, 207, 9, 60, 243, 226, 245, 188, 45, 101, 11, 63, 123, 165, 48, 63, 137, 90, 130, 63, 136, 167, 173, 63, 112, 193, 242, 60, 245, 127, 121, 190, 205, 206, 82, 61, 160, 133, 213, 189, 63, 215, 94, 190, 219, 216, 134, 188, 33, 18, 23, 191, 132, 250, 50, 192, 177, 89, 103, 63, 191, 26, 0, 64, 64, 219, 159, 189, 241, 89, 188, 62, 26, 208, 170, 63, 115, 193, 0, 64, 200, 78, 132, 63, 239, 233, 199, 63, 9, 16, 154, 189, 94, 105, 81, 190, 66, 177, 109, 190, 81, 134, 220, 191, 215, 61, 133, 189, 169, 128, 250, 61, 113, 153, 117, 63, 164, 253, 27, 63, 235, 5, 186, 63, 213, 9, 98, 62, 67, 130, 145, 63, 137, 130, 34, 63, 45, 28, 39, 192, 48, 182, 53, 188, 97, 3, 125, 190, 110, 200, 39, 64, 54, 17, 179, 62, 163, 34, 76, 189, 166, 237, 218, 190, 110, 220, 15, 192, 243, 45, 147, 191, 129, 231, 57, 190, 95, 103, 83, 191, 239, 46, 182, 189, 90, 252, 228, 62, 205, 185, 66, 62, 219, 51, 67, 189, 201, 148, 67, 61, 11, 125, 208, 62, 247, 28, 223, 63, 165, 175, 111, 63, 12, 87, 96, 191, 58, 220, 18, 191, 226, 15, 103, 191, 218, 131, 205, 187, 234, 234, 230, 187, 138, 130, 92, 190, 113, 238, 201, 190, 220, 63, 180, 189, 137, 9, 107, 191, 199, 62, 131, 190, 15, 106, 84, 191, 15, 78, 89, 190, 244, 35, 248, 63, 128, 115, 175, 63, 197, 55, 15, 63, 228, 64, 195, 188, 22, 4, 246, 61, 236, 11, 161, 62, 28, 78, 52, 62, 255, 96, 100, 190, 204, 180, 102, 61, 20, 10, 145, 190, 200, 62, 32, 190, 122, 223, 25, 191, 53, 210, 96, 61, 12, 115, 180, 62, 126, 237, 146, 63, 170, 182, 13, 64, 39, 243, 214, 190, 150, 108, 218, 62, 240, 52, 170, 63, 24, 203, 13, 64, 216, 164, 198, 189, 64, 41, 46, 191, 0, 33, 146, 190, 123, 75, 51, 190, 71, 187, 247, 190, 8, 118, 114, 191, 144, 127, 172, 62, 107, 131, 120, 63, 92, 235, 222, 63, 104, 194, 63, 64, 109, 203, 226, 191, 24, 228, 163, 62, 12, 24, 141, 62, 28, 168, 82, 63, 246, 92, 100, 63, 223, 69, 40, 190, 69, 63, 185, 62, 251, 200, 170, 63, 253, 52, 247, 63, 183, 50, 93, 189, 138, 133, 214, 62, 82, 134, 134, 63, 96, 104, 1, 64, 24, 88, 28, 64, 229, 15, 3, 190, 0, 126, 31, 61, 177, 188, 30, 188, 121, 205, 179, 190, 72, 111, 63, 63, 51, 50, 180, 63, 55, 230, 251, 63, 167, 37, 160, 63, 98, 89, 206, 62, 184, 37, 141, 62, 95, 82, 79, 190, 139, 193, 190, 190, 144, 46, 1, 192, 235, 123, 249, 189, 28, 131, 0, 191, 215, 134, 71, 191, 2, 115, 160, 190, 224, 52, 91, 191, 252, 184, 164, 190, 190, 75, 145, 189, 8, 224, 112, 190, 247, 194, 119, 62, 182, 229, 1, 191, 138, 216, 61, 62, 184, 76, 152, 190, 51, 139, 45, 189, 209, 227, 100, 190, 219, 94, 184, 62, 43, 230, 97, 61, 18, 188, 41, 62, 62, 145, 146, 190, 84, 218, 133, 62, 88, 82, 215, 63, 53, 25, 27, 64, 163, 50, 59, 64, 224, 65, 174, 63, 137, 241, 238, 63, 114, 146, 172, 63, 90, 138, 64, 63, 173, 103, 173, 63, 160, 65, 141, 62, 181, 183, 159, 190, 18, 12, 39, 190, 40, 135, 173, 62, 248, 133, 192, 61, 42, 16, 101, 190, 224, 210, 55, 189, 12, 187, 10, 64, 48, 167, 134, 62, 32, 28, 79, 61, 205, 230, 47, 190, 13, 44, 192, 62, 238, 23, 22, 61, 59, 186, 5, 189, 141, 77, 110, 190, 62, 172, 89, 189, 231, 219, 212, 62, 147, 249, 167, 62, 35, 192, 66, 62, 108, 99, 67, 190, 249, 83, 192, 190, 216, 222, 68, 190, 173, 107, 207, 61, 103, 7, 205, 190, 115, 75, 20, 63, 94, 75, 172, 62, 245, 159, 117, 63, 227, 76, 35, 64, 237, 99, 138, 63, 14, 77, 193, 63, 239, 254, 130, 191, 181, 195, 57, 191, 191, 101, 228, 189, 79, 91, 155, 190, 192, 45, 177, 62, 27, 186, 17, 64, 85, 107, 6, 191, 91, 196, 133, 191, 53, 199, 185, 63, 208, 19, 39, 62, 32, 218, 107, 60, 119, 182, 205, 191, 87, 208, 250, 188, 174, 117, 239, 186, 190, 129, 40, 189, 16, 88, 116, 191, 118, 23, 99, 62, 29, 92, 241, 62, 153, 218, 2, 61, 43, 24, 181, 190, 55, 50, 192, 62, 164, 70, 149, 63, 143, 71, 61, 62, 128, 72, 7, 190, 194, 113, 203, 62, 104, 184, 9, 63, 67, 26, 21, 62, 6, 112, 120, 190, 31, 29, 153, 62, 31, 70, 226, 63, 138, 207, 110, 63, 68, 36, 36, 63, 239, 172, 219, 63, 121, 157, 26, 61, 254, 205, 51, 62, 245, 168, 118, 189, 178, 221, 42, 190, 65, 75, 36, 63, 110, 134, 10, 61, 48, 165, 86, 190, 60, 67, 181, 189, 102, 146, 149, 190, 40, 78, 161, 190, 66, 124, 10, 192, 111, 245, 200, 189, 110, 221, 159, 190, 217, 68, 57, 191, 91, 209, 22, 192, 73, 238, 88, 190, 202, 94, 12, 61, 43, 213, 172, 188, 92, 254, 23, 63, 137, 5, 165, 61, 23, 201, 132, 63, 252, 69, 163, 188, 68, 182, 22, 192, 189, 187, 60, 63, 150, 206, 116, 63, 5, 9, 3, 63, 85, 44, 67, 62, 143, 66, 184, 63, 197, 43, 168, 63, 38, 139, 186, 63, 167, 112, 252, 63, 12, 234, 173, 63, 204, 58, 214, 62, 109, 36, 42, 190, 20, 97, 4, 61, 26, 78, 136, 62, 93, 98, 180, 189, 211, 59, 194, 190, 102, 20, 157, 191, 98, 50, 192, 189, 134, 208, 201, 62, 69, 45, 193, 190, 132, 59, 182, 189, 42, 77, 194, 189, 14, 43, 185, 63, 189, 247, 243, 189, 170, 10, 44, 192, 131, 140, 78, 63, 107, 76, 184, 63, 75, 123, 184, 63, 90, 183, 154, 63, 29, 184, 168, 63, 11, 202, 203, 63, 144, 26, 154, 63, 212, 178, 172, 63, 33, 109, 101, 61, 26, 25, 15, 63, 123, 110, 49, 63, 89, 243, 76, 63, 123, 128, 145, 60, 122, 4, 52, 64, 224, 107, 205, 63, 238, 174, 165, 62, 32, 233, 255, 189, 4, 156, 237, 60, 23, 131, 117, 190, 73, 207, 172, 63, 161, 143, 76, 190, 145, 1, 215, 190, 94, 163, 96, 190, 61, 248, 225, 62, 183, 83, 51, 62, 64, 178, 251, 61, 2, 67, 218, 59, 71, 138, 154, 62, 42, 89, 215, 62, 234, 255, 76, 61, 221, 164, 38, 190, 155, 7, 69, 189, 135, 252, 105, 190, 115, 102, 14, 191, 95, 13, 118, 190, 247, 30, 162, 62, 149, 84, 224, 189, 68, 130, 41, 62, 202, 193, 222, 62, 240, 222, 7, 64, 225, 78, 83, 64, 77, 165, 224, 63, 60, 140, 138, 63, 111, 231, 71, 64, 218, 100, 31, 63, 216, 80, 156, 62, 159, 157, 52, 62, 104, 65, 49, 63, 242, 105, 25, 64, 196, 208, 146, 61, 141, 152, 24, 190, 10, 46, 71, 191, 215, 169, 142, 188, 65, 172, 82, 190, 100, 15, 22, 191, 71, 118, 193, 190, 69, 135, 32, 190, 226, 17, 172, 62, 187, 220, 54, 189, 254, 69, 30, 191, 100, 190, 158, 188, 21, 15, 204, 190, 155, 194, 99, 61, 239, 141, 146, 190, 211, 82, 5, 188, 207, 157, 247, 189, 4, 96, 133, 62, 185, 12, 200, 190, 62, 62, 41, 63, 2, 179, 217, 62, 186, 220, 100, 63, 100, 239, 164, 63, 35, 172, 179, 63, 253, 45, 245, 63, 41, 73, 78, 64, 77, 214, 11, 64, 32, 91, 62, 64, 85, 123, 167, 62, 244, 65, 181, 62, 181, 143, 60, 62, 237, 159, 249, 61, 222, 47, 85, 189, 85, 128, 15, 64, 236, 132, 102, 63, 32, 96, 176, 62, 136, 40, 27, 62, 62, 39, 118, 186, 130, 217, 134, 190, 194, 7, 133, 190, 2, 17, 10, 64, 81, 1, 136, 190, 159, 94, 90, 188, 187, 224, 72, 60, 60, 28, 75, 191, 57, 228, 148, 190, 255, 73, 13, 190, 149, 233, 160, 63, 189, 137, 189, 190, 224, 84, 235, 62, 190, 57, 111, 63, 77, 173, 198, 63, 255, 30, 176, 63, 147, 236, 192, 63, 239, 57, 242, 63, 18, 202, 3, 64, 1, 48, 70, 64, 128, 11, 25, 62, 195, 208, 218, 188, 16, 143, 128, 62, 49, 134, 98, 60, 134, 218, 16, 190, 217, 200, 243, 190, 7, 7, 76, 190, 118, 166, 53, 191, 33, 198, 126, 60, 11, 132, 119, 191, 157, 98, 209, 62, 45, 75, 246, 189, 138, 210, 29, 190, 189, 97, 164, 190, 169, 145, 35, 62, 21, 56, 246, 188, 117, 250, 163, 62, 46, 67, 62, 190, 60, 155, 185, 62, 89, 5, 31, 61, 23, 73, 94, 62, 77, 224, 30, 64, 159, 215, 151, 190, 108, 69, 87, 191, 124, 134, 72, 190, 186, 234, 177, 188, 13, 57, 4, 190, 125, 163, 179, 62, 236, 51, 202, 63, 220, 7, 112, 63, 116, 241, 52, 64, 91, 245, 245, 63, 107, 105, 143, 62, 183, 6, 211, 63, 82, 25, 50, 62, 87, 41, 84, 63, 7, 252, 219, 63, 233, 36, 53, 64, 53, 5, 156, 62, 18, 186, 208, 187, 222, 86, 243, 188, 242, 210, 32, 190, 23, 52, 60, 191, 237, 110, 231, 59, 235, 63, 116, 190, 105, 66, 165, 190, 36, 230, 209, 61, 132, 15, 63, 191, 149, 164, 221, 189, 222, 175, 150, 190, 243, 152, 37, 190, 239, 224, 14, 191, 239, 200, 229, 59, 192, 107, 183, 63, 190, 60, 17, 191, 230, 4, 201, 187, 70, 6, 172, 62, 15, 205, 73, 61, 229, 35, 135, 63, 209, 69, 193, 63, 47, 87, 32, 63, 200, 134, 113, 62, 41, 185, 165, 61, 155, 40, 17, 64, 213, 5, 65, 61, 57, 196, 135, 190, 219, 118, 32, 62, 219, 7, 85, 191, 94, 134, 134, 60, 144, 178, 67, 191, 199, 44, 198, 190, 183, 3, 96, 191, 217, 124, 46, 190, 152, 241, 189, 190, 41, 252, 71, 62, 254, 61, 215, 188, 219, 158, 162, 190, 182, 227, 4, 190, 6, 11, 141, 62, 35, 97, 76, 58, 60, 140, 5, 190, 233, 157, 107, 57, 103, 65, 61, 61, 13, 74, 101, 190, 168, 128, 122, 190, 215, 4, 2, 192, 139, 186, 36, 62, 116, 242, 116, 188, 213, 172, 215, 189, 120, 136, 249, 61, 4, 45, 24, 63, 203, 200, 140, 186, 24, 216, 60, 64, 35, 73, 198, 63, 40, 21, 27, 190, 119, 3, 151, 190, 67, 230, 133, 189, 169, 214, 171, 190, 91, 114, 241, 190, 140, 157, 94, 63, 136, 119, 240, 190, 207, 171, 88, 191, 251, 64, 5, 64, 98, 161, 87, 63, 211, 231, 15, 63, 193, 54, 115, 190, 136, 150, 142, 63, 45, 192, 13, 61, 202, 73, 95, 60, 111, 86, 188, 188, 205, 226, 218, 62, 180, 185, 253, 61, 194, 105, 213, 190, 226, 66, 120, 189, 179, 115, 11, 188, 86, 245, 134, 191, 66, 94, 245, 190, 224, 244, 32, 192, 200, 209, 200, 189, 131, 236, 17, 63, 55, 1, 83, 63, 5, 208, 5, 190, 0, 36, 190, 63, 195, 11, 172, 63, 235, 237, 137, 63, 58, 0, 44, 62, 111, 173, 192, 63, 190, 83, 66, 64, 82, 246, 224, 63, 175, 173, 162, 190, 230, 240, 10, 61, 108, 248, 146, 190, 213, 137, 127, 188, 254, 239, 201, 189, 131, 59, 136, 62, 103, 251, 29, 60, 6, 12, 49, 189, 163, 34, 159, 190, 199, 111, 13, 190, 34, 148, 239, 62, 59, 139, 228, 63, 107, 134, 173, 63, 182, 161, 48, 190, 54, 234, 27, 63, 163, 215, 128, 62, 180, 187, 152, 61, 7, 198, 63, 62, 43, 19, 129, 190, 92, 239, 44, 191, 0, 0, 0, 0, 223, 26, 160, 191, 64, 90, 236, 191, 219, 184, 3, 192, 229, 110, 12, 192, 16, 212, 2, 192, 5, 6, 38, 192, 165, 136, 192, 63, 80, 133, 203, 62, 97, 190, 100, 189, 111, 193, 43, 61, 228, 227, 192, 191, 224, 117, 253, 191, 78, 149, 133, 191, 208, 143, 45, 191, 252, 114, 56, 62, 94, 90, 199, 187, 70, 238, 151, 189, 87, 67, 81, 190, 146, 126, 131, 61, 171, 143, 27, 192, 149, 144, 186, 61, 106, 35, 80, 189, 48, 103, 20, 190, 197, 192, 203, 190, 157, 217, 128, 62, 142, 124, 0, 64, 103, 5, 20, 64, 32, 82, 26, 61, 245, 141, 171, 63, 201, 166, 85, 63, 187, 250, 122, 63, 222, 70, 137, 62, 4, 228, 203, 63, 62, 137, 180, 63, 193, 67, 234, 63, 21, 99, 14, 64, 121, 114, 137, 61, 38, 46, 8, 190, 161, 164, 4, 190, 236, 43, 134, 190, 80, 150, 69, 62, 222, 66, 232, 188, 251, 174, 11, 191, 196, 110, 110, 190, 210, 200, 193, 62, 54, 6, 63, 62, 234, 87, 196, 62, 50, 237, 50, 189, 226, 239, 217, 62, 66, 117, 226, 63, 21, 48, 158, 62, 43, 223, 132, 190, 114, 76, 138, 189, 120, 203, 32, 188, 3, 168, 131, 190, 64, 243, 52, 191, 220, 0, 14, 64, 94, 17, 199, 63, 108, 186, 66, 63, 213, 105, 151, 190, 222, 42, 93, 190, 115, 44, 117, 188, 46, 131, 2, 64, 194, 26, 248, 189, 217, 192, 32, 190, 174, 112, 131, 62, 170, 88, 1, 190, 17, 181, 31, 192, 218, 10, 197, 62, 180, 114, 55, 64, 46, 27, 159, 62, 75, 81, 62, 187, 39, 201, 177, 63, 185, 95, 249, 60, 121, 27, 220, 189, 95, 90, 146, 190, 252, 199, 97, 187, 131, 71, 175, 62, 2, 230, 214, 61, 157, 31, 21, 190, 89, 221, 52, 63, 200, 129, 133, 63, 91, 101, 44, 61, 230, 190, 238, 63, 89, 176, 101, 63, 76, 95, 176, 63, 231, 173, 202, 63, 45, 123, 161, 63, 113, 52, 136, 63, 93, 104, 35, 63, 69, 43, 163, 63, 217, 235, 100, 63, 131, 92, 137, 63, 54, 222, 179, 63, 116, 39, 169, 63, 54, 130, 119, 63, 22, 21, 38, 62, 159, 112, 69, 191, 132, 159, 180, 62, 112, 200, 9, 64, 32, 252, 115, 63, 237, 204, 65, 62, 42, 190, 143, 190, 30, 211, 29, 64, 132, 121, 177, 62, 15, 10, 118, 62, 190, 215, 92, 61, 235, 228, 233, 190, 193, 201, 36, 188, 35, 174, 188, 189, 71, 194, 135, 190, 131, 233, 231, 62, 100, 171, 150, 62, 224, 228, 246, 60, 247, 26, 207, 189, 89, 189, 148, 62, 154, 147, 189, 189, 47, 12, 134, 190, 7, 236, 173, 189, 175, 16, 39, 63, 143, 94, 88, 190, 192, 186, 77, 63, 172, 45, 39, 63, 60, 101, 58, 64, 162, 65, 7, 64, 213, 34, 233, 63, 51, 31, 153, 63, 125, 141, 240, 63, 229, 0, 141, 61, 246, 77, 205, 187, 57, 27, 49, 191, 98, 18, 156, 62, 156, 192, 117, 60, 145, 45, 220, 187, 166, 230, 137, 190, 184, 74, 83, 63, 212, 194, 84, 62, 193, 128, 33, 62, 150, 205, 140, 190, 26, 251, 169, 62, 148, 40, 176, 60, 0, 105, 131, 63, 184, 84, 251, 63, 22, 42, 22, 61, 50, 202, 72, 189, 63, 127, 131, 189, 117, 120, 7, 189, 26, 5, 177, 63, 182, 207, 200, 63, 10, 98, 140, 63, 54, 23, 159, 63, 207, 189, 72, 63, 17, 163, 108, 63, 2, 102, 138, 63, 251, 59, 95, 63, 10, 78, 26, 63, 241, 68, 162, 62, 117, 56, 20, 61, 6, 169, 247, 62, 125, 118, 42, 64, 203, 205, 219, 63, 161, 215, 6, 64, 18, 90, 42, 64, 19, 2, 36, 64, 110, 96, 143, 62, 111, 186, 120, 62, 109, 4, 194, 189, 73, 35, 200, 62, 246, 120, 116, 62, 88, 237, 2, 62, 169, 39, 55, 190, 210, 239, 0, 190, 136, 142, 191, 190, 14, 103, 172, 190, 186, 92, 38, 190, 134, 73, 96, 62, 36, 113, 20, 190, 218, 241, 236, 190, 49, 46, 123, 190, 46, 200, 206, 189, 100, 249, 37, 63, 216, 6, 136, 63, 56, 154, 218, 62, 135, 167, 208, 61, 144, 121, 41, 188, 114, 155, 179, 189, 26, 18, 51, 188, 69, 170, 192, 190, 78, 228, 66, 62, 226, 134, 72, 63, 188, 154, 184, 63 };
 
 float forecast_log_light_predict(const float *features, int32_t features_length) {
 
