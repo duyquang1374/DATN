@@ -38,6 +38,7 @@
 // ─────────────────────────────────────────────────────────────
 #define I2C1_SDA 5  // Chân dữ liệu I2C1 (GPIO 5)
 #define I2C1_SCL 23 // Chân xung clock I2C1 (GPIO 23)
+#define I2C1_FREQ 20000 // 20kHz: ổn định hơn với dây dài ra ngoài trời
 
 // ─────────────────────────────────────────────────────────────
 //  5. QUẠT THÔNG GIÓ DC 12V - MODULE CÔNG SUẤT MOSFET D4184 (MẠCH 1)

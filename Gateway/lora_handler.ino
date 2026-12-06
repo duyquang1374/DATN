@@ -266,6 +266,12 @@ void checkLoRaMessage() {
   static unsigned long lastWarn = 0;
   static unsigned long lastCharTime = 0;
 
+  // ─ Thống kê chẩn đoán: E32 đang đẩy ra những byte gì ─
+  static uint32_t stBytes = 0, stSensor = 0, stAck = 0, stJson = 0, stJunk = 0;
+  static uint8_t junkHex[16];
+  static uint8_t junkLen = 0;
+  static unsigned long lastStat = 0;
+
   // Timeout dọn đệm nếu nhận dở dang quá 3000ms (cho phép các block LoRa truyền tới)
   if (inJson && (millis() - lastCharTime > 3000)) {
     Serial.println("[LoRa RX Timeout] Huy bo: " + rawBuf);
@@ -278,15 +284,22 @@ void checkLoRaMessage() {
     char c = LoRaSerial.read();
     lastPrint = millis();
     lastCharTime = millis();
+    stBytes++;
 
     // Gói SensorPacket (0xAA) có thể chen giữa JSON; gói ACK (0x55) chỉ nằm ngoài JSON
     if ((uint8_t)c == WSN_SENSOR_HEADER) {
+      stSensor++;
       skipLoRaBytes(WSN_SENSOR_PKT_LEN - 1);
       continue;
     }
     if (!inJson && (uint8_t)c == WSN_ACK_HEADER) {
+      stAck++;
       skipLoRaBytes(WSN_ACK_PKT_LEN - 1);
       continue;
+    }
+    if (!inJson && c != '{') {
+      stJunk++;
+      if (junkLen < sizeof(junkHex)) junkHex[junkLen++] = (uint8_t)c;
     }
 
     // Bắt đầu JSON khi gặp '{' (bỏ qua mọi byte rác / nhiễu vô tuyến phía trước)
@@ -325,6 +338,7 @@ void checkLoRaMessage() {
           inJson = false;
           rawBuf.trim();
           Serial.println("[LoRa RAW] " + rawBuf);
+          stJson++;
           processLoRaPacket(rawBuf);
           rawBuf = "";
           braceCount = 0;
@@ -340,11 +354,31 @@ void checkLoRaMessage() {
     }
   }
 
-  // Nếu 10 giây không nhận được byte nào từ Node
-  if (millis() - lastPrint > 10000 && millis() - lastWarn > 15000) {
-    lastWarn = millis();
-    if (g_lastLoraReceive == 0 && millis() > 25000) {
-      Serial.println(F("[LoRa] WARN: Khong nhan duoc du lieu tu Node! Kiem tra day noi TX/RX va M0/M1=GND."));
+  // In thống kê mỗi 10 giây để biết E32 có đẩy byte ra không và là byte gì
+  if (millis() - lastStat >= 10000) {
+    lastStat = millis();
+    Serial.printf("[LoRa STAT 10s] Bytes=%lu | SensorPkt(0xAA)=%lu | ACK(0x55)=%lu | JSON=%lu | Rac=%lu",
+                  (unsigned long)stBytes, (unsigned long)stSensor, (unsigned long)stAck,
+                  (unsigned long)stJson, (unsigned long)stJunk);
+    if (junkLen) {
+      Serial.print(" | Mau rac:");
+      for (uint8_t i = 0; i < junkLen; i++) Serial.printf(" %02X", junkHex[i]);
+    }
+    Serial.println();
+    stBytes = stSensor = stAck = stJson = stJunk = 0;
+    junkLen = 0;
+  }
+
+  // Cảnh báo dựa trên gói JSON hợp lệ cuối cùng từ Master (không bị byte rác che mất)
+  if (millis() > 25000 && millis() - lastWarn > 15000) {
+    unsigned long since = (g_lastLoraReceive == 0) ? millis() : millis() - g_lastLoraReceive;
+    if (since > 30000) {
+      lastWarn = millis();
+      if (millis() - lastPrint > 10000) {
+        Serial.println(F("[LoRa] WARN: E32 khong day ra byte nao! Kiem tra day TX/RX, nguon va M0/M1=GND."));
+      } else {
+        Serial.printf("[LoRa] WARN: Co song nhung khong nhan duoc goi JSON tu Master trong %lus!\n", since / 1000);
+      }
     }
   }
 }

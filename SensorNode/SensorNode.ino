@@ -18,7 +18,7 @@
 // ─── CẤU HÌNH ĐỊNH DANH NODE (ĐỔI ID CHO TỪNG NODE) ──────────
 // Đặt = 1 cho Node 1 (Luống 1)
 // Đặt = 2 cho Node 2 (Luống 2)
-#define NODE_ID 2
+#define NODE_ID 1
 
 // ─── CHÂN KẾT NỐI TRÊN BO ESP32-C3 SUPERMINI ──────────────────
 // I2C Cảm biến SHT30

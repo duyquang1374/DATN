@@ -34,9 +34,25 @@ extern int g_soilRawADC;
 // ═══════════════════════════════════════════════════════════════
 //  KHỞI TẠO CẢM BIẾN
 // ═══════════════════════════════════════════════════════════════
+// Thử khởi tạo SHT30 ngoài trời ở cả 2 địa chỉ (ADDR=GND → 0x44, ADDR=VCC → 0x45)
+static uint8_t s_sht30ExtAddr = 0x44;
+bool beginSht30Ext() {
+  const uint8_t addrs[2] = {s_sht30ExtAddr, (uint8_t)(s_sht30ExtAddr == 0x44 ? 0x45 : 0x44)};
+  for (uint8_t i = 0; i < 2; i++) {
+    if (sht30_ext.begin(addrs[i])) {
+      s_sht30ExtAddr = addrs[i];
+      sht30_ext.heater(false);
+      return true;
+    }
+  }
+  return false;
+}
+
 void initSensors() {
-  I2C_Ext.begin(I2C1_SDA, I2C1_SCL);
+  // Dây cảm biến ngoài trời thường dài → hạ xung I2C1 xuống 50kHz cho ổn định
+  I2C_Ext.begin(I2C1_SDA, I2C1_SCL, I2C1_FREQ);
   I2C_Ext.setTimeOut(50); // Chống treo I2C1
+  delay(10);
 
   // ─ SHT30 Trong Nhà (I2C 0) ─
   if (sht30.begin(0x44)) {
@@ -49,13 +65,13 @@ void initSensors() {
   }
 
   // ─ SHT30 Ngoài Trời (I2C 1, dùng I2C_Ext, địa chỉ 0x44) ─
-  if (sht30_ext.begin(0x44)) {
-    sht30_ext.heater(false);
+  if (beginSht30Ext()) {
     g_sht30ExtOK = true;
-    Serial.println(F("[SHT30 OUT] Init OK"));
+    Serial.printf("[SHT30 OUT] Init OK (0x%02X)\n", s_sht30ExtAddr);
   } else {
     g_sht30ExtOK = false;
-    Serial.println(F("[SHT30 OUT] FAILED!"));
+    Serial.println(F("[SHT30 OUT] FAILED! Quet bus I2C1 (SDA 5, SCL 23):"));
+    scanI2CBus(I2C_Ext, "I2C1");
   }
 
   // SHT30 Warm-up: cảm biến cần ~0.5s để ổn định sau khi cấp nguồn.
@@ -68,6 +84,7 @@ void initSensors() {
     Serial.println(F("[SHT30 IN] Warm-up OK"));
   }
   if (g_sht30ExtOK) {
+    delay(20);
     sht30_ext.readTemperature();
     sht30_ext.readHumidity();
     Serial.println(F("[SHT30 OUT] Warm-up OK"));
@@ -95,6 +112,8 @@ void initSensors() {
 //  Nhấp 9 xung clock SCL để giải phóng chân SDA bị slave giữ mức LOW
 // ═══════════════════════════════════════════════════════════════
 void recoverI2CBus(int sdaPin, int sclPin, TwoWire &wireBus) {
+  uint32_t clk = wireBus.getClock(); // Giữ nguyên tần số bus sau khi phục hồi
+  if (clk == 0) clk = 100000;
   wireBus.end();
   pinMode(sdaPin, INPUT_PULLUP);
   pinMode(sclPin, OUTPUT);
@@ -119,7 +138,7 @@ void recoverI2CBus(int sdaPin, int sclPin, TwoWire &wireBus) {
   pinMode(sdaPin, INPUT);
   pinMode(sclPin, INPUT);
 
-  wireBus.begin(sdaPin, sclPin);
+  wireBus.begin(sdaPin, sclPin, clk);
   wireBus.setTimeOut(50);
 }
 
@@ -272,10 +291,18 @@ void readSensors() {
   static int s_sensorExtErrors = 0;
 
   if (g_sht30ExtOK) {
-    float t = sht30_ext.readTemperature();
-    float h = sht30_ext.readHumidity();
-    bool tOK = !isnan(t) && t > -44.0f && t >= TEMP_MIN && t <= TEMP_MAX;
-    bool hOK = !isnan(h) && h >= HUMID_MIN && h <= HUMID_MAX;
+    // Dây ngoài trời dài/nhiễu → giao dịch I2C hay lỗi ngẫu nhiên.
+    // Đọc cả T & H trong 1 lần đo (readBoth), thử lại tối đa 5 lần mỗi chu kỳ.
+    float t = NAN, h = NAN;
+    bool tOK = false, hOK = false;
+    for (uint8_t attempt = 0; attempt < 5; attempt++) {
+      if (sht30_ext.readBoth(&t, &h)) {
+        tOK = !isnan(t) && t > -44.0f && t >= TEMP_MIN && t <= TEMP_MAX;
+        hOK = !isnan(h) && h >= HUMID_MIN && h <= HUMID_MAX;
+        if (tOK && hOK) break;
+      }
+      delay(10);
+    }
 
     if (tOK && hOK) {
       g_tempExt = t;
@@ -283,10 +310,11 @@ void readSensors() {
       s_sensorExtErrors = 0;
     } else {
       s_sensorExtErrors++;
+      Serial.printf("[SHT30 OUT] Doc loi #%d: T=%.2f H=%.2f\n", s_sensorExtErrors, t, h);
       if (s_sensorExtErrors >= MAX_SENSOR_ERRORS) {
         Serial.println(F("[SHT30 OUT] Loi doc lien tiep -> Reset I2C1 Bus"));
         recoverI2CBus(I2C1_SDA, I2C1_SCL, I2C_Ext);
-        g_sht30ExtOK = sht30_ext.begin(0x44);
+        g_sht30ExtOK = beginSht30Ext();
         s_sensorExtErrors = 0;
         if (!g_sht30ExtOK) {
           g_tempExt = NAN;
@@ -298,8 +326,7 @@ void readSensors() {
     if (millis() - lastExtRetry >= 5000) {
       lastExtRetry = millis();
       recoverI2CBus(I2C1_SDA, I2C1_SCL, I2C_Ext);
-      if (sht30_ext.begin(0x44)) {
-        sht30_ext.heater(false);
+      if (beginSht30Ext()) {
         g_sht30ExtOK = true;
         s_sensorExtErrors = 0;
         Serial.println(F("[SHT30 OUT OK] Da phuc hoi ket noi thanh cong!"));
@@ -356,12 +383,16 @@ void readSensors() {
 //  Gọi scanI2C() từ setup() khi nghi ngờ I2C không nhận thiết bị
 // ═══════════════════════════════════════════════════════════════
 void scanI2C() {
-  Serial.println(F("[I2C] ===== Bat dau quet I2C ====="));
+  scanI2CBus(Wire, "I2C0");
+}
+
+void scanI2CBus(TwoWire &bus, const char *name) {
+  Serial.printf("[%s] ===== Bat dau quet I2C =====\n", name);
   int found = 0;
   for (uint8_t addr = 1; addr < 127; addr++) {
-    Wire.beginTransmission(addr);
-    if (Wire.endTransmission() == 0) {
-      Serial.printf("[I2C] Tim thay thiet bi tai 0x%02X", addr);
+    bus.beginTransmission(addr);
+    if (bus.endTransmission() == 0) {
+      Serial.printf("[%s] Tim thay thiet bi tai 0x%02X", name, addr);
       if (addr == 0x44 || addr == 0x45)
         Serial.print(" <- SHT30/SHT31");
       else if (addr == 0x23 || addr == 0x5C)
