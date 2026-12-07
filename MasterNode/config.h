@@ -188,6 +188,13 @@ struct ValveConfig {
 #define LORA_INTERVAL 10000 // Gửi gói tin trạng thái lên Gateway qua LoRa mỗi 10 giây
 #define FORECAST_INTERVAL 300000 // Chạy mô hình TinyML dự báo mỗi 5 phút (1 bước Horizon)
 
+// Giờ thực lúc BẬT hệ thống (0–23) & phút — dùng cho đặc trưng hour_sin/hour_cos của mô hình.
+// Master không có RTC/NTP nên phải khai báo tay; giờ hiện tại = BOOT_HOUR + millis().
+// QUAN TRỌNG: cập nhật lại trước mỗi lần nạp/khởi động để mô hình biết đang ngày hay đêm,
+// nếu không mô hình sẽ tưởng luôn là 0h (nửa đêm) → dự báo nhiệt độ tụt sâu sai.
+#define BOOT_HOUR   12  // Ví dụ: bật máy lúc 12h trưa
+#define BOOT_MINUTE 0
+
 // ─────────────────────────────────────────────────────────────
 //  11. BỘ THUẬT TOÁN PID - ĐIỀU KHIỂN TỰ ĐỘNG TỐC ĐỘ QUẠT THÔNG GIÓ
 // ─────────────────────────────────────────────────────────────

@@ -213,8 +213,14 @@ void updateForecast() {
     return;
   }
 
-  // Không còn WiFi/NTP trên Node, bỏ qua đặc trưng thời gian (dùng mặc định)
-  float hourSin = 0.0f, hourCos = 1.0f;
+  // Giờ trong ngày cho đặc trưng hour_sin/hour_cos (mô hình học chu kỳ ngày–đêm).
+  // Master không có RTC/NTP → dùng đồng hồ mềm: giờ bật máy (BOOT_HOUR) + thời gian chạy.
+  // Nếu để cố định 0h như trước, mô hình luôn tưởng nửa đêm → dự báo tụt nhiệt sai.
+  float hourOfDay = fmodf((float)BOOT_HOUR + (float)BOOT_MINUTE / 60.0f
+                          + (float)millis() / 3600000.0f, 24.0f);
+  float hourAngle = 2.0f * (float)M_PI * hourOfDay / 24.0f;
+  float hourSin = sinf(hourAngle);
+  float hourCos = cosf(hourAngle);
 
   // Rolling forecast cho 3 horizons: 6 / 12 / 18 bước × 5 phút
   static const int steps[FC_HORIZONS]  = {6, 12, 18};
