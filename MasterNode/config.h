@@ -85,6 +85,7 @@ extern unsigned long g_mistStartTime;
 #define ROOF_MAX_ANGLE 75 // Góc mở tối đa của rèm chớp (75 độ = 100%)
 // Quy đổi góc rèm (0 - 75 độ) sang phần trăm mở (0 - 100%), làm tròn. VD: 10 độ -> 13%
 #define ROOF_ANGLE_TO_PCT(a) ((int)(((a) * 100 + ROOF_MAX_ANGLE / 2) / ROOF_MAX_ANGLE))
+#define ROOF_POT_DEADBAND 3 // Biến trở HMI phải lệch >= 3° mới tính là người xoay (chống nhiễu ADC làm rèm thoát AUTO)
 
 // ─────────────────────────────────────────────────────────────
 //  8. CẢM BIẾN ĐỘ ẨM ĐẤT (WSN DISTRIBUTED SENSING)

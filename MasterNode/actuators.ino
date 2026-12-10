@@ -671,9 +671,12 @@ void updateRoof() {
   if (!g_sht30OK || isnan(g_temperature))
     return;
   // Bật quạt thì mở mái (chỉ mở khi quá nóng)
+  // Trễ (hysteresis): T > nguong + 2 → MỞ 100%; T <= nguong → ĐÓNG; ở giữa giữ nguyên
   if (g_temperature > g_fanSetpoint + 2.0 && g_roofAngle != ROOF_MAX_ANGLE) {
+    Serial.printf("[ROOF AUTO] T=%.1f > %.1f+2 -> MO\n", g_temperature, g_fanSetpoint);
     setRoofAngle(ROOF_MAX_ANGLE);
   } else if (g_temperature <= g_fanSetpoint && g_roofAngle != 0) {
+    Serial.printf("[ROOF AUTO] T=%.1f <= %.1f -> DONG\n", g_temperature, g_fanSetpoint);
     setRoofAngle(0);
   }
 }

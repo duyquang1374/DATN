@@ -334,10 +334,22 @@ void checkHMICommand() {
           int angle = cmd.substring(13).toInt();
           angle = constrain(angle, 0, ROOF_MAX_ANGLE);
 
+          // Chống nhiễu ADC biến trở: HMI gửi mỗi khi lệch 1°, nếu biến trở nằm ngay
+          // ranh giới thì góc nhảy qua lại dù không ai chạm → trước đây làm rèm thoát AUTO.
+          // Chỉ nhận là "người xoay" khi lệch >= ROOF_POT_DEADBAND so với lần áp dụng trước
+          // (hoặc chạm 2 đầu 0°/max). Gói đầu tiên sau khởi động chỉ dùng làm mốc.
           static int s_lastAppliedAngle = -1;
-          if (angle != s_lastAppliedAngle) {
+          if (s_lastAppliedAngle < 0) {
             s_lastAppliedAngle = angle;
+          } else if (abs(angle - s_lastAppliedAngle) >= ROOF_POT_DEADBAND ||
+                     ((angle == 0 || angle == ROOF_MAX_ANGLE) && angle != s_lastAppliedAngle)) {
+            s_lastAppliedAngle = angle;
+            bool wasAuto = !g_roofManual;
             setRoofManual(angle);
+            if (wasAuto) {
+              Serial.printf("[HMI RX] Bien tro rem -> chuyen sang TAY (%d deg)\n", angle);
+              sendStateEventToGateway();  // Web hiện ngay chế độ TAY
+            }
             handled = true;
           }
         }
