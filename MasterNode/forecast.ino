@@ -5,8 +5,13 @@
  * ============================================================
  *  Mô hình: ExtraTreesRegressor (emlearn, dtype=float)
  *  Features: 27 đặc trưng (lag, diff, rolling stats, hour encoding)
- *  Horizon : 3 mốc – +30 phút / +60 phút / +90 phút
- *             (rolling forecast: mỗi bước gọi lại model)
+ *  Horizon : model dự báo trực tiếp +30 phút (horizon_steps=6 × 5 phút)
+ *             +60 / +90 phút = gọi lại model 2 / 3 lần, mỗi lần nhảy 30 phút
+ *  Đặc trưng phải khớp 100% với make_features() trong notebook train:
+ *    - log_light = ln(1 + lux)  (np.log1p, KHÔNG phải log10)
+ *    - std6 = độ lệch chuẩn mẫu (ddof=1, chia 5)
+ *    - light_sat6 = tỉ lệ mẫu BH1750 bão hòa (>= 0.99 × 54612.5 lux)
+ *    - hour_sin/cos theo giờ thực (nhận từ Gateway qua gói tsync)
  *
  *  Phụ thuộc:
  *    - forecast_temperature.h / forecast_humidity.h / forecast_log_light.h
@@ -23,12 +28,38 @@
 
 #include <math.h>
 
+// Hằng số khớp với CONFIG trong notebook train
+#define FC_MODEL_STEPS   6                                  // model dự báo trước 6 bước = 30 phút
+#define FC_LIGHT_SAT_LOG 10.8981f                           // ln(1 + 0.99 × 54612.5)
+#define FC_LOGL_MAX      11.0904f                           // ln(1 + 65535)
+
+// ─────────────────────────────────────────────────────────────
+//  ĐỒNG HỒ: Node không có WiFi/RTC → Gateway gửi phút trong ngày qua LoRa
+// ─────────────────────────────────────────────────────────────
+bool g_timeSynced = false;
+static int           fc_syncMinute = 0;    // phút trong ngày tại lúc nhận
+static unsigned long fc_syncMillis = 0;
+
+void setForecastClock(int minuteOfDay) {
+  if (minuteOfDay < 0 || minuteOfDay >= 1440) return;
+  fc_syncMinute = minuteOfDay;
+  fc_syncMillis = millis();
+  if (!g_timeSynced) Serial.printf("[FORECAST] Da dong bo gio: %02d:%02d\n", minuteOfDay / 60, minuteOfDay % 60);
+  g_timeSynced = true;
+}
+
+// Giờ hiện tại dạng số thực 0..24
+static float fcCurrentHour() {
+  unsigned long elapsedMin = (millis() - fc_syncMillis) / 60000UL;
+  return (float)((fc_syncMinute + elapsedMin) % 1440UL) / 60.0f;
+}
+
 // ─────────────────────────────────────────────────────────────
 //  RING BUFFER lịch sử (đọc mỗi FORECAST_INTERVAL = 5 phút)
 // ─────────────────────────────────────────────────────────────
 static float fc_buf_temp[FC_HISTORY];
 static float fc_buf_humid[FC_HISTORY];
-static float fc_buf_logL[FC_HISTORY];   // log10(lux + 1)
+static float fc_buf_logL[FC_HISTORY];   // ln(1 + lux)
 static int   fc_buf_head  = 0;          // Vị trí ghi tiếp theo
 int          fc_buf_count = 0;          // Số mẫu hiện có (non-static: dùng trong web_server)
 
@@ -68,13 +99,13 @@ static void buildFeatures(const float* bt, const float* bh, const float* bl,
   feats[2]  = bt[0] - bt[2];
   feats[3]  = bt[0] - bt[3];
   feats[4]  = bt[0] - bt[6];
-  feats[5]  = bt[0] - bt[11];
+  feats[5]  = bt[0] - bt[12];
   float tM = 0;
   for (int i = 0; i < 6; i++) tM += bt[i];  tM /= 6.0f;
   float tS = 0;
   for (int i = 0; i < 6; i++) { float d = bt[i]-tM; tS += d*d; }
   feats[6]  = tM;
-  feats[7]  = sqrtf(tS / 6.0f);
+  feats[7]  = sqrtf(tS / 5.0f);
 
   // Humidity
   feats[8]  = bh[0];
@@ -82,13 +113,13 @@ static void buildFeatures(const float* bt, const float* bh, const float* bl,
   feats[10] = bh[0] - bh[2];
   feats[11] = bh[0] - bh[3];
   feats[12] = bh[0] - bh[6];
-  feats[13] = bh[0] - bh[11];
+  feats[13] = bh[0] - bh[12];
   float hM = 0;
   for (int i = 0; i < 6; i++) hM += bh[i];  hM /= 6.0f;
   float hS = 0;
   for (int i = 0; i < 6; i++) { float d = bh[i]-hM; hS += d*d; }
   feats[14] = hM;
-  feats[15] = sqrtf(hS / 6.0f);
+  feats[15] = sqrtf(hS / 5.0f);
 
   // Log-light
   feats[16] = bl[0];
@@ -96,17 +127,17 @@ static void buildFeatures(const float* bt, const float* bh, const float* bl,
   feats[18] = bl[0] - bl[2];
   feats[19] = bl[0] - bl[3];
   feats[20] = bl[0] - bl[6];
-  feats[21] = bl[0] - bl[11];
+  feats[21] = bl[0] - bl[12];
   float lM = 0;
   for (int i = 0; i < 6; i++) lM += bl[i];  lM /= 6.0f;
   float lS = 0;
   for (int i = 0; i < 6; i++) { float d = bl[i]-lM; lS += d*d; }
   feats[22] = lM;
-  feats[23] = sqrtf(lS / 6.0f);
+  feats[23] = sqrtf(lS / 5.0f);
 
-  // light_sat6: tỉ lệ mẫu có ánh sáng trong 6 bước gần nhất
+  // light_sat6: tỉ lệ mẫu BH1750 BÃO HÒA trong 6 bước gần nhất (khớp notebook)
   float sat = 0;
-  for (int i = 0; i < 6; i++) sat += (bl[i] > 0.01f) ? 1.0f : 0.0f;
+  for (int i = 0; i < 6; i++) sat += (bl[i] >= FC_LIGHT_SAT_LOG) ? 1.0f : 0.0f;
   feats[24] = sat / 6.0f;
 
   // Hour encoding
@@ -115,14 +146,15 @@ static void buildFeatures(const float* bt, const float* bh, const float* bl,
 }
 
 // ─────────────────────────────────────────────────────────────
-//  ROLLING FORECAST: dự báo targetStep × 5 phút tới
-//  Mỗi bước dùng đầu ra của bước trước làm input (shift snapshot)
+//  ROLLING FORECAST: dự báo nCalls × 30 phút tới
+//  Mỗi lần gọi model = nhảy 30 phút (6 mẫu). 6 mẫu trung gian được
+//  nội suy tuyến tính giữa giá trị hiện tại và giá trị dự báo để
+//  dựng lại lịch sử 5 phút/mẫu cho lần gọi kế tiếp.
 // ─────────────────────────────────────────────────────────────
-static void rollingForecast(int targetStep,
+static void rollingForecast(int nCalls,
                              float* outTemp, float* outHumid, float* outLogL,
-                             float initHourSin, float initHourCos)
+                             float hourNow)
 {
-  // Sao chép ring buffer vào mảng tạm (bt[0] = mới nhất)
   float bt[FC_HISTORY], bh[FC_HISTORY], bl[FC_HISTORY];
   for (int i = 0; i < FC_HISTORY; i++) {
     bt[i] = fcGetTemp(i);
@@ -130,41 +162,37 @@ static void rollingForecast(int targetStep,
     bl[i] = fcGetLogL(i);
   }
 
-  float hourSin = initHourSin;
-  float hourCos = initHourCos;
-  // Bước tiến góc 5 phút trên vòng 24 giờ = 2π/288 rad
-  float angleStep = 2.0f * (float)M_PI / 288.0f;
-  float stepCos = cosf(angleStep);
-  float stepSin = sinf(angleStep);
-
-  for (int step = 0; step < targetStep; step++) {
+  float hour = hourNow;
+  for (int c = 0; c < nCalls; c++) {
+    float ang = 2.0f * (float)M_PI * hour / 24.0f;
     float feats[FC_N_FEATURES];
-    buildFeatures(bt, bh, bl, feats, hourSin, hourCos);
+    buildFeatures(bt, bh, bl, feats, sinf(ang), cosf(ang));
 
-    // Đầu ra model là delta so với giá trị hiện tại (bt[0])
-    float dT = forecast_temperature_predict(feats, FC_N_FEATURES);
-    float dH = forecast_humidity_predict(feats, FC_N_FEATURES);
-    float dL = forecast_log_light_predict(feats, FC_N_FEATURES);
+    // Đầu ra model là độ thay đổi sau 30 phút so với giá trị hiện tại
+    float predT = constrain(bt[0] + forecast_temperature_predict(feats, FC_N_FEATURES), (float)TEMP_MIN,  (float)TEMP_MAX);
+    float predH = constrain(bh[0] + forecast_humidity_predict(feats, FC_N_FEATURES),    (float)HUMID_MIN, (float)HUMID_MAX);
+    float predL = constrain(bl[0] + forecast_log_light_predict(feats, FC_N_FEATURES),   0.0f, FC_LOGL_MAX);
 
-    float predT = constrain(bt[0] + dT, (float)TEMP_MIN,  (float)TEMP_MAX);
-    float predH = constrain(bh[0] + dH, (float)HUMID_MIN, (float)HUMID_MAX);
-    float predL = constrain(bl[0] + dL, 0.0f, 6.0f);
-
-    // Shift snapshot: đẩy dự báo vào đầu
-    for (int i = FC_HISTORY - 1; i > 0; i--) {
-      bt[i] = bt[i-1];
-      bh[i] = bh[i-1];
-      bl[i] = bl[i-1];
+    if (c == nCalls - 1) {           // lần cuối: không cần dựng lịch sử nữa
+      bt[0] = predT; bh[0] = predH; bl[0] = predL;
+      break;
     }
-    bt[0] = predT;
-    bh[0] = predH;
-    bl[0] = predL;
 
-    // Tiến giờ 5 phút (xoay vector sin/cos)
-    float newSin = hourSin * stepCos + hourCos * stepSin;
-    float newCos = hourCos * stepCos - hourSin * stepSin;
-    hourSin = newSin;
-    hourCos = newCos;
+    // Dịch lịch sử 6 bước, chèn 6 mẫu nội suy (index 0 = predT)
+    float t0 = bt[0], h0 = bh[0], l0 = bl[0];
+    for (int i = FC_HISTORY - 1; i >= FC_MODEL_STEPS; i--) {
+      bt[i] = bt[i - FC_MODEL_STEPS];
+      bh[i] = bh[i - FC_MODEL_STEPS];
+      bl[i] = bl[i - FC_MODEL_STEPS];
+    }
+    for (int k = 0; k < FC_MODEL_STEPS; k++) {
+      float w = (float)(FC_MODEL_STEPS - k) / FC_MODEL_STEPS;   // k=0 → 1.0
+      bt[k] = t0 + (predT - t0) * w;
+      bh[k] = h0 + (predH - h0) * w;
+      bl[k] = l0 + (predL - l0) * w;
+    }
+    hour += 0.5f;
+    if (hour >= 24.0f) hour -= 24.0f;
   }
 
   *outTemp  = bt[0];
@@ -184,7 +212,7 @@ void initForecast() {
     g_fc_humid[h] = NAN;
     g_fc_lux[h]   = NAN;
   }
-  Serial.println(F("[FORECAST] Init OK — cần 60 phút thu thập dữ liệu"));
+  Serial.println(F("[FORECAST] Init OK — cần 65 phút thu thập dữ liệu"));
 }
 
 // ─────────────────────────────────────────────────────────────
@@ -199,7 +227,7 @@ void updateForecast() {
   }
 
   // Đẩy mẫu mới vào ring buffer
-  float logL = log10f(g_lightLux + 1.0f);
+  float logL = log1pf(g_lightLux);   // ln(1+lux), khớp np.log1p khi train
   fc_buf_temp[fc_buf_head]  = g_temperature;
   fc_buf_humid[fc_buf_head] = g_humidity;
   fc_buf_logL[fc_buf_head]  = logL;
@@ -213,26 +241,25 @@ void updateForecast() {
     return;
   }
 
-  // Giờ trong ngày cho đặc trưng hour_sin/hour_cos (mô hình học chu kỳ ngày–đêm).
-  // Master không có RTC/NTP → dùng đồng hồ mềm: giờ bật máy (BOOT_HOUR) + thời gian chạy.
-  // Nếu để cố định 0h như trước, mô hình luôn tưởng nửa đêm → dự báo tụt nhiệt sai.
-  float hourOfDay = fmodf((float)BOOT_HOUR + (float)BOOT_MINUTE / 60.0f
-                          + (float)millis() / 3600000.0f, 24.0f);
-  float hourAngle = 2.0f * (float)M_PI * hourOfDay / 24.0f;
-  float hourSin = sinf(hourAngle);
-  float hourCos = cosf(hourAngle);
+  // Giờ thực từ Gateway (gói tsync). Chưa đồng bộ → dự phòng bằng đồng hồ mềm
+  // BOOT_HOUR/BOOT_MINUTE (config.h) + thời gian chạy, tránh coi như 0h nửa đêm.
+  float hourNow = g_timeSynced
+                    ? fcCurrentHour()
+                    : fmodf((float)BOOT_HOUR + (float)BOOT_MINUTE / 60.0f
+                            + (float)millis() / 3600000.0f, 24.0f);
+  if (!g_timeSynced) Serial.println(F("[FORECAST] CANH BAO: chua nhan gio tu Gateway, dung BOOT_HOUR + millis()"));
 
-  // Rolling forecast cho 3 horizons: 6 / 12 / 18 bước × 5 phút
-  static const int steps[FC_HORIZONS]  = {6, 12, 18};
+  // 3 horizons: gọi model 1 / 2 / 3 lần (mỗi lần +30 phút)
+  static const int steps[FC_HORIZONS]  = {1, 2, 3};
   static const int labels[FC_HORIZONS] = {30, 60, 90};
 
   Serial.println(F("[FORECAST] ──── Dự báo ────"));
   for (int h = 0; h < FC_HORIZONS; h++) {
     float pT, pH, pL;
-    rollingForecast(steps[h], &pT, &pH, &pL, hourSin, hourCos);
+    rollingForecast(steps[h], &pT, &pH, &pL, hourNow);
     g_fc_temp[h]  = pT;
     g_fc_humid[h] = pH;
-    g_fc_lux[h]   = powf(10.0f, pL) - 1.0f;
+    g_fc_lux[h]   = expm1f(pL);
     Serial.printf("[FORECAST] +%d min → T=%.1f°C  H=%.1f%%  Lux=%.0f\n",
                   labels[h], pT, pH, g_fc_lux[h]);
   }

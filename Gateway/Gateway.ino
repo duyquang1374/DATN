@@ -102,6 +102,8 @@ float g_fc_temp[3]  = {NAN, NAN, NAN};
 float g_fc_humid[3] = {NAN, NAN, NAN};
 float g_fc_lux[3]   = {NAN, NAN, NAN};
 bool  g_forecast_ready = false;
+char  g_fcTimestamp[25] = "";      // Thời điểm Gateway nhận gói forecast gần nhất
+unsigned long g_lastTimeSync = 0;  // Lần cuối gửi giờ xuống Master Node (tsync)
 
 // ─── Trạng thái Gateway ──────────────────────────────────────
 bool          g_ntpSynced    = false;
@@ -221,6 +223,21 @@ void loop() {
     if (getLocalTime(&t, 500)) {
       g_ntpSynced = true;
       Serial.println("[NTP] Đã sync trong loop");
+    }
+  }
+
+  // ─ Đồng bộ giờ xuống Master Node (cho đặc trưng hour_sin/cos của TinyML) ─
+  // Gửi ngay khi có NTP, sau đó mỗi 10 phút. Tránh lúc đang có lệnh chờ ACK hoặc đang nhận gói.
+  if (g_ntpSynced && !g_cmdAckPending && LoRaSerial.available() == 0 &&
+      (g_lastTimeSync == 0 || now - g_lastTimeSync >= 600000UL)) {
+    struct tm t;
+    if (getLocalTime(&t, 10)) {
+      g_lastTimeSync = now;
+      char buf[32];
+      snprintf(buf, sizeof(buf), "{\"tsync\":%d}\n", t.tm_hour * 60 + t.tm_min);
+      LoRaSerial.print(buf);
+      Serial.print("[LoRa Tx] Dong bo gio: ");
+      Serial.print(buf);
     }
   }
 

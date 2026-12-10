@@ -330,6 +330,9 @@ void checkLoRaCommand() {
           DeserializationError error = deserializeJson(doc, rawBuf);
           if (error) {
             Serial.printf("[LoRa RX] JSON loi: %s | buf: %s\n", error.c_str(), rawBuf.c_str());
+          } else if (doc.containsKey("tsync")) {
+            // Gói đồng bộ giờ từ Gateway (phút trong ngày) cho đặc trưng hour_sin/cos của TinyML
+            setForecastClock(doc["tsync"].as<int>());
           } else if (doc.containsKey("cmd")) {
             String cmd = doc["cmd"].as<String>();
             Serial.printf("[LoRa RX] Nhan lenh: %s\n", cmd.c_str());

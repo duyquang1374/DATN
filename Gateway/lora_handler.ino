@@ -234,6 +234,7 @@ void processLoRaPacket(String rawJson) {
       g_fc_lux[i] = arrL[i];
     }
     g_forecast_ready = true;
+    getTimestamp(g_fcTimestamp, sizeof(g_fcTimestamp));
     Serial.println(F("[LoRa] Forecast OK"));
   }
 }

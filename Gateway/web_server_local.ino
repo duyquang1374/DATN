@@ -632,6 +632,7 @@ void handleApiForecast() {
 
   doc["ready"] = g_forecast_ready;
   if (g_forecast_ready) {
+    doc["timestamp"] = g_fcTimestamp;
     JsonArray arrT = doc.createNestedArray("temp");
     JsonArray arrH = doc.createNestedArray("humid");
     JsonArray arrL = doc.createNestedArray("lux");
