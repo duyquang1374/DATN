@@ -566,13 +566,14 @@
               <span class="font-mono text-cyan-400 font-semibold"><span id="roof-slider-val">0</span>° (<span
                   id="roof-slider-percent">100</span>% mở)</span>
             </div>
-            <input type="range" min="0" max="75" step="5" value="0" id="roof-slider"
+            <!-- dir="rtl": giá trị vẫn là góc servo, nhưng kéo sang PHẢI = MỞ thêm (góc giảm) -->
+            <input type="range" dir="rtl" min="0" max="75" step="5" value="0" id="roof-slider"
               class="w-full h-2 bg-slate-700 rounded-lg appearance-none cursor-pointer accent-cyan-500"
               oninput="onRoofSliderInput(this.value)" onchange="onRoofSliderChange(this.value)">
             <div class="flex justify-between text-[10px] text-slate-500 mt-1 font-mono">
-              <span>0° (Mở)</span>
-              <span>37°</span>
-              <span>75° (Đóng)</span>
+              <span>0% (Đóng)</span>
+              <span>50%</span>
+              <span>100% (Mở)</span>
             </div>
           </div>
 
