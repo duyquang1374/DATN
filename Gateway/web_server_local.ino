@@ -459,7 +459,7 @@ void handleApiControl() {
   }
   if (webServer.hasArg("roof_angle")) {
     loraDoc["cmd"] = "roof_set";
-    loraDoc["angle"] = constrain(webServer.arg("roof_angle").toInt(), 0, 180);
+    loraDoc["angle"] = constrain(webServer.arg("roof_angle").toInt(), 0, 75);
     hasCmd = true;
   }
 
@@ -546,7 +546,7 @@ void handleApiControl() {
       g_valveManual = false;
     }
     if (cmd == "roof_open") {
-      g_roofAngle = 180;
+      g_roofAngle = 75;
       g_roofManual = true;
     }
     if (cmd == "roof_close") {

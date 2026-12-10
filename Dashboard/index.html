@@ -556,7 +556,7 @@
               style="width: 0%"></div>
           </div>
           <div class="text-[10px] text-slate-500 text-right mb-3 font-mono">Góc mở: <span
-              id="roof-angle-val">0</span>°/180° | Trạng thái: <span id="roof-state"
+              id="roof-angle-val">0</span>°/75° | Trạng thái: <span id="roof-state"
               class="font-bold text-slate-400">ĐÓNG</span> (<span id="roof-mode">AUTO</span>)</div>
 
           <!-- Thanh kéo điều chỉnh góc rèm bằng tay (Range Slider) -->
@@ -566,13 +566,13 @@
               <span class="font-mono text-cyan-400 font-semibold"><span id="roof-slider-val">0</span>° (<span
                   id="roof-slider-percent">0</span>%)</span>
             </div>
-            <input type="range" min="0" max="180" step="5" value="0" id="roof-slider"
+            <input type="range" min="0" max="75" step="5" value="0" id="roof-slider"
               class="w-full h-2 bg-slate-700 rounded-lg appearance-none cursor-pointer accent-cyan-500"
               oninput="onRoofSliderInput(this.value)" onchange="onRoofSliderChange(this.value)">
             <div class="flex justify-between text-[10px] text-slate-500 mt-1 font-mono">
               <span>0° (Đóng)</span>
-              <span>90°</span>
-              <span>180° (Mở)</span>
+              <span>37°</span>
+              <span>75° (Mở)</span>
             </div>
           </div>
 
@@ -585,7 +585,7 @@
               (0°)</button>
             <button onclick="setRoof('open','btn-roof-open')" id="btn-roof-open"
               class="py-2 rounded-xl border border-slate-600/50 bg-slate-800 text-xs font-semibold text-slate-400 hover:bg-slate-700 transition-colors shadow-sm">MỞ
-              (180°)</button>
+              (75°)</button>
           </div>
         </div>
       </div>
@@ -690,6 +690,7 @@
 
   <!-- Logic -->
   <script>
+    const ROOF_MAX_ANGLE = 75; // Góc mở tối đa rèm (75° = 100%), khớp MasterNode/config.h
     // Khôi phục IP đã lưu từ localStorage
     let savedIp = localStorage.getItem('greenhouse_esp_ip');
     if (savedIp) {
@@ -1563,12 +1564,12 @@
 
         // --- Roof / Rèm Cửa ---
         const ra = d.roof_angle !== undefined ? d.roof_angle : 0;
-        const rPercent = Math.round((ra / 180) * 100);
+        const rPercent = Math.round((Math.min(ra, ROOF_MAX_ANGLE) / ROOF_MAX_ANGLE) * 100);
         const isOpen = (ra > 0);
 
         const roofEl = document.getElementById('roof-state');
         if (roofEl) {
-          roofEl.textContent = ra === 0 ? 'ĐÓNG' : (ra === 180 ? 'MỞ' : 'MỞ ' + ra + '°');
+          roofEl.textContent = ra === 0 ? 'ĐÓNG' : (ra >= ROOF_MAX_ANGLE ? 'MỞ' : 'MỞ ' + ra + '°');
           roofEl.className = `font-bold ${isOpen ? 'text-cyan-400' : 'text-slate-400'}`;
           updateBadge('roof-badge', isOpen ? 'MỞ' : 'ĐÓNG', isOpen ? 'bg-cyan-500/10 text-cyan-400 border-cyan-500/30' : 'bg-slate-700/50 text-slate-500 border-slate-600/50');
           document.getElementById('roof-mode').textContent = d.roof_manual ? 'TAY' : 'AUTO';
@@ -1593,7 +1594,7 @@
         let roofActiveId = '';
         if (!d.roof_manual) {
           roofActiveId = 'btn-roof-auto';
-        } else if (ra === 180) {
+        } else if (ra >= ROOF_MAX_ANGLE) {
           roofActiveId = 'btn-roof-open';
         } else if (ra === 0) {
           roofActiveId = 'btn-roof-close';
@@ -1646,7 +1647,7 @@
         document.getElementById(`fc-h${i}`).textContent = d.humid[i].toFixed(0);
         document.getElementById(`fc-l${i}`).textContent = d.lux[i];
       }
-      document.getElementById('fc-ts').textContent = "Cập nhật lúc: " + d.timestamp;
+      document.getElementById('fc-ts').textContent = "Cập nhật lúc: " + (d.timestamp || "--");
     }
 
     // --- Actions ---
@@ -1743,11 +1744,11 @@
       }
       if (d.roof_angle !== undefined) {
         const ra = d.roof_angle;
-        const rPercent = Math.round((ra / 180) * 100);
+        const rPercent = Math.round((Math.min(ra, ROOF_MAX_ANGLE) / ROOF_MAX_ANGLE) * 100);
         const isOpen = (ra > 0);
         const roofEl = document.getElementById('roof-state');
         if (roofEl) {
-          roofEl.textContent = ra === 0 ? 'ĐÓNG' : (ra === 180 ? 'MỞ' : 'MỞ ' + ra + '°');
+          roofEl.textContent = ra === 0 ? 'ĐÓNG' : (ra >= ROOF_MAX_ANGLE ? 'MỞ' : 'MỞ ' + ra + '°');
           roofEl.className = `font-bold ${isOpen ? 'text-cyan-400' : 'text-slate-400'}`;
         }
         updateBadge('roof-badge', isOpen ? 'MỞ' : 'ĐÓNG', isOpen ? 'bg-cyan-500/10 text-cyan-400 border-cyan-500/30' : 'bg-slate-700/50 text-slate-500 border-slate-600/50');
@@ -1948,7 +1949,7 @@
     function onRoofSliderInput(val) {
       isDraggingRoofSlider = true;
       const angle = parseInt(val);
-      const percent = Math.round((angle / 180) * 100);
+      const percent = Math.round((angle / ROOF_MAX_ANGLE) * 100);
       document.getElementById('roof-slider-val').textContent = angle;
       document.getElementById('roof-slider-percent').textContent = percent;
       document.getElementById('roof-angle-val').textContent = angle;
@@ -1957,7 +1958,7 @@
       const isOpen = (angle > 0);
       const roofEl = document.getElementById('roof-state');
       if (roofEl) {
-        roofEl.textContent = angle === 0 ? 'ĐÓNG' : (angle === 180 ? 'MỞ' : 'MỞ ' + angle + '°');
+        roofEl.textContent = angle === 0 ? 'ĐÓNG' : (angle >= ROOF_MAX_ANGLE ? 'MỞ' : 'MỞ ' + angle + '°');
         roofEl.className = `font-bold ${isOpen ? 'text-cyan-400' : 'text-slate-400'}`;
       }
       updateBadge('roof-badge', isOpen ? 'MỞ' : 'ĐÓNG', isOpen ? 'bg-cyan-500/10 text-cyan-400 border-cyan-500/30' : 'bg-slate-700/50 text-slate-500 border-slate-600/50');
@@ -1971,7 +1972,7 @@
       if (angle === 0) {
         document.getElementById('btn-roof-close')?.classList.add('bg-indigo-500/20', 'text-indigo-400', 'border-indigo-500/50');
         document.getElementById('btn-roof-open')?.classList.remove('bg-indigo-500/20', 'text-indigo-400', 'border-indigo-500/50');
-      } else if (angle === 180) {
+      } else if (angle >= ROOF_MAX_ANGLE) {
         document.getElementById('btn-roof-open')?.classList.add('bg-indigo-500/20', 'text-indigo-400', 'border-indigo-500/50');
         document.getElementById('btn-roof-close')?.classList.remove('bg-indigo-500/20', 'text-indigo-400', 'border-indigo-500/50');
       } else {
@@ -1997,9 +1998,9 @@
           roofEl.textContent = 'MỞ'; roofEl.className = 'font-bold text-cyan-400';
           if (document.getElementById('roof-bar')) document.getElementById('roof-bar').style.width = '100%';
           if (document.getElementById('roof-percent')) document.getElementById('roof-percent').textContent = '100';
-          if (document.getElementById('roof-angle-val')) document.getElementById('roof-angle-val').textContent = '180';
-          if (document.getElementById('roof-slider')) document.getElementById('roof-slider').value = 180;
-          if (document.getElementById('roof-slider-val')) document.getElementById('roof-slider-val').textContent = '180';
+          if (document.getElementById('roof-angle-val')) document.getElementById('roof-angle-val').textContent = String(ROOF_MAX_ANGLE);
+          if (document.getElementById('roof-slider')) document.getElementById('roof-slider').value = ROOF_MAX_ANGLE;
+          if (document.getElementById('roof-slider-val')) document.getElementById('roof-slider-val').textContent = String(ROOF_MAX_ANGLE);
           if (document.getElementById('roof-slider-percent')) document.getElementById('roof-slider-percent').textContent = '100';
           updateBadge('roof-badge', 'MỞ', 'bg-cyan-500/10 text-cyan-400 border-cyan-500/30');
           document.getElementById('roof-mode').textContent = 'TAY';
