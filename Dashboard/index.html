@@ -2081,8 +2081,12 @@
         setTimeout(() => URL.revokeObjectURL(objUrl), 2000);
       } catch (err) {
         console.warn('[dlCSV] Lỗi tải trực tiếp:', err.message);
-        // Dự phòng: mở tab mới trỏ thẳng tới Gateway (trường hợp bị chặn fetch)
-        window.open(url, '_blank');
+        // Trang HTTPS (Cloudflare) không fetch được tới Gateway HTTP (mixed content).
+        // window.open cũng bị chặn tải, nên hướng dẫn mở link trực tiếp.
+        const directUrl = espIp + '/download';
+        alert('Không tải được trực tiếp từ trang HTTPS (trình duyệt chặn kết nối tới Gateway HTTP).\n\n'
+          + 'Hãy mở link này trong tab mới để tải:\n' + directUrl);
+        window.open(directUrl, '_blank');
       }
     }
 
