@@ -1210,7 +1210,10 @@
           renderValves();
         }
       } else {
-        await ctrl({ pump_emg: 0, pump_lock: 1 });
+        // Chỉ gửi pump_emg_reset: Master tự bật lại g_pumpEnabled trong resetEmergencyStop().
+        // KHÔNG gộp pump_lock vào cùng request — Gateway ghi đè loraDoc["cmd"] nên lệnh
+        // reset sẽ bị nuốt, khiến Master vẫn kẹt ở trạng thái khẩn cấp.
+        await ctrl({ pump_emg: 0 });
         pumpState.emergencyStop = false;
         pumpState.enabled = true;
         updatePumpUI();
