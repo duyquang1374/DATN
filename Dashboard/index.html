@@ -2064,8 +2064,26 @@
       alert('Đã lưu cấu hình!');
     }
 
-    function dlCSV() {
-      window.open(espIp + '/download', '_blank');
+    async function dlCSV() {
+      const url = espIp + '/download?t=' + Date.now();
+      try {
+        const res = await fetch(url, { cache: 'no-store' });
+        if (!res.ok) throw new Error('HTTP ' + res.status);
+        const blob = await res.blob();
+        if (blob.size === 0) { alert('File CSV rỗng — chưa có dữ liệu nào được ghi.'); return; }
+        const a = document.createElement('a');
+        const objUrl = URL.createObjectURL(blob);
+        a.href = objUrl;
+        a.download = 'data.csv';
+        document.body.appendChild(a);
+        a.click();
+        document.body.removeChild(a);
+        setTimeout(() => URL.revokeObjectURL(objUrl), 2000);
+      } catch (err) {
+        console.warn('[dlCSV] Lỗi tải trực tiếp:', err.message);
+        // Dự phòng: mở tab mới trỏ thẳng tới Gateway (trường hợp bị chặn fetch)
+        window.open(url, '_blank');
+      }
     }
 
     function openLink(path) {
